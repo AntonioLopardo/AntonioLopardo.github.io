@@ -3,7 +3,7 @@
 <title>Papers from people I like</title>
 <link>https://AntonioLopardo.github.io/assets/feeds/people-met-papers.xml</link>
 <description>Recent papers by researchers I like — people I've interacted with or follow. Via Semantic Scholar.</description>
-<lastBuildDate>Mon, 30 Nov 2026 04:14:52 +0000</lastBuildDate>
+<lastBuildDate>Tue, 01 Dec 2026 04:11:53 +0000</lastBuildDate>
 <pw:person name="Aditya Yadavalli" relationship="met" affiliation="UCSD PhD (lemn-lab), prev. Karya / IIIT Hyderabad"/>
 <pw:person name="Akshat Gupta" relationship="met" affiliation="UC Berkeley (BAIR)"/>
 <pw:person name="Aldo Lipani" relationship="following" affiliation="University College London"/>
@@ -2673,6 +2673,62 @@
 <pubDate>Mon, 01 Feb 2027 00:00:00 +0000</pubDate>
 </item>
 <item>
+<title>The Role of Recurrent Memory in Event-Based Vision</title>
+<link>https://www.semanticscholar.org/paper/069ad7c3a87203af9cd406af2a69ab9e59e85bd2</link>
+<guid isPermaLink="false">069ad7c3a87203af9cd406af2a69ab9e59e85bd2</guid>
+<description>By Xiao Xiang, Johan Lindqvist, Tim Brockmeyer, Antonio Orvieto. . (Met: Antonio Orvieto) arXiv:2611.37880</description>
+<pw:authors>Xiao Xiang, Johan Lindqvist, Tim Brockmeyer, Antonio Orvieto</pw:authors>
+<pw:met>Antonio Orvieto</pw:met>
+<pw:relationships>Antonio Orvieto=following</pw:relationships>
+<pw:venue></pw:venue>
+<pw:arxiv>2611.37880</pw:arxiv>
+<pw:date>2026-11-27</pw:date>
+<pw:year>2026</pw:year>
+<pubDate>Fri, 27 Nov 2026 00:00:00 +0000</pubDate>
+</item>
+<item>
+<title>Training with Honeypots: Reshaping How LLMs Fail Under Adversarial Attacks</title>
+<link>https://www.semanticscholar.org/paper/31f09f25b07c8eebd347a32a4ed57985d92efcd6</link>
+<guid isPermaLink="false">31f09f25b07c8eebd347a32a4ed57985d92efcd6</guid>
+<description>By Samuel Simko, Punya Syon Pandey, Zhijing Jin, B. Schölkopf. . (Met: Bernhard Schölkopf) arXiv:2611.37917</description>
+<pw:authors>Samuel Simko, Punya Syon Pandey, Zhijing Jin, B. Schölkopf</pw:authors>
+<pw:met>Bernhard Schölkopf</pw:met>
+<pw:relationships>Bernhard Schölkopf=following</pw:relationships>
+<pw:venue></pw:venue>
+<pw:arxiv>2611.37917</pw:arxiv>
+<pw:date>2026-11-27</pw:date>
+<pw:year>2026</pw:year>
+<pubDate>Fri, 27 Nov 2026 00:00:00 +0000</pubDate>
+</item>
+<item>
+<title>Coding Agents Are Zero-Shot Coordinators</title>
+<link>https://www.semanticscholar.org/paper/e77617bfc046e482bcc94e033a8142671f286cee</link>
+<guid isPermaLink="false">e77617bfc046e482bcc94e033a8142671f286cee</guid>
+<description>By Shashank Reddy Chirra, Ryo Nakahashi, S. Whiteson, J. Foerster. . (Met: Jakob Foerster) arXiv:2611.37528</description>
+<pw:authors>Shashank Reddy Chirra, Ryo Nakahashi, S. Whiteson, J. Foerster</pw:authors>
+<pw:met>Jakob Foerster</pw:met>
+<pw:relationships>Jakob Foerster=following</pw:relationships>
+<pw:venue></pw:venue>
+<pw:arxiv>2611.37528</pw:arxiv>
+<pw:date>2026-11-27</pw:date>
+<pw:year>2026</pw:year>
+<pubDate>Fri, 27 Nov 2026 00:00:00 +0000</pubDate>
+</item>
+<item>
+<title>Linguistic Features of Local Geometry in Language Models</title>
+<link>https://www.semanticscholar.org/paper/a0794941d1477711c9663d4045292a85414c8f8a</link>
+<guid isPermaLink="false">a0794941d1477711c9663d4045292a85414c8f8a</guid>
+<description>By Lucia Domenichelli, Iuri Macocco, D. Brunato, F. Dell'orletta, M. Baroni. . (Met: Lucia Domenichelli) arXiv:2611.37257</description>
+<pw:authors>Lucia Domenichelli, Iuri Macocco, D. Brunato, F. Dell'orletta, M. Baroni</pw:authors>
+<pw:met>Lucia Domenichelli</pw:met>
+<pw:relationships>Lucia Domenichelli=met</pw:relationships>
+<pw:venue></pw:venue>
+<pw:arxiv>2611.37257</pw:arxiv>
+<pw:date>2026-11-27</pw:date>
+<pw:year>2026</pw:year>
+<pubDate>Fri, 27 Nov 2026 00:00:00 +0000</pubDate>
+</item>
+<item>
 <title>Looped Models are Fast Multi-Token Predictors</title>
 <link>https://www.semanticscholar.org/paper/820676150a74eec01111b590c1559fa1153cad83</link>
 <guid isPermaLink="false">820676150a74eec01111b590c1559fa1153cad83</guid>
@@ -2696,6 +2752,20 @@
 <pw:relationships>Hanna Yukhymenko=met</pw:relationships>
 <pw:venue></pw:venue>
 <pw:arxiv>2611.34785</pw:arxiv>
+<pw:date>2026-11-25</pw:date>
+<pw:year>2026</pw:year>
+<pubDate>Wed, 25 Nov 2026 00:00:00 +0000</pubDate>
+</item>
+<item>
+<title>What Survives the Reset: Induction Circuits in Natural-Language Pre-Pretraining</title>
+<link>https://www.semanticscholar.org/paper/95c501a79e6a0233116c43544878e50e7ee929c6</link>
+<guid isPermaLink="false">95c501a79e6a0233116c43544878e50e7ee929c6</guid>
+<description>By Elisabeth Fittschen, Craig Messner, Leshem Choshen, Tom Lippincott. . (Met: Leshem Choshen) arXiv:2611.35333</description>
+<pw:authors>Elisabeth Fittschen, Craig Messner, Leshem Choshen, Tom Lippincott</pw:authors>
+<pw:met>Leshem Choshen</pw:met>
+<pw:relationships>Leshem Choshen=met</pw:relationships>
+<pw:venue></pw:venue>
+<pw:arxiv>2611.35333</pw:arxiv>
 <pw:date>2026-11-25</pw:date>
 <pw:year>2026</pw:year>
 <pubDate>Wed, 25 Nov 2026 00:00:00 +0000</pubDate>
@@ -4465,6 +4535,20 @@
 <pubDate>Tue, 15 Sep 2026 00:00:00 +0000</pubDate>
 </item>
 <item>
+<title>TabPFN-3.5: Technical Report</title>
+<link>https://www.semanticscholar.org/paper/92da2ee3d078a87451ad689c4d1f7fbfb70c6741</link>
+<guid isPermaLink="false">92da2ee3d078a87451ad689c4d1f7fbfb70c6741</guid>
+<description>By Benjamin Jäger, Nick Erickson, Léo Grinsztajn, Felix Birkel, Klemens Flöge, Oscar Key, Kursat Kaya, Jonas M. Kübler, Adèle Frankel, Tobias Schröder et al.. . (Met: Bernhard Schölkopf, Yann LeCun) arXiv:2609.17895</description>
+<pw:authors>Benjamin Jäger, Nick Erickson, Léo Grinsztajn, Felix Birkel, Klemens Flöge, Oscar Key, Kursat Kaya, Jonas M. Kübler, Adèle Frankel, Tobias Schröder et al.</pw:authors>
+<pw:met>Bernhard Schölkopf, Yann LeCun</pw:met>
+<pw:relationships>Bernhard Schölkopf=following|Yann LeCun=following</pw:relationships>
+<pw:venue></pw:venue>
+<pw:arxiv>2609.17895</pw:arxiv>
+<pw:date>2026-09-15</pw:date>
+<pw:year>2026</pw:year>
+<pubDate>Tue, 15 Sep 2026 00:00:00 +0000</pubDate>
+</item>
+<item>
 <title>Target-Language Generation in Multilingual Models: Activation Steering and Optimal Control</title>
 <link>https://www.semanticscholar.org/paper/8820a2141c06ded9c2de85df323d4ad8679ccfb1</link>
 <guid isPermaLink="false">8820a2141c06ded9c2de85df323d4ad8679ccfb1</guid>
@@ -4944,8 +5028,8 @@
 <title>LpWM: A Case for Sparse Representations in World Models</title>
 <link>https://www.semanticscholar.org/paper/302343f7676e209391f3d5e3409a1b157c9df45a</link>
 <guid isPermaLink="false">302343f7676e209391f3d5e3409a1b157c9df45a</guid>
-<description>By Yilun Kuang, Yash Dagade, Quentin Le Lidec, Lucas Maes, Randall Balestriero, Yann LeCun. arXiv.org. (Met: Yann LeCun) arXiv:2608.22764</description>
-<pw:authors>Yilun Kuang, Yash Dagade, Quentin Le Lidec, Lucas Maes, Randall Balestriero, Yann LeCun</pw:authors>
+<description>By Yi-Lun Kuang, Yash Dagade, Quentin Le Lidec, Lucas Maes, Randall Balestriero, Yann LeCun. arXiv.org. (Met: Yann LeCun) arXiv:2608.22764</description>
+<pw:authors>Yi-Lun Kuang, Yash Dagade, Quentin Le Lidec, Lucas Maes, Randall Balestriero, Yann LeCun</pw:authors>
 <pw:met>Yann LeCun</pw:met>
 <pw:relationships>Yann LeCun=following</pw:relationships>
 <pw:venue>arXiv.org</pw:venue>
@@ -6972,8 +7056,8 @@
 </item>
 <item>
 <title>TabPFN-3: Technical Report</title>
-<link>https://www.semanticscholar.org/paper/ad608208f8faf24d2834217b026c7b8b82e46575</link>
-<guid isPermaLink="false">ad608208f8faf24d2834217b026c7b8b82e46575</guid>
+<link>https://www.semanticscholar.org/paper/d63d8055969dd46e56586bb5ced2f74f59022191</link>
+<guid isPermaLink="false">d63d8055969dd46e56586bb5ced2f74f59022191</guid>
 <description>By Léo Grinsztajn, Klemens Flöge, Oscar Key, Felix Birkel, P. Jund, Brendan Roof, Mihir Manium, Shi Bin Hoo, Magnus Bühler, Anurag Garg et al.. . (Met: Bernhard Schölkopf, Yann LeCun) arXiv:2605.13986</description>
 <pw:authors>Léo Grinsztajn, Klemens Flöge, Oscar Key, Felix Birkel, P. Jund, Brendan Roof, Mihir Manium, Shi Bin Hoo, Magnus Bühler, Anurag Garg et al.</pw:authors>
 <pw:met>Bernhard Schölkopf, Yann LeCun</pw:met>
@@ -9298,8 +9382,8 @@
 <title>Radial-VCReg: More Informative Representation Learning Through Radial Gaussianization</title>
 <link>https://www.semanticscholar.org/paper/d925357d2eec7147ee3c67016854271998307323</link>
 <guid isPermaLink="false">d925357d2eec7147ee3c67016854271998307323</guid>
-<description>By Yilun Kuang, Yash Dagade, Deep Chakraborty, E. Learned-Miller, Randall Balestriero, Tim G. J. Rudner, Yann LeCun. arXiv.org. (Met: Yann LeCun) arXiv:2602.14272</description>
-<pw:authors>Yilun Kuang, Yash Dagade, Deep Chakraborty, E. Learned-Miller, Randall Balestriero, Tim G. J. Rudner, Yann LeCun</pw:authors>
+<description>By Yi-Lun Kuang, Yash Dagade, Deep Chakraborty, E. Learned-Miller, Randall Balestriero, Tim G. J. Rudner, Yann LeCun. arXiv.org. (Met: Yann LeCun) arXiv:2602.14272</description>
+<pw:authors>Yi-Lun Kuang, Yash Dagade, Deep Chakraborty, E. Learned-Miller, Randall Balestriero, Tim G. J. Rudner, Yann LeCun</pw:authors>
 <pw:met>Yann LeCun</pw:met>
 <pw:relationships>Yann LeCun=following</pw:relationships>
 <pw:venue>arXiv.org</pw:venue>
@@ -9648,8 +9732,8 @@
 <title>Rectified LpJEPA: Joint-Embedding Predictive Architectures with Sparse and Maximum-Entropy Representations</title>
 <link>https://www.semanticscholar.org/paper/2e8ccd5997437eeb8001e58204e2b66eaad02142</link>
 <guid isPermaLink="false">2e8ccd5997437eeb8001e58204e2b66eaad02142</guid>
-<description>By Yilun Kuang, Yash Dagade, Tim G. J. Rudner, Randall Balestriero, Yann LeCun. arXiv.org. (Met: Yann LeCun) arXiv:2602.01456</description>
-<pw:authors>Yilun Kuang, Yash Dagade, Tim G. J. Rudner, Randall Balestriero, Yann LeCun</pw:authors>
+<description>By Yi-Lun Kuang, Yash Dagade, Tim G. J. Rudner, Randall Balestriero, Yann LeCun. arXiv.org. (Met: Yann LeCun) arXiv:2602.01456</description>
+<pw:authors>Yi-Lun Kuang, Yash Dagade, Tim G. J. Rudner, Randall Balestriero, Yann LeCun</pw:authors>
 <pw:met>Yann LeCun</pw:met>
 <pw:relationships>Yann LeCun=following</pw:relationships>
 <pw:venue>arXiv.org</pw:venue>
@@ -17726,8 +17810,8 @@
 <title>Finer-CAM: Spotting the Difference Reveals Finer Details for Visual Explanation</title>
 <link>https://www.semanticscholar.org/paper/0a1cfe126be0b989ad6e1de57fa75dc1f5eee299</link>
 <guid isPermaLink="false">0a1cfe126be0b989ad6e1de57fa75dc1f5eee299</guid>
-<description>By Zi-Heng Zhang, Jian-Yang Gu, Arpita Chowdhury, Zheda Mai, David E. Carlyn, Tanya Y. Berger-Wolf, Yu Su, Wei-Lun Chao. Computer Vision and Pattern Recognition. (Met: Yu Su) arXiv:2501.11309</description>
-<pw:authors>Zi-Heng Zhang, Jian-Yang Gu, Arpita Chowdhury, Zheda Mai, David E. Carlyn, Tanya Y. Berger-Wolf, Yu Su, Wei-Lun Chao</pw:authors>
+<description>By Zi-Heng Zhang, Jian-Yang Gu, Arpita Chowdhury, Zheda Mai, D. Carlyn, Tanya Y. Berger-Wolf, Yu Su, Wei-Lun Chao. Computer Vision and Pattern Recognition. (Met: Yu Su) arXiv:2501.11309</description>
+<pw:authors>Zi-Heng Zhang, Jian-Yang Gu, Arpita Chowdhury, Zheda Mai, D. Carlyn, Tanya Y. Berger-Wolf, Yu Su, Wei-Lun Chao</pw:authors>
 <pw:met>Yu Su</pw:met>
 <pw:relationships>Yu Su=following</pw:relationships>
 <pw:venue>Computer Vision and Pattern Recognition</pw:venue>
