@@ -3,7 +3,7 @@
 <title>Papers from people I like</title>
 <link>https://AntonioLopardo.github.io/assets/feeds/people-met-papers.xml</link>
 <description>Recent papers by researchers I like — people I've interacted with or follow. Via Semantic Scholar.</description>
-<lastBuildDate>Tue, 01 Dec 2026 04:11:53 +0000</lastBuildDate>
+<lastBuildDate>Wed, 02 Dec 2026 04:04:32 +0000</lastBuildDate>
 <pw:person name="Aditya Yadavalli" relationship="met" affiliation="UCSD PhD (lemn-lab), prev. Karya / IIIT Hyderabad"/>
 <pw:person name="Akshat Gupta" relationship="met" affiliation="UC Berkeley (BAIR)"/>
 <pw:person name="Aldo Lipani" relationship="following" affiliation="University College London"/>
@@ -2269,19 +2269,6 @@
 <pw:year></pw:year>
 </item>
 <item>
-<title>Back to Basics: Revisiting REINFORCE-Style Optimization for Learning from Human Feedback in LLMs</title>
-<link>https://www.semanticscholar.org/paper/19bccd961ac38a88ac0f1adc76a859738b789bde</link>
-<guid isPermaLink="false">19bccd961ac38a88ac0f1adc76a859738b789bde</guid>
-<description>By Arash Ahmadian, Chris Cremer, Matthias Gallé, Marzieh Fadee, Julia Kreutzer, O. Pietquin, A. Ustun, Sara Hooker, Ivan Zhang, P. Blunsom et al.. . (Met: Sara Hooker)</description>
-<pw:authors>Arash Ahmadian, Chris Cremer, Matthias Gallé, Marzieh Fadee, Julia Kreutzer, O. Pietquin, A. Ustun, Sara Hooker, Ivan Zhang, P. Blunsom et al.</pw:authors>
-<pw:met>Sara Hooker</pw:met>
-<pw:relationships>Sara Hooker=following</pw:relationships>
-<pw:venue></pw:venue>
-<pw:arxiv></pw:arxiv>
-<pw:date></pw:date>
-<pw:year></pw:year>
-</item>
-<item>
 <title>The Data Provenance Project</title>
 <link>https://www.semanticscholar.org/paper/4d0aadafd88a8e466a3041af3cfd38f258adb58a</link>
 <guid isPermaLink="false">4d0aadafd88a8e466a3041af3cfd38f258adb58a</guid>
@@ -2673,6 +2660,48 @@
 <pubDate>Mon, 01 Feb 2027 00:00:00 +0000</pubDate>
 </item>
 <item>
+<title>Clipstral: Image, Video, and Multilingual Text Embedder</title>
+<link>https://www.semanticscholar.org/paper/7c490788fb122d54e050166dbc43e5d077ecc8b2</link>
+<guid isPermaLink="false">7c490788fb122d54e050166dbc43e5d077ecc8b2</guid>
+<description>By Umberto M. Tomasini, Federico Baldassarre, Rupert Menneer, Matthieu Futeral, J. S. Roberts, M. André, Hugo Thimonier, S. Cha, Kilian Tep, E. Gottlob et al.. . (Met: Barna Pásztor) arXiv:2611.40240</description>
+<pw:authors>Umberto M. Tomasini, Federico Baldassarre, Rupert Menneer, Matthieu Futeral, J. S. Roberts, M. André, Hugo Thimonier, S. Cha, Kilian Tep, E. Gottlob et al.</pw:authors>
+<pw:met>Barna Pásztor</pw:met>
+<pw:relationships>Barna Pásztor=following</pw:relationships>
+<pw:venue></pw:venue>
+<pw:arxiv>2611.40240</pw:arxiv>
+<pw:date>2026-11-30</pw:date>
+<pw:year>2026</pw:year>
+<pubDate>Mon, 30 Nov 2026 00:00:00 +0000</pubDate>
+</item>
+<item>
+<title>Expert-Guided Bayesian Optimization for Sustainable Protein Design</title>
+<link>https://www.semanticscholar.org/paper/4da4250bfbc0d13cb7083c92ac638b90f8663526</link>
+<guid isPermaLink="false">4da4250bfbc0d13cb7083c92ac638b90f8663526</guid>
+<description>By Anna T. Thomas, Georgios Zaverdinos, Petros Mandalis, Andreas Orfanoudakis, Akihiro Takino, Sohum Patnaik, D. Kraus, Panos Kostopoulos, C. Cotto, Nikolaos N. Tsiaparas et al.. . (Met: Dan Jurafsky) arXiv:2611.40257</description>
+<pw:authors>Anna T. Thomas, Georgios Zaverdinos, Petros Mandalis, Andreas Orfanoudakis, Akihiro Takino, Sohum Patnaik, D. Kraus, Panos Kostopoulos, C. Cotto, Nikolaos N. Tsiaparas et al.</pw:authors>
+<pw:met>Dan Jurafsky</pw:met>
+<pw:relationships>Dan Jurafsky=following</pw:relationships>
+<pw:venue></pw:venue>
+<pw:arxiv>2611.40257</pw:arxiv>
+<pw:date>2026-11-30</pw:date>
+<pw:year>2026</pw:year>
+<pubDate>Mon, 30 Nov 2026 00:00:00 +0000</pubDate>
+</item>
+<item>
+<title>Manifold Pretraining Engineering: Right Geometry, Right Time, Right Place</title>
+<link>https://www.semanticscholar.org/paper/66c8568893d978d8ff5317eed8e1adb141086147</link>
+<guid isPermaLink="false">66c8568893d978d8ff5317eed8e1adb141086147</guid>
+<description>By Yi-Huai Hong, Han-Xi Ma, Chen Zhao. . (Met: Chen Zhao) arXiv:2611.38504</description>
+<pw:authors>Yi-Huai Hong, Han-Xi Ma, Chen Zhao</pw:authors>
+<pw:met>Chen Zhao</pw:met>
+<pw:relationships>Chen Zhao=following</pw:relationships>
+<pw:venue></pw:venue>
+<pw:arxiv>2611.38504</pw:arxiv>
+<pw:date>2026-11-28</pw:date>
+<pw:year>2026</pw:year>
+<pubDate>Sat, 28 Nov 2026 00:00:00 +0000</pubDate>
+</item>
+<item>
 <title>The Role of Recurrent Memory in Event-Based Vision</title>
 <link>https://www.semanticscholar.org/paper/069ad7c3a87203af9cd406af2a69ab9e59e85bd2</link>
 <guid isPermaLink="false">069ad7c3a87203af9cd406af2a69ab9e59e85bd2</guid>
@@ -2752,6 +2781,20 @@
 <pw:relationships>Hanna Yukhymenko=met</pw:relationships>
 <pw:venue></pw:venue>
 <pw:arxiv>2611.34785</pw:arxiv>
+<pw:date>2026-11-25</pw:date>
+<pw:year>2026</pw:year>
+<pubDate>Wed, 25 Nov 2026 00:00:00 +0000</pubDate>
+</item>
+<item>
+<title>Synthetic Longitudinal Case Notes for Human Services: A Free-Text Corpus and Utility-Centered Evaluation</title>
+<link>https://www.semanticscholar.org/paper/b1f97f198a6f55c07229179faef5876b6cf3eeb7</link>
+<guid isPermaLink="false">b1f97f198a6f55c07229179faef5876b6cf3eeb7</guid>
+<description>By Hender Lin, Whitney Nelson, Junyi Jessy Li, Min Kyung Lee. . (Met: Junyi Jessy Li) arXiv:2611.35249</description>
+<pw:authors>Hender Lin, Whitney Nelson, Junyi Jessy Li, Min Kyung Lee</pw:authors>
+<pw:met>Junyi Jessy Li</pw:met>
+<pw:relationships>Junyi Jessy Li=following</pw:relationships>
+<pw:venue></pw:venue>
+<pw:arxiv>2611.35249</pw:arxiv>
 <pw:date>2026-11-25</pw:date>
 <pw:year>2026</pw:year>
 <pubDate>Wed, 25 Nov 2026 00:00:00 +0000</pubDate>
@@ -8080,8 +8123,8 @@
 <title>Translation or Recitation? Calibrating Evaluation Scores for Machine Translation of Extremely Low-Resource Languages</title>
 <link>https://www.semanticscholar.org/paper/024c3b160c0fdf494494fb78b7b4d3430745897b</link>
 <guid isPermaLink="false">024c3b160c0fdf494494fb78b7b4d3430745897b</guid>
-<description>By Dan-Lu Chen, Kangte He, Jiahe Tian, Chenghao Xiao, Zhaofeng Wu, T. Berg-Kirkpatrick, Freda Shi. Annual Meeting of the Association for Computational Linguistics. (Met: Zhaofeng Wu) arXiv:2603.25222</description>
-<pw:authors>Dan-Lu Chen, Kangte He, Jiahe Tian, Chenghao Xiao, Zhaofeng Wu, T. Berg-Kirkpatrick, Freda Shi</pw:authors>
+<description>By Dan-Lu Chen, Kangte He, Jia-He Tian, Chenghao Xiao, Zhaofeng Wu, T. Berg-Kirkpatrick, Freda Shi. Annual Meeting of the Association for Computational Linguistics. (Met: Zhaofeng Wu) arXiv:2603.25222</description>
+<pw:authors>Dan-Lu Chen, Kangte He, Jia-He Tian, Chenghao Xiao, Zhaofeng Wu, T. Berg-Kirkpatrick, Freda Shi</pw:authors>
 <pw:met>Zhaofeng Wu</pw:met>
 <pw:relationships>Zhaofeng Wu=following</pw:relationships>
 <pw:venue>Annual Meeting of the Association for Computational Linguistics</pw:venue>
@@ -8696,8 +8739,8 @@
 <title>Beyond Language Modeling: An Exploration of Multimodal Pretraining</title>
 <link>https://www.semanticscholar.org/paper/acb718a8659640ac1258d3bd391ddd9f1f2d7251</link>
 <guid isPermaLink="false">acb718a8659640ac1258d3bd391ddd9f1f2d7251</guid>
-<description>By Shengbang Tong, David Fan, John Nguyen, Ellis Brown, Gao-Yue Zhou, Shengyi Qian, Boyang Zheng, Théophane Vallaeys, Junlin Han, R. Fergus et al.. arXiv.org. (Met: Yann LeCun) arXiv:2603.03276</description>
-<pw:authors>Shengbang Tong, David Fan, John Nguyen, Ellis Brown, Gao-Yue Zhou, Shengyi Qian, Boyang Zheng, Théophane Vallaeys, Junlin Han, R. Fergus et al.</pw:authors>
+<description>By Shengbang Tong, David Fan, John Nguyen, Ellis Brown, Gao-Yue Zhou, Shengyi Qian, Boyang Zheng, Théophane Vallaeys, Jun-Lin Han, R. Fergus et al.. arXiv.org. (Met: Yann LeCun) arXiv:2603.03276</description>
+<pw:authors>Shengbang Tong, David Fan, John Nguyen, Ellis Brown, Gao-Yue Zhou, Shengyi Qian, Boyang Zheng, Théophane Vallaeys, Jun-Lin Han, R. Fergus et al.</pw:authors>
 <pw:met>Yann LeCun</pw:met>
 <pw:relationships>Yann LeCun=following</pw:relationships>
 <pw:venue>arXiv.org</pw:venue>
