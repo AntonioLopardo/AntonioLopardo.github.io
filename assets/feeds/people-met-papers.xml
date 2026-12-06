@@ -3,7 +3,7 @@
 <title>Papers from people I like</title>
 <link>https://AntonioLopardo.github.io/assets/feeds/people-met-papers.xml</link>
 <description>Recent papers by researchers I like — people I've interacted with or follow. Via Semantic Scholar.</description>
-<lastBuildDate>Sat, 05 Dec 2026 04:04:17 +0000</lastBuildDate>
+<lastBuildDate>Sun, 06 Dec 2026 04:15:43 +0000</lastBuildDate>
 <pw:person name="Aditya Yadavalli" relationship="met" affiliation="UCSD PhD (lemn-lab), prev. Karya / IIIT Hyderabad"/>
 <pw:person name="Akshat Gupta" relationship="met" affiliation="UC Berkeley (BAIR)"/>
 <pw:person name="Aldo Lipani" relationship="following" affiliation="University College London"/>
@@ -2685,6 +2685,20 @@
 <pw:date>2026-12-02</pw:date>
 <pw:year>2026</pw:year>
 <pubDate>Wed, 02 Dec 2026 00:00:00 +0000</pubDate>
+</item>
+<item>
+<title>scTNT: self-supervised forecasting of single-cell state sequences for clonal fate prediction</title>
+<link>https://www.semanticscholar.org/paper/782e6457ec9cfa38c6af16bf6e71e175fb26cfba</link>
+<guid isPermaLink="false">782e6457ec9cfa38c6af16bf6e71e175fb26cfba</guid>
+<description>By Wen-Jie Fan, Antonio Orvieto, M. Claassen. bioRxiv. (Met: Antonio Orvieto)</description>
+<pw:authors>Wen-Jie Fan, Antonio Orvieto, M. Claassen</pw:authors>
+<pw:met>Antonio Orvieto</pw:met>
+<pw:relationships>Antonio Orvieto=following</pw:relationships>
+<pw:venue>bioRxiv</pw:venue>
+<pw:arxiv></pw:arxiv>
+<pw:date>2026-12-01</pw:date>
+<pw:year>2026</pw:year>
+<pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
 </item>
 <item>
 <title>Robot to Elicit Resilience Reflection for Individuals Living with Cognitive Decline</title>
@@ -7842,11 +7856,11 @@
 <title>Growing Pains: Extensible and Efficient LLM Benchmarking Via Fixed Parameter Calibration</title>
 <link>https://www.semanticscholar.org/paper/44335c42154b0199a3499af24d0336d1948b1829</link>
 <guid isPermaLink="false">44335c42154b0199a3499af24d0336d1948b1829</guid>
-<description>By Eliya Habba, Itay Itzhak, Asaf Yehudai, Yotam Perlitz, Elron Bandel, Michal Shmueli-Scheuer, Leshem Choshen, Gabriel Stanovsky. . (Met: Leshem Choshen) arXiv:2604.12843</description>
+<description>By Eliya Habba, Itay Itzhak, Asaf Yehudai, Yotam Perlitz, Elron Bandel, Michal Shmueli-Scheuer, Leshem Choshen, Gabriel Stanovsky. arXiv.org. (Met: Leshem Choshen) arXiv:2604.12843</description>
 <pw:authors>Eliya Habba, Itay Itzhak, Asaf Yehudai, Yotam Perlitz, Elron Bandel, Michal Shmueli-Scheuer, Leshem Choshen, Gabriel Stanovsky</pw:authors>
 <pw:met>Leshem Choshen</pw:met>
 <pw:relationships>Leshem Choshen=met</pw:relationships>
-<pw:venue></pw:venue>
+<pw:venue>arXiv.org</pw:venue>
 <pw:arxiv>2604.12843</pw:arxiv>
 <pw:date>2026-04-14</pw:date>
 <pw:year>2026</pw:year>
@@ -10815,20 +10829,6 @@
 <pw:met>Leshem Choshen</pw:met>
 <pw:relationships>Leshem Choshen=met</pw:relationships>
 <pw:venue>Proceedings of the First Workshop on Structured Understanding, Retrieval, and Generation in the LLM Era (SURGeLLM 2026)</pw:venue>
-<pw:arxiv></pw:arxiv>
-<pw:date></pw:date>
-<pw:year>2026</pw:year>
-<pubDate>Thu, 01 Jan 2026 00:00:00 +0000</pubDate>
-</item>
-<item>
-<title>Growing Pains: Extensible and Efficient LLM Benchmarking Via Fixed Parameter Calibration</title>
-<link>https://www.semanticscholar.org/paper/f6e337b62aef8769e4c3b0e2d80f4b6a042789ed</link>
-<guid isPermaLink="false">f6e337b62aef8769e4c3b0e2d80f4b6a042789ed</guid>
-<description>By Eliya Habba, Itay Itzhak, Asaf Yehudai, Yotam Perlitz, Elron Bandel, Michal Shmueli-Scheuer, Leshem Choshen, Gabriel Stanovsky. arXiv.org. (Met: Leshem Choshen)</description>
-<pw:authors>Eliya Habba, Itay Itzhak, Asaf Yehudai, Yotam Perlitz, Elron Bandel, Michal Shmueli-Scheuer, Leshem Choshen, Gabriel Stanovsky</pw:authors>
-<pw:met>Leshem Choshen</pw:met>
-<pw:relationships>Leshem Choshen=met</pw:relationships>
-<pw:venue>arXiv.org</pw:venue>
 <pw:arxiv></pw:arxiv>
 <pw:date></pw:date>
 <pw:year>2026</pw:year>
@@ -19471,20 +19471,6 @@
 <pw:date>2024-12-06</pw:date>
 <pw:year>2024</pw:year>
 <pubDate>Fri, 06 Dec 2024 00:00:00 +0000</pubDate>
-</item>
-<item>
-<title>Aya Expanse: Combining Research Breakthroughs for a New Multilingual Frontier</title>
-<link>https://www.semanticscholar.org/paper/ff66800d0f0879e2776a0410173b37b3e64ca51e</link>
-<guid isPermaLink="false">ff66800d0f0879e2776a0410173b37b3e64ca51e</guid>
-<description>By John Dang, Shivalika Singh, Daniel D'Souza, Arash Ahmadian, Alejandro Salamanca, Madeline Smith, Aidan Peppin, Sungjin Hong, Manoj Govindassamy, Terrence Zhao et al.. arXiv.org. (Met: Marzieh Fadaee, Sara Hooker) arXiv:2412.04261</description>
-<pw:authors>John Dang, Shivalika Singh, Daniel D'Souza, Arash Ahmadian, Alejandro Salamanca, Madeline Smith, Aidan Peppin, Sungjin Hong, Manoj Govindassamy, Terrence Zhao et al.</pw:authors>
-<pw:met>Marzieh Fadaee, Sara Hooker</pw:met>
-<pw:relationships>Marzieh Fadaee=following|Sara Hooker=following</pw:relationships>
-<pw:venue>arXiv.org</pw:venue>
-<pw:arxiv>2412.04261</pw:arxiv>
-<pw:date>2024-12-05</pw:date>
-<pw:year>2024</pw:year>
-<pubDate>Thu, 05 Dec 2024 00:00:00 +0000</pubDate>
 </item>
 <item>
 <title>Global MMLU: Understanding and Addressing Cultural and Linguistic Biases in Multilingual Evaluation</title>
