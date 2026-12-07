@@ -3,7 +3,7 @@
 <title>Papers from people I like</title>
 <link>https://AntonioLopardo.github.io/assets/feeds/people-met-papers.xml</link>
 <description>Recent papers by researchers I like — people I've interacted with or follow. Via Semantic Scholar.</description>
-<lastBuildDate>Sun, 06 Dec 2026 04:15:43 +0000</lastBuildDate>
+<lastBuildDate>Mon, 07 Dec 2026 04:04:30 +0000</lastBuildDate>
 <pw:person name="Aditya Yadavalli" relationship="met" affiliation="UCSD PhD (lemn-lab), prev. Karya / IIIT Hyderabad"/>
 <pw:person name="Akshat Gupta" relationship="met" affiliation="UC Berkeley (BAIR)"/>
 <pw:person name="Aldo Lipani" relationship="following" affiliation="University College London"/>
@@ -389,6 +389,19 @@
 <guid isPermaLink="false">3a626e2adf0e9c39d8e3deb90a9d6c0090c40d9f</guid>
 <description>By Aditi Khandelwal, Harman Singh, Hengrui Gu, Tianlong Chen, Kaixiong Zhou, Microsoft, Omar Khattab, Keshav Santhanam, Xiang Lisa, David Li et al.. . (Met: Antoine Bosselut)</description>
 <pw:authors>Aditi Khandelwal, Harman Singh, Hengrui Gu, Tianlong Chen, Kaixiong Zhou, Microsoft, Omar Khattab, Keshav Santhanam, Xiang Lisa, David Li et al.</pw:authors>
+<pw:met>Antoine Bosselut</pw:met>
+<pw:relationships>Antoine Bosselut=following</pw:relationships>
+<pw:venue></pw:venue>
+<pw:arxiv></pw:arxiv>
+<pw:date></pw:date>
+<pw:year></pw:year>
+</item>
+<item>
+<title>Routing-Free Mixture-of-Experts</title>
+<link>https://www.semanticscholar.org/paper/88329bf40dd88595890df6f9e2efd7202eae83b6</link>
+<guid isPermaLink="false">88329bf40dd88595890df6f9e2efd7202eae83b6</guid>
+<description>By YilunLiu, JinruHan, Si-Kuan Yan, Volker Tresp, Yun-Pu Ma, Rishi Bommasani, Drew A. Hudson, E. Adeli, R. Altman, Simran Arora et al.. . (Met: Antoine Bosselut)</description>
+<pw:authors>YilunLiu, JinruHan, Si-Kuan Yan, Volker Tresp, Yun-Pu Ma, Rishi Bommasani, Drew A. Hudson, E. Adeli, R. Altman, Simran Arora et al.</pw:authors>
 <pw:met>Antoine Bosselut</pw:met>
 <pw:relationships>Antoine Bosselut=following</pw:relationships>
 <pw:venue></pw:venue>
@@ -3250,11 +3263,11 @@
 <title>DAPS: Dependency-Aware Premise Selection for LLM Theorem Proving</title>
 <link>https://www.semanticscholar.org/paper/cdd0ec02c114617a81d19dd2628ec40c79debaf0</link>
 <guid isPermaLink="false">cdd0ec02c114617a81d19dd2628ec40c79debaf0</guid>
-<description>By Zi-Xuan Chen, Wen-Yuan Jiang, Jun-Ling Wang, Mrinmaya Sachan, Yinya Huang. . (Met: Mrinmaya Sachan) arXiv:2610.41536</description>
+<description>By Zi-Xuan Chen, Wen-Yuan Jiang, Jun-Ling Wang, Mrinmaya Sachan, Yinya Huang. arXiv.org. (Met: Mrinmaya Sachan) arXiv:2610.41536</description>
 <pw:authors>Zi-Xuan Chen, Wen-Yuan Jiang, Jun-Ling Wang, Mrinmaya Sachan, Yinya Huang</pw:authors>
 <pw:met>Mrinmaya Sachan</pw:met>
 <pw:relationships>Mrinmaya Sachan=met</pw:relationships>
-<pw:venue></pw:venue>
+<pw:venue>arXiv.org</pw:venue>
 <pw:arxiv>2610.41536</pw:arxiv>
 <pw:date>2026-10-30</pw:date>
 <pw:year>2026</pw:year>
@@ -3264,11 +3277,11 @@
 <title>Hierarchical World Models with Implicit Dynamics</title>
 <link>https://www.semanticscholar.org/paper/6f354219e2e5a672e27a8a07070729e6edae446b</link>
 <guid isPermaLink="false">6f354219e2e5a672e27a8a07070729e6edae446b</guid>
-<description>By Gao-Yue Zhou, Yvonne Wu, Zichen Jeff Cui, Nicolas Ballas, Mido Assran, Lerrel Pinto, Yann LeCun. . (Met: Yann LeCun) arXiv:2610.42146</description>
+<description>By Gao-Yue Zhou, Yvonne Wu, Zichen Jeff Cui, Nicolas Ballas, Mido Assran, Lerrel Pinto, Yann LeCun. arXiv.org. (Met: Yann LeCun) arXiv:2610.42146</description>
 <pw:authors>Gao-Yue Zhou, Yvonne Wu, Zichen Jeff Cui, Nicolas Ballas, Mido Assran, Lerrel Pinto, Yann LeCun</pw:authors>
 <pw:met>Yann LeCun</pw:met>
 <pw:relationships>Yann LeCun=following</pw:relationships>
-<pw:venue></pw:venue>
+<pw:venue>arXiv.org</pw:venue>
 <pw:arxiv>2610.42146</pw:arxiv>
 <pw:date>2026-10-30</pw:date>
 <pw:year>2026</pw:year>
@@ -3278,11 +3291,11 @@
 <title>How I Aligned Your Model: Scaling Up Multilingual Safety Training with Templates</title>
 <link>https://www.semanticscholar.org/paper/488b6e41b444c457e7146704570b2e94336d7cf2</link>
 <guid isPermaLink="false">488b6e41b444c457e7146704570b2e94336d7cf2</guid>
-<description>By Max Neuwinger, Hanna Yukhymenko, Imanol Schlag. . (Met: Hanna Yukhymenko) arXiv:2610.40516</description>
+<description>By Max Neuwinger, Hanna Yukhymenko, Imanol Schlag. arXiv.org. (Met: Hanna Yukhymenko) arXiv:2610.40516</description>
 <pw:authors>Max Neuwinger, Hanna Yukhymenko, Imanol Schlag</pw:authors>
 <pw:met>Hanna Yukhymenko</pw:met>
 <pw:relationships>Hanna Yukhymenko=met</pw:relationships>
-<pw:venue></pw:venue>
+<pw:venue>arXiv.org</pw:venue>
 <pw:arxiv>2610.40516</pw:arxiv>
 <pw:date>2026-10-29</pw:date>
 <pw:year>2026</pw:year>
@@ -3292,11 +3305,11 @@
 <title>Bayesian Offline Multi-Agent Reinforcement Learning with Latent World Models</title>
 <link>https://www.semanticscholar.org/paper/d94c9ecceeee1c55b7cb3114addcba77d229339a</link>
 <guid isPermaLink="false">d94c9ecceeee1c55b7cb3114addcba77d229339a</guid>
-<description>By Xi Xiong, Lu Liu, Yi-Ming Li, J. Foerster. . (Met: Jakob Foerster) arXiv:2610.39576</description>
+<description>By Xi Xiong, Lu Liu, Yi-Ming Li, J. Foerster. arXiv.org. (Met: Jakob Foerster) arXiv:2610.39576</description>
 <pw:authors>Xi Xiong, Lu Liu, Yi-Ming Li, J. Foerster</pw:authors>
 <pw:met>Jakob Foerster</pw:met>
 <pw:relationships>Jakob Foerster=following</pw:relationships>
-<pw:venue></pw:venue>
+<pw:venue>arXiv.org</pw:venue>
 <pw:arxiv>2610.39576</pw:arxiv>
 <pw:date>2026-10-29</pw:date>
 <pw:year>2026</pw:year>
@@ -3306,11 +3319,11 @@
 <title>Rethinking Pre-pretraining</title>
 <link>https://www.semanticscholar.org/paper/32df02f443fd505b15a971594b2272b00427ce0a</link>
 <guid isPermaLink="false">32df02f443fd505b15a971594b2272b00427ce0a</guid>
-<description>By A. Stern, Tim Rocktäschel, Acyr Locatelli, L. Ruis. . (Met: Tim Rocktäschel) arXiv:2610.40051</description>
+<description>By A. Stern, Tim Rocktäschel, Acyr Locatelli, L. Ruis. arXiv.org. (Met: Tim Rocktäschel) arXiv:2610.40051</description>
 <pw:authors>A. Stern, Tim Rocktäschel, Acyr Locatelli, L. Ruis</pw:authors>
 <pw:met>Tim Rocktäschel</pw:met>
 <pw:relationships>Tim Rocktäschel=following</pw:relationships>
-<pw:venue></pw:venue>
+<pw:venue>arXiv.org</pw:venue>
 <pw:arxiv>2610.40051</pw:arxiv>
 <pw:date>2026-10-29</pw:date>
 <pw:year>2026</pw:year>
@@ -3334,26 +3347,12 @@
 <title>A note on data-efficient finetuning of vision foundation models</title>
 <link>https://www.semanticscholar.org/paper/f9f89ad0b1da1f6ddbc4b4deb63433c3fe0512da</link>
 <guid isPermaLink="false">f9f89ad0b1da1f6ddbc4b4deb63433c3fe0512da</guid>
-<description>By Niclas Hergenröther, Antonio Orvieto. . (Met: Antonio Orvieto) arXiv:2610.37510</description>
+<description>By Niclas Hergenröther, Antonio Orvieto. arXiv.org. (Met: Antonio Orvieto) arXiv:2610.37510</description>
 <pw:authors>Niclas Hergenröther, Antonio Orvieto</pw:authors>
 <pw:met>Antonio Orvieto</pw:met>
 <pw:relationships>Antonio Orvieto=following</pw:relationships>
-<pw:venue></pw:venue>
+<pw:venue>arXiv.org</pw:venue>
 <pw:arxiv>2610.37510</pw:arxiv>
-<pw:date>2026-10-27</pw:date>
-<pw:year>2026</pw:year>
-<pubDate>Tue, 27 Oct 2026 00:00:00 +0000</pubDate>
-</item>
-<item>
-<title>Timestral</title>
-<link>https://www.semanticscholar.org/paper/5453b58be7f4c9f26cb85fcfe286d329d080a8c3</link>
-<guid isPermaLink="false">5453b58be7f4c9f26cb85fcfe286d329d080a8c3</guid>
-<description>By Adrien Petralia, Alexandre Gavaudan, Artjom Joosen, Étienne Goffinet, Richard Kurle, Y. El Ouahidi, Yassir Bendou, Abdelaziz Bounhar, Abhijeet Somani, Aditi Kabra et al.. . (Met: Barna Pásztor) arXiv:2610.37585</description>
-<pw:authors>Adrien Petralia, Alexandre Gavaudan, Artjom Joosen, Étienne Goffinet, Richard Kurle, Y. El Ouahidi, Yassir Bendou, Abdelaziz Bounhar, Abhijeet Somani, Aditi Kabra et al.</pw:authors>
-<pw:met>Barna Pásztor</pw:met>
-<pw:relationships>Barna Pásztor=following</pw:relationships>
-<pw:venue></pw:venue>
-<pw:arxiv>2610.37585</pw:arxiv>
 <pw:date>2026-10-27</pw:date>
 <pw:year>2026</pw:year>
 <pubDate>Tue, 27 Oct 2026 00:00:00 +0000</pubDate>
@@ -3362,11 +3361,11 @@
 <title>Center-of-Mass Interpretation of Evolution Strategies</title>
 <link>https://www.semanticscholar.org/paper/222ca26de765199e6e5d3a810007601163894757</link>
 <guid isPermaLink="false">222ca26de765199e6e5d3a810007601163894757</guid>
-<description>By Akshat Gupta. . (Met: Akshat Gupta) arXiv:2610.35865</description>
+<description>By Akshat Gupta. arXiv.org. (Met: Akshat Gupta) arXiv:2610.35865</description>
 <pw:authors>Akshat Gupta</pw:authors>
 <pw:met>Akshat Gupta</pw:met>
 <pw:relationships>Akshat Gupta=met</pw:relationships>
-<pw:venue></pw:venue>
+<pw:venue>arXiv.org</pw:venue>
 <pw:arxiv>2610.35865</pw:arxiv>
 <pw:date>2026-10-26</pw:date>
 <pw:year>2026</pw:year>
@@ -3376,11 +3375,11 @@
 <title>ARENA: Active Region attENtion Aggregation for interpretable solar flare prediction</title>
 <link>https://www.semanticscholar.org/paper/0bb3219d5bfe1183b2be314f7f9b49ed88293c27</link>
 <guid isPermaLink="false">0bb3219d5bfe1183b2be314f7f9b49ed88293c27</guid>
-<description>By Luis Bauer, A. Kofler, A. Asensio Ramos, A. Venkataramanasastry, V. Martínez Pillet, B. Schölkopf. . (Met: Bernhard Schölkopf) arXiv:2610.32758</description>
+<description>By Luis Bauer, A. Kofler, A. Asensio Ramos, A. Venkataramanasastry, V. Martínez Pillet, B. Schölkopf. arXiv.org. (Met: Bernhard Schölkopf) arXiv:2610.32758</description>
 <pw:authors>Luis Bauer, A. Kofler, A. Asensio Ramos, A. Venkataramanasastry, V. Martínez Pillet, B. Schölkopf</pw:authors>
 <pw:met>Bernhard Schölkopf</pw:met>
 <pw:relationships>Bernhard Schölkopf=following</pw:relationships>
-<pw:venue></pw:venue>
+<pw:venue>arXiv.org</pw:venue>
 <pw:arxiv>2610.32758</pw:arxiv>
 <pw:date>2026-10-23</pw:date>
 <pw:year>2026</pw:year>
@@ -3404,11 +3403,11 @@
 <title>A Quadratic Lens on Muon's Polar Update: Benefits, Pitfalls, and the Role of Newton-Schulz</title>
 <link>https://www.semanticscholar.org/paper/014ec3cc4b820d7e05360fabb858e6f74c5ee6ed</link>
 <guid isPermaLink="false">014ec3cc4b820d7e05360fabb858e6f74c5ee6ed</guid>
-<description>By Egor Shulgin, Sam Laing, Antonio Orvieto, Peter Richtárik. . (Met: Antonio Orvieto) arXiv:2610.30280</description>
+<description>By Egor Shulgin, Sam Laing, Antonio Orvieto, Peter Richtárik. arXiv.org. (Met: Antonio Orvieto) arXiv:2610.30280</description>
 <pw:authors>Egor Shulgin, Sam Laing, Antonio Orvieto, Peter Richtárik</pw:authors>
 <pw:met>Antonio Orvieto</pw:met>
 <pw:relationships>Antonio Orvieto=following</pw:relationships>
-<pw:venue></pw:venue>
+<pw:venue>arXiv.org</pw:venue>
 <pw:arxiv>2610.30280</pw:arxiv>
 <pw:date>2026-10-21</pw:date>
 <pw:year>2026</pw:year>
@@ -3418,11 +3417,11 @@
 <title>Loopholing All the Way: Language Modeling with pure Self-Conditioning</title>
 <link>https://www.semanticscholar.org/paper/6dfbe08fed772ea53029600effedabdaf2fd76db</link>
 <guid isPermaLink="false">6dfbe08fed772ea53029600effedabdaf2fd76db</guid>
-<description>By Adrien Deschenaux, Nadezhda Ilieva, Justin Deschenaux, Manuel Madeira, D. Thanou, Aurélien Lucchi, Antonio Orvieto, Caglar Gulcehre, P. Frossard. . (Met: Antonio Orvieto, Caglar Gulcehre) arXiv:2610.30068</description>
+<description>By Adrien Deschenaux, Nadezhda Ilieva, Justin Deschenaux, Manuel Madeira, D. Thanou, Aurélien Lucchi, Antonio Orvieto, Caglar Gulcehre, P. Frossard. arXiv.org. (Met: Antonio Orvieto, Caglar Gulcehre) arXiv:2610.30068</description>
 <pw:authors>Adrien Deschenaux, Nadezhda Ilieva, Justin Deschenaux, Manuel Madeira, D. Thanou, Aurélien Lucchi, Antonio Orvieto, Caglar Gulcehre, P. Frossard</pw:authors>
 <pw:met>Antonio Orvieto, Caglar Gulcehre</pw:met>
 <pw:relationships>Antonio Orvieto=following|Caglar Gulcehre=following</pw:relationships>
-<pw:venue></pw:venue>
+<pw:venue>arXiv.org</pw:venue>
 <pw:arxiv>2610.30068</pw:arxiv>
 <pw:date>2026-10-21</pw:date>
 <pw:year>2026</pw:year>
@@ -3432,11 +3431,11 @@
 <title>T-DIG: Text-Conditioned Diversity for Image Generation</title>
 <link>https://www.semanticscholar.org/paper/b3146f351e3f025f9751640323bf1ec55bbbd8e9</link>
 <guid isPermaLink="false">b3146f351e3f025f9751640323bf1ec55bbbd8e9</guid>
-<description>By Simran Khanuja, Rohit Gandikota, Gaurav Parmar, Graham Neubig. . (Met: Graham Neubig) arXiv:2610.29003</description>
+<description>By Simran Khanuja, Rohit Gandikota, Gaurav Parmar, Graham Neubig. arXiv.org. (Met: Graham Neubig) arXiv:2610.29003</description>
 <pw:authors>Simran Khanuja, Rohit Gandikota, Gaurav Parmar, Graham Neubig</pw:authors>
 <pw:met>Graham Neubig</pw:met>
 <pw:relationships>Graham Neubig=following</pw:relationships>
-<pw:venue></pw:venue>
+<pw:venue>arXiv.org</pw:venue>
 <pw:arxiv>2610.29003</pw:arxiv>
 <pw:date>2026-10-21</pw:date>
 <pw:year>2026</pw:year>
@@ -3446,11 +3445,11 @@
 <title>CulturalRiddles: A Multicultural Benchmark of Riddles</title>
 <link>https://www.semanticscholar.org/paper/b9cf9ad49e35e74df777c59808a42eb16443ff5e</link>
 <guid isPermaLink="false">b9cf9ad49e35e74df777c59808a42eb16443ff5e</guid>
-<description>By My Chiffon Nguyen, Tian-Yi Hu, Vinod Anbalagan, Henry Gagnier, Pouya Sadeghi, Farah Abdou, Aston C. Garratt, Diego F. M. Oliveira, Tidor-Vlad Pricope, Isaac Saxton-Knight et al.. . (Met: Hanna Yukhymenko, Marzieh Fadaee) arXiv:2610.29968</description>
+<description>By My Chiffon Nguyen, Tian-Yi Hu, Vinod Anbalagan, Henry Gagnier, Pouya Sadeghi, Farah Abdou, Aston C. Garratt, Diego F. M. Oliveira, Tidor-Vlad Pricope, Isaac Saxton-Knight et al.. arXiv.org. (Met: Hanna Yukhymenko, Marzieh Fadaee) arXiv:2610.29968</description>
 <pw:authors>My Chiffon Nguyen, Tian-Yi Hu, Vinod Anbalagan, Henry Gagnier, Pouya Sadeghi, Farah Abdou, Aston C. Garratt, Diego F. M. Oliveira, Tidor-Vlad Pricope, Isaac Saxton-Knight et al.</pw:authors>
 <pw:met>Hanna Yukhymenko, Marzieh Fadaee</pw:met>
 <pw:relationships>Hanna Yukhymenko=met|Marzieh Fadaee=following</pw:relationships>
-<pw:venue></pw:venue>
+<pw:venue>arXiv.org</pw:venue>
 <pw:arxiv>2610.29968</pw:arxiv>
 <pw:date>2026-10-21</pw:date>
 <pw:year>2026</pw:year>
@@ -3460,11 +3459,11 @@
 <title>Retrieval Augmented Generation Compositionality</title>
 <link>https://www.semanticscholar.org/paper/a7603cfbb2a5283ee8c62bb1658b024877bf2006</link>
 <guid isPermaLink="false">a7603cfbb2a5283ee8c62bb1658b024877bf2006</guid>
-<description>By Ido Levy, Segev Shlomov, Leshem Choshen. . (Met: Leshem Choshen) arXiv:2610.29722</description>
+<description>By Ido Levy, Segev Shlomov, Leshem Choshen. arXiv.org. (Met: Leshem Choshen) arXiv:2610.29722</description>
 <pw:authors>Ido Levy, Segev Shlomov, Leshem Choshen</pw:authors>
 <pw:met>Leshem Choshen</pw:met>
 <pw:relationships>Leshem Choshen=met</pw:relationships>
-<pw:venue></pw:venue>
+<pw:venue>arXiv.org</pw:venue>
 <pw:arxiv>2610.29722</pw:arxiv>
 <pw:date>2026-10-21</pw:date>
 <pw:year>2026</pw:year>
@@ -3474,11 +3473,11 @@
 <title>Same Beliefs, Different Policies: Learning Reusable Representations for Early Stopping in LLM Reasoning</title>
 <link>https://www.semanticscholar.org/paper/c8df8520064ceb91113b5f848880cafe3e910d53</link>
 <guid isPermaLink="false">c8df8520064ceb91113b5f848880cafe3e910d53</guid>
-<description>By Jingwei Ni, Dmitry Abulkhanov, V. Smirnov, Markus Leippold, Elliott Ash, Timothy Baldwin, Artem Shelmanov, Mrinmaya Sachan. . (Met: Mrinmaya Sachan) arXiv:2610.30450</description>
+<description>By Jingwei Ni, Dmitry Abulkhanov, V. Smirnov, Markus Leippold, Elliott Ash, Timothy Baldwin, Artem Shelmanov, Mrinmaya Sachan. arXiv.org. (Met: Mrinmaya Sachan) arXiv:2610.30450</description>
 <pw:authors>Jingwei Ni, Dmitry Abulkhanov, V. Smirnov, Markus Leippold, Elliott Ash, Timothy Baldwin, Artem Shelmanov, Mrinmaya Sachan</pw:authors>
 <pw:met>Mrinmaya Sachan</pw:met>
 <pw:relationships>Mrinmaya Sachan=met</pw:relationships>
-<pw:venue></pw:venue>
+<pw:venue>arXiv.org</pw:venue>
 <pw:arxiv>2610.30450</pw:arxiv>
 <pw:date>2026-10-21</pw:date>
 <pw:year>2026</pw:year>
@@ -3488,11 +3487,11 @@
 <title>Binary Discrete Diffusion: Candidate-Set Diffusion for Logic and Planning Tasks</title>
 <link>https://www.semanticscholar.org/paper/6c7bba713286ed8098f8602da07f774d545e75ab</link>
 <guid isPermaLink="false">6c7bba713286ed8098f8602da07f774d545e75ab</guid>
-<description>By Rodrigo Casado Noguerales, Dimitri von Rütte, B. Schölkopf, Thomas Hofmann, Aran Raoufi. . (Met: Bernhard Schölkopf) arXiv:2610.28543</description>
+<description>By Rodrigo Casado Noguerales, Dimitri von Rütte, B. Schölkopf, Thomas Hofmann, Aran Raoufi. arXiv.org. (Met: Bernhard Schölkopf) arXiv:2610.28543</description>
 <pw:authors>Rodrigo Casado Noguerales, Dimitri von Rütte, B. Schölkopf, Thomas Hofmann, Aran Raoufi</pw:authors>
 <pw:met>Bernhard Schölkopf</pw:met>
 <pw:relationships>Bernhard Schölkopf=following</pw:relationships>
-<pw:venue></pw:venue>
+<pw:venue>arXiv.org</pw:venue>
 <pw:arxiv>2610.28543</pw:arxiv>
 <pw:date>2026-10-20</pw:date>
 <pw:year>2026</pw:year>
@@ -3502,11 +3501,11 @@
 <title>MoDDiT: Simple Token Routing in Diffusion Transformers</title>
 <link>https://www.semanticscholar.org/paper/8990841a61f2e790c6850fa8f4ac90afcdad8477</link>
 <guid isPermaLink="false">8990841a61f2e790c6850fa8f4ac90afcdad8477</guid>
-<description>By Jarek Liesen, M. Jackson, Benjamin Ellis, S. Whiteson, J. Foerster. . (Met: Jakob Foerster) arXiv:2610.28086</description>
+<description>By Jarek Liesen, M. Jackson, Benjamin Ellis, S. Whiteson, J. Foerster. arXiv.org. (Met: Jakob Foerster) arXiv:2610.28086</description>
 <pw:authors>Jarek Liesen, M. Jackson, Benjamin Ellis, S. Whiteson, J. Foerster</pw:authors>
 <pw:met>Jakob Foerster</pw:met>
 <pw:relationships>Jakob Foerster=following</pw:relationships>
-<pw:venue></pw:venue>
+<pw:venue>arXiv.org</pw:venue>
 <pw:arxiv>2610.28086</pw:arxiv>
 <pw:date>2026-10-20</pw:date>
 <pw:year>2026</pw:year>
@@ -3530,11 +3529,11 @@
 <title>SkillEval: Learning Interpretable Ability Profiles of LLMs via Cognitive Diagnosis Models</title>
 <link>https://www.semanticscholar.org/paper/c0096e713ce2e24ed611687f0373e398547e82f3</link>
 <guid isPermaLink="false">c0096e713ce2e24ed611687f0373e398547e82f3</guid>
-<description>By Berke Arda, Peng Cui, Q. Zheng, R. Debelak, Mubashara Akhtar, Mrinmaya Sachan. . (Met: Mrinmaya Sachan) arXiv:2610.28767</description>
+<description>By Berke Arda, Peng Cui, Q. Zheng, R. Debelak, Mubashara Akhtar, Mrinmaya Sachan. arXiv.org. (Met: Mrinmaya Sachan) arXiv:2610.28767</description>
 <pw:authors>Berke Arda, Peng Cui, Q. Zheng, R. Debelak, Mubashara Akhtar, Mrinmaya Sachan</pw:authors>
 <pw:met>Mrinmaya Sachan</pw:met>
 <pw:relationships>Mrinmaya Sachan=met</pw:relationships>
-<pw:venue></pw:venue>
+<pw:venue>arXiv.org</pw:venue>
 <pw:arxiv>2610.28767</pw:arxiv>
 <pw:date>2026-10-20</pw:date>
 <pw:year>2026</pw:year>
@@ -3586,11 +3585,11 @@
 <title>Assertion and Belief: Moore's Paradox in Language Models</title>
 <link>https://www.semanticscholar.org/paper/774cfbf43f6d58cf27d39a09db61ad8c1be064ff</link>
 <guid isPermaLink="false">774cfbf43f6d58cf27d39a09db61ad8c1be064ff</guid>
-<description>By A. Zheng, Wei-Li Cao, Fangcong Yin, David I. Beaver, Junyi Jessy Li. . (Met: Junyi Jessy Li) arXiv:2610.25586</description>
+<description>By A. Zheng, Wei-Li Cao, Fangcong Yin, David I. Beaver, Junyi Jessy Li. arXiv.org. (Met: Junyi Jessy Li) arXiv:2610.25586</description>
 <pw:authors>A. Zheng, Wei-Li Cao, Fangcong Yin, David I. Beaver, Junyi Jessy Li</pw:authors>
 <pw:met>Junyi Jessy Li</pw:met>
 <pw:relationships>Junyi Jessy Li=following</pw:relationships>
-<pw:venue></pw:venue>
+<pw:venue>arXiv.org</pw:venue>
 <pw:arxiv>2610.25586</pw:arxiv>
 <pw:date>2026-10-18</pw:date>
 <pw:year>2026</pw:year>
@@ -3614,11 +3613,11 @@
 <title>AM-Bench: A Unified Taxonomy and Evaluation Suite for Agentic Misalignment</title>
 <link>https://www.semanticscholar.org/paper/e1406aa71abd7660239e7389460e148bce52e53b</link>
 <guid isPermaLink="false">e1406aa71abd7660239e7389460e148bce52e53b</guid>
-<description>By Er-Ni Zhang, Terry Jingchen Zhang, C. Ugwuanyi, Jerick Shi, B. Schölkopf, Zhijing Jin. . (Met: Bernhard Schölkopf) arXiv:2610.24264</description>
+<description>By Er-Ni Zhang, Terry Jingchen Zhang, C. Ugwuanyi, Jerick Shi, B. Schölkopf, Zhijing Jin. arXiv.org. (Met: Bernhard Schölkopf) arXiv:2610.24264</description>
 <pw:authors>Er-Ni Zhang, Terry Jingchen Zhang, C. Ugwuanyi, Jerick Shi, B. Schölkopf, Zhijing Jin</pw:authors>
 <pw:met>Bernhard Schölkopf</pw:met>
 <pw:relationships>Bernhard Schölkopf=following</pw:relationships>
-<pw:venue></pw:venue>
+<pw:venue>arXiv.org</pw:venue>
 <pw:arxiv>2610.24264</pw:arxiv>
 <pw:date>2026-10-16</pw:date>
 <pw:year>2026</pw:year>
@@ -3628,11 +3627,11 @@
 <title>TUPLE-Bench: Evaluating and Mitigating Privacy-Utility Trade-offs in Typed Decision Models</title>
 <link>https://www.semanticscholar.org/paper/ecd177b0d10ea5f0ff80b0dc236dc8b43eca355c</link>
 <guid isPermaLink="false">ecd177b0d10ea5f0ff80b0dc236dc8b43eca355c</guid>
-<description>By Yi-Qu Yang, Q. Zheng, Yang Tian, Yu Fan, Elliott Ash. . (Met: Elliott Ash) arXiv:2610.23668</description>
+<description>By Yi-Qu Yang, Q. Zheng, Yang Tian, Yu Fan, Elliott Ash. arXiv.org. (Met: Elliott Ash) arXiv:2610.23668</description>
 <pw:authors>Yi-Qu Yang, Q. Zheng, Yang Tian, Yu Fan, Elliott Ash</pw:authors>
 <pw:met>Elliott Ash</pw:met>
 <pw:relationships>Elliott Ash=following</pw:relationships>
-<pw:venue></pw:venue>
+<pw:venue>arXiv.org</pw:venue>
 <pw:arxiv>2610.23668</pw:arxiv>
 <pw:date>2026-10-16</pw:date>
 <pw:year>2026</pw:year>
@@ -3684,11 +3683,11 @@
 <title>Learning Rewards in Strategic Games</title>
 <link>https://www.semanticscholar.org/paper/42b74e4e3bbad0d122b31d241c619de5d46cb92e</link>
 <guid isPermaLink="false">42b74e4e3bbad0d122b31d241c619de5d46cb92e</guid>
-<description>By Antoine Bergerault, Cyrille Kone, Giorgia Ramponi. . (Met: Giorgia Ramponi) arXiv:2610.21912</description>
+<description>By Antoine Bergerault, Cyrille Kone, Giorgia Ramponi. arXiv.org. (Met: Giorgia Ramponi) arXiv:2610.21912</description>
 <pw:authors>Antoine Bergerault, Cyrille Kone, Giorgia Ramponi</pw:authors>
 <pw:met>Giorgia Ramponi</pw:met>
 <pw:relationships>Giorgia Ramponi=following</pw:relationships>
-<pw:venue></pw:venue>
+<pw:venue>arXiv.org</pw:venue>
 <pw:arxiv>2610.21912</pw:arxiv>
 <pw:date>2026-10-15</pw:date>
 <pw:year>2026</pw:year>
@@ -3698,11 +3697,11 @@
 <title>ActICL: Post-Training for Agentic Multimodal In-Context Learning</title>
 <link>https://www.semanticscholar.org/paper/52b9ae59a8ebb1cc69c86a142eabcfa9f1cd5d34</link>
 <guid isPermaLink="false">52b9ae59a8ebb1cc69c86a142eabcfa9f1cd5d34</guid>
-<description>By Yanshu Li, Rui-Xiang Tang, Junyi Jessy Li, Elias Stengel-Eskin. . (Met: Junyi Jessy Li) arXiv:2610.19475</description>
+<description>By Yanshu Li, Rui-Xiang Tang, Junyi Jessy Li, Elias Stengel-Eskin. arXiv.org. (Met: Junyi Jessy Li) arXiv:2610.19475</description>
 <pw:authors>Yanshu Li, Rui-Xiang Tang, Junyi Jessy Li, Elias Stengel-Eskin</pw:authors>
 <pw:met>Junyi Jessy Li</pw:met>
 <pw:relationships>Junyi Jessy Li=following</pw:relationships>
-<pw:venue></pw:venue>
+<pw:venue>arXiv.org</pw:venue>
 <pw:arxiv>2610.19475</pw:arxiv>
 <pw:date>2026-10-14</pw:date>
 <pw:year>2026</pw:year>
@@ -3726,11 +3725,11 @@
 <title>Into the Unknown: Benchmarking AI agents on open scientific research problems</title>
 <link>https://www.semanticscholar.org/paper/611e2ebd6b2d456401c46912f73ba32034fb2930</link>
 <guid isPermaLink="false">611e2ebd6b2d456401c46912f73ba32034fb2930</guid>
-<description>By Seungone Kim, Jia-Yi Geng, Young-Jun Lee, Bo Liu, J. Suk, N. Lubbers, M. Wood, M. Noack, Yong-Xin Yao, Yuan-Ming Shi et al.. . (Met: Graham Neubig) arXiv:2610.19159</description>
+<description>By Seungone Kim, Jia-Yi Geng, Young-Jun Lee, Bo Liu, J. Suk, N. Lubbers, M. Wood, M. Noack, Yong-Xin Yao, Yuan-Ming Shi et al.. arXiv.org. (Met: Graham Neubig) arXiv:2610.19159</description>
 <pw:authors>Seungone Kim, Jia-Yi Geng, Young-Jun Lee, Bo Liu, J. Suk, N. Lubbers, M. Wood, M. Noack, Yong-Xin Yao, Yuan-Ming Shi et al.</pw:authors>
 <pw:met>Graham Neubig</pw:met>
 <pw:relationships>Graham Neubig=following</pw:relationships>
-<pw:venue></pw:venue>
+<pw:venue>arXiv.org</pw:venue>
 <pw:arxiv>2610.19159</pw:arxiv>
 <pw:date>2026-10-13</pw:date>
 <pw:year>2026</pw:year>
@@ -3740,11 +3739,11 @@
 <title>DUALVIEW: Leveraging Broad and Output-Specific Evidence for LLM-based Multi-Output Text Regression</title>
 <link>https://www.semanticscholar.org/paper/73bad943e7fea95ceb84aaae57eefe031253e212</link>
 <guid isPermaLink="false">73bad943e7fea95ceb84aaae57eefe031253e212</guid>
-<description>By Yi-Heng Su, Junyi Jessy Li, Matthew Lease. . (Met: Junyi Jessy Li) arXiv:2610.19206</description>
+<description>By Yi-Heng Su, Junyi Jessy Li, Matthew Lease. arXiv.org. (Met: Junyi Jessy Li) arXiv:2610.19206</description>
 <pw:authors>Yi-Heng Su, Junyi Jessy Li, Matthew Lease</pw:authors>
 <pw:met>Junyi Jessy Li</pw:met>
 <pw:relationships>Junyi Jessy Li=following</pw:relationships>
-<pw:venue></pw:venue>
+<pw:venue>arXiv.org</pw:venue>
 <pw:arxiv>2610.19206</pw:arxiv>
 <pw:date>2026-10-13</pw:date>
 <pw:year>2026</pw:year>
@@ -3754,11 +3753,11 @@
 <title>Copy-Paste Language Models</title>
 <link>https://www.semanticscholar.org/paper/6867521c163c5da37a71d9a51fa5467b78b52a06</link>
 <guid isPermaLink="false">6867521c163c5da37a71d9a51fa5467b78b52a06</guid>
-<description>By Nathan Godey, Yoav Artzi. . (Met: Nathan Godey) arXiv:2610.19247</description>
+<description>By Nathan Godey, Yoav Artzi. arXiv.org. (Met: Nathan Godey) arXiv:2610.19247</description>
 <pw:authors>Nathan Godey, Yoav Artzi</pw:authors>
 <pw:met>Nathan Godey</pw:met>
 <pw:relationships>Nathan Godey=met</pw:relationships>
-<pw:venue></pw:venue>
+<pw:venue>arXiv.org</pw:venue>
 <pw:arxiv>2610.19247</pw:arxiv>
 <pw:date>2026-10-13</pw:date>
 <pw:year>2026</pw:year>
@@ -3782,11 +3781,11 @@
 <title>DuoDiscover: Scaling Autonomous Discovery Beyond the Evaluation Bottleneck</title>
 <link>https://www.semanticscholar.org/paper/db03a18610d7563d87d830006a18d2484280f9aa</link>
 <guid isPermaLink="false">db03a18610d7563d87d830006a18d2484280f9aa</guid>
-<description>By Shubham Agarwal, Akshat Gupta, Mike Heddes, Dilara Soylu, Rui Meng, Patrick Tser Jern Kon, Jie-Feng Chen, Mert Cemri, Shu Liu, Abe Gonzalez et al.. . (Met: Akshat Gupta) arXiv:2610.17184</description>
+<description>By Shubham Agarwal, Akshat Gupta, Mike Heddes, Dilara Soylu, Rui Meng, Patrick Tser Jern Kon, Jie-Feng Chen, Mert Cemri, Shu Liu, Abe Gonzalez et al.. arXiv.org. (Met: Akshat Gupta) arXiv:2610.17184</description>
 <pw:authors>Shubham Agarwal, Akshat Gupta, Mike Heddes, Dilara Soylu, Rui Meng, Patrick Tser Jern Kon, Jie-Feng Chen, Mert Cemri, Shu Liu, Abe Gonzalez et al.</pw:authors>
 <pw:met>Akshat Gupta</pw:met>
 <pw:relationships>Akshat Gupta=met</pw:relationships>
-<pw:venue></pw:venue>
+<pw:venue>arXiv.org</pw:venue>
 <pw:arxiv>2610.17184</pw:arxiv>
 <pw:date>2026-10-12</pw:date>
 <pw:year>2026</pw:year>
@@ -3796,11 +3795,11 @@
 <title>Scaling Inference-Time Compute with Teams of Coding Agents</title>
 <link>https://www.semanticscholar.org/paper/024e959e1c4d8d4730a3f92d405a2e787a7b8181</link>
 <guid isPermaLink="false">024e959e1c4d8d4730a3f92d405a2e787a7b8181</guid>
-<description>By Keenan Samway, Daniel D'Souza, O. D. Domingues, Marzieh Fadaee, Tan Yi-Chern, Nouha Dziri. . (Met: Marzieh Fadaee) arXiv:2610.17471</description>
-<pw:authors>Keenan Samway, Daniel D'Souza, O. D. Domingues, Marzieh Fadaee, Tan Yi-Chern, Nouha Dziri</pw:authors>
+<description>By Keenan Samway, Daniel D'Souza, O. D. Domingues, Marzieh Fadaee, Y. Tan, Nouha Dziri. arXiv.org. (Met: Marzieh Fadaee) arXiv:2610.17471</description>
+<pw:authors>Keenan Samway, Daniel D'Souza, O. D. Domingues, Marzieh Fadaee, Y. Tan, Nouha Dziri</pw:authors>
 <pw:met>Marzieh Fadaee</pw:met>
 <pw:relationships>Marzieh Fadaee=following</pw:relationships>
-<pw:venue></pw:venue>
+<pw:venue>arXiv.org</pw:venue>
 <pw:arxiv>2610.17471</pw:arxiv>
 <pw:date>2026-10-12</pw:date>
 <pw:year>2026</pw:year>
@@ -3810,11 +3809,11 @@
 <title>IsoVRBench: Video Reward Modeling Without Human Feedback</title>
 <link>https://www.semanticscholar.org/paper/52e9b5ce4d3592bf1ff3477803688308d52a8560</link>
 <guid isPermaLink="false">52e9b5ce4d3592bf1ff3477803688308d52a8560</guid>
-<description>By S. Li, Jacqueline He, Jia-Hui Chen, Sreya . Dutta Roy, Y. Tsvetkov, Luke S. Zettlemoyer, Marjan Ghazvininejad, Xiao-Chuang Han. . (Met: Xiaochuang Han) arXiv:2610.17234</description>
+<description>By S. Li, Jacqueline He, Jia-Hui Chen, Sreya . Dutta Roy, Y. Tsvetkov, Luke S. Zettlemoyer, Marjan Ghazvininejad, Xiao-Chuang Han. arXiv.org. (Met: Xiaochuang Han) arXiv:2610.17234</description>
 <pw:authors>S. Li, Jacqueline He, Jia-Hui Chen, Sreya . Dutta Roy, Y. Tsvetkov, Luke S. Zettlemoyer, Marjan Ghazvininejad, Xiao-Chuang Han</pw:authors>
 <pw:met>Xiaochuang Han</pw:met>
 <pw:relationships>Xiaochuang Han=following</pw:relationships>
-<pw:venue></pw:venue>
+<pw:venue>arXiv.org</pw:venue>
 <pw:arxiv>2610.17234</pw:arxiv>
 <pw:date>2026-10-12</pw:date>
 <pw:year>2026</pw:year>
@@ -3824,11 +3823,11 @@
 <title>Latent Taxonomies: How Property Induction Develops in Language Model Pre-training</title>
 <link>https://www.semanticscholar.org/paper/477e360317f891b5a202493d6163382f1918a4da</link>
 <guid isPermaLink="false">477e360317f891b5a202493d6163382f1918a4da</guid>
-<description>By Jan Sobotka, Ekaterina Goliakova, Marcin Detyniecki, Antoine Bosselut, X. Renard. . (Met: Antoine Bosselut) arXiv:2610.15836</description>
+<description>By Jan Sobotka, Ekaterina Goliakova, Marcin Detyniecki, Antoine Bosselut, X. Renard. arXiv.org. (Met: Antoine Bosselut) arXiv:2610.15836</description>
 <pw:authors>Jan Sobotka, Ekaterina Goliakova, Marcin Detyniecki, Antoine Bosselut, X. Renard</pw:authors>
 <pw:met>Antoine Bosselut</pw:met>
 <pw:relationships>Antoine Bosselut=following</pw:relationships>
-<pw:venue></pw:venue>
+<pw:venue>arXiv.org</pw:venue>
 <pw:arxiv>2610.15836</pw:arxiv>
 <pw:date>2026-10-11</pw:date>
 <pw:year>2026</pw:year>
@@ -3838,11 +3837,11 @@
 <title>Apertus 1.5: From Open Text Models to Open Multimodal Reasoners</title>
 <link>https://www.semanticscholar.org/paper/7b2231c53da0e7e455f7f36774530e9e4097f13e</link>
 <guid isPermaLink="false">7b2231c53da0e7e455f7f36774530e9e4097f13e</guid>
-<description>By Project Apertus Yixuan Xu, Yassine Turki, Vinko Sabolcec, V. Pyatkin, Tommy Chu, Sven Najem-Meyer, Sean F. Carroll, R. Smith, Raphael Kreft, Oscar Alessandro Tazza et al.. . (Met: Antoine Bosselut, Barna Pásztor, Hanna Yukhymenko) arXiv:2610.15542</description>
-<pw:authors>Project Apertus Yixuan Xu, Yassine Turki, Vinko Sabolcec, V. Pyatkin, Tommy Chu, Sven Najem-Meyer, Sean F. Carroll, R. Smith, Raphael Kreft, Oscar Alessandro Tazza et al.</pw:authors>
-<pw:met>Antoine Bosselut, Barna Pásztor, Hanna Yukhymenko</pw:met>
-<pw:relationships>Antoine Bosselut=following|Barna Pásztor=following|Hanna Yukhymenko=met</pw:relationships>
-<pw:venue></pw:venue>
+<description>By Yi-Xuan Xu, Yassine Turki, Vinko Sabolcec, V. Pyatkin, Tommy Chu, Sven Najem-Meyer, Sean F. Carroll, R. Smith, Raphael Kreft, Oscar Alessandro Tazza et al.. arXiv.org. (Met: Barna Pásztor, Hanna Yukhymenko) arXiv:2610.15542</description>
+<pw:authors>Yi-Xuan Xu, Yassine Turki, Vinko Sabolcec, V. Pyatkin, Tommy Chu, Sven Najem-Meyer, Sean F. Carroll, R. Smith, Raphael Kreft, Oscar Alessandro Tazza et al.</pw:authors>
+<pw:met>Barna Pásztor, Hanna Yukhymenko</pw:met>
+<pw:relationships>Barna Pásztor=following|Hanna Yukhymenko=met</pw:relationships>
+<pw:venue>arXiv.org</pw:venue>
 <pw:arxiv>2610.15542</pw:arxiv>
 <pw:date>2026-10-11</pw:date>
 <pw:year>2026</pw:year>
@@ -3880,11 +3879,11 @@
 <title>Scaling Laws for Multimodal Data Mixtures</title>
 <link>https://www.semanticscholar.org/paper/d17e4a71f32e1a9c1557171a8c153b21accbf3d7</link>
 <guid isPermaLink="false">d17e4a71f32e1a9c1557171a8c153b21accbf3d7</guid>
-<description>By Aditi Khandelwal, A. Tarun, Yi-Xuan Xu, Imanol Schlag, Golnoosh Farnadi, Siva Reddy, Luke S. Zettlemoyer, Antoine Bosselut. . (Met: Antoine Bosselut) arXiv:2610.14423</description>
-<pw:authors>Aditi Khandelwal, A. Tarun, Yi-Xuan Xu, Imanol Schlag, Golnoosh Farnadi, Siva Reddy, Luke S. Zettlemoyer, Antoine Bosselut</pw:authors>
+<description>By Aditi Khandelwal, A. Tarun, Y. Xu, Imanol Schlag, Golnoosh Farnadi, Siva Reddy, Luke S. Zettlemoyer, Antoine Bosselut. arXiv.org. (Met: Antoine Bosselut) arXiv:2610.14423</description>
+<pw:authors>Aditi Khandelwal, A. Tarun, Y. Xu, Imanol Schlag, Golnoosh Farnadi, Siva Reddy, Luke S. Zettlemoyer, Antoine Bosselut</pw:authors>
 <pw:met>Antoine Bosselut</pw:met>
 <pw:relationships>Antoine Bosselut=following</pw:relationships>
-<pw:venue></pw:venue>
+<pw:venue>arXiv.org</pw:venue>
 <pw:arxiv>2610.14423</pw:arxiv>
 <pw:date>2026-10-10</pw:date>
 <pw:year>2026</pw:year>
@@ -3894,11 +3893,11 @@
 <title>Overcoming Data Imbalances with Expert Selection Biases</title>
 <link>https://www.semanticscholar.org/paper/ef526910a17879a967adb808b8b9df5b2f3d2604</link>
 <guid isPermaLink="false">ef526910a17879a967adb808b8b9df5b2f3d2604</guid>
-<description>By A. Tarun, Clara Meister, Antoine Bosselut. . (Met: Antoine Bosselut, Clara Isabel Meister) arXiv:2610.13370</description>
+<description>By A. Tarun, Clara Meister, Antoine Bosselut. arXiv.org. (Met: Antoine Bosselut, Clara Isabel Meister) arXiv:2610.13370</description>
 <pw:authors>A. Tarun, Clara Meister, Antoine Bosselut</pw:authors>
 <pw:met>Antoine Bosselut, Clara Isabel Meister</pw:met>
 <pw:relationships>Antoine Bosselut=following|Clara Isabel Meister=following</pw:relationships>
-<pw:venue></pw:venue>
+<pw:venue>arXiv.org</pw:venue>
 <pw:arxiv>2610.13370</pw:arxiv>
 <pw:date>2026-10-09</pw:date>
 <pw:year>2026</pw:year>
@@ -3908,11 +3907,11 @@
 <title>Not Just an Evaluation: A Case Study of Discourse Particle Sensitivity in Language Models</title>
 <link>https://www.semanticscholar.org/paper/164db23aaf579f2b98a6d5c7a36cd2caea666389</link>
 <guid isPermaLink="false">164db23aaf579f2b98a6d5c7a36cd2caea666389</guid>
-<description>By William Sheffield, Jia-Hui Chen, Amy Zhang, Alex Warstadt, Junyi Jessy Li, Kanishka Misra. . (Met: Junyi Jessy Li) arXiv:2610.13794</description>
+<description>By William Sheffield, Jia-Hui Chen, Amy Zhang, Alex Warstadt, Junyi Jessy Li, Kanishka Misra. arXiv.org. (Met: Junyi Jessy Li) arXiv:2610.13794</description>
 <pw:authors>William Sheffield, Jia-Hui Chen, Amy Zhang, Alex Warstadt, Junyi Jessy Li, Kanishka Misra</pw:authors>
 <pw:met>Junyi Jessy Li</pw:met>
 <pw:relationships>Junyi Jessy Li=following</pw:relationships>
-<pw:venue></pw:venue>
+<pw:venue>arXiv.org</pw:venue>
 <pw:arxiv>2610.13794</pw:arxiv>
 <pw:date>2026-10-09</pw:date>
 <pw:year>2026</pw:year>
@@ -3922,11 +3921,11 @@
 <title>Agentic Large Language Models</title>
 <link>https://www.semanticscholar.org/paper/991e5cb791974647a648ea21b0b5fa56b8a40d68</link>
 <guid isPermaLink="false">991e5cb791974647a648ea21b0b5fa56b8a40d68</guid>
-<description>By Max Van Duijn, Michiel van der Meer, A. Plaat, Niki van Stein. . (Met: Michiel van der Meer) arXiv:2610.13455</description>
+<description>By Max Van Duijn, Michiel van der Meer, A. Plaat, Niki van Stein. arXiv.org. (Met: Michiel van der Meer) arXiv:2610.13455</description>
 <pw:authors>Max Van Duijn, Michiel van der Meer, A. Plaat, Niki van Stein</pw:authors>
 <pw:met>Michiel van der Meer</pw:met>
 <pw:relationships>Michiel van der Meer=met</pw:relationships>
-<pw:venue></pw:venue>
+<pw:venue>arXiv.org</pw:venue>
 <pw:arxiv>2610.13455</pw:arxiv>
 <pw:date>2026-10-09</pw:date>
 <pw:year>2026</pw:year>
@@ -3936,11 +3935,11 @@
 <title>Language-Specific Effects of Tokenizer Choice in Multilingual Language Models</title>
 <link>https://www.semanticscholar.org/paper/4929f866efd5ed1ec540ec0f654fdb0f0aa1ae2b</link>
 <guid isPermaLink="false">4929f866efd5ed1ec540ec0f654fdb0f0aa1ae2b</guid>
-<description>By Clara Meister, G. Altintas, Antoine Bosselut. . (Met: Antoine Bosselut, Clara Isabel Meister) arXiv:2610.12144</description>
+<description>By Clara Meister, G. Altintas, Antoine Bosselut. arXiv.org. (Met: Antoine Bosselut, Clara Isabel Meister) arXiv:2610.12144</description>
 <pw:authors>Clara Meister, G. Altintas, Antoine Bosselut</pw:authors>
 <pw:met>Antoine Bosselut, Clara Isabel Meister</pw:met>
 <pw:relationships>Antoine Bosselut=following|Clara Isabel Meister=following</pw:relationships>
-<pw:venue></pw:venue>
+<pw:venue>arXiv.org</pw:venue>
 <pw:arxiv>2610.12144</pw:arxiv>
 <pw:date>2026-10-08</pw:date>
 <pw:year>2026</pw:year>
@@ -3950,11 +3949,11 @@
 <title>Q-Shaped Options for Hierarchical Reinforcement Learning</title>
 <link>https://www.semanticscholar.org/paper/8e3044d2edda7416653e1cf820c2297ef8dfcd73</link>
 <guid isPermaLink="false">8e3044d2edda7416653e1cf820c2297ef8dfcd73</guid>
-<description>By Clarisse Wibault, A. Gorceix, Antonio León Villares, Alexey Zakharov, Evangelos Chatzaroulas, Michael T. Matthews, E. Pignatelli, J. Foerster. . (Met: Jakob Foerster) arXiv:2610.12135</description>
+<description>By Clarisse Wibault, A. Gorceix, Antonio León Villares, Alexey Zakharov, Evangelos Chatzaroulas, Michael T. Matthews, E. Pignatelli, J. Foerster. arXiv.org. (Met: Jakob Foerster) arXiv:2610.12135</description>
 <pw:authors>Clarisse Wibault, A. Gorceix, Antonio León Villares, Alexey Zakharov, Evangelos Chatzaroulas, Michael T. Matthews, E. Pignatelli, J. Foerster</pw:authors>
 <pw:met>Jakob Foerster</pw:met>
 <pw:relationships>Jakob Foerster=following</pw:relationships>
-<pw:venue></pw:venue>
+<pw:venue>arXiv.org</pw:venue>
 <pw:arxiv>2610.12135</pw:arxiv>
 <pw:date>2026-10-08</pw:date>
 <pw:year>2026</pw:year>
@@ -3964,11 +3963,11 @@
 <title>Estimating Great Expectations Under Autoregressive Language Models with Potentials</title>
 <link>https://www.semanticscholar.org/paper/00be5ef55c867402fe343bf0d0000cc0d0625727</link>
 <guid isPermaLink="false">00be5ef55c867402fe343bf0d0000cc0d0625727</guid>
-<description>By F. Re, Shubhangi Ghosh, Tim Vieira, Ryan Cotterell. . (Met: Tim Vieira) arXiv:2610.11399</description>
+<description>By F. Re, Shubhangi Ghosh, Tim Vieira, Ryan Cotterell. arXiv.org. (Met: Tim Vieira) arXiv:2610.11399</description>
 <pw:authors>F. Re, Shubhangi Ghosh, Tim Vieira, Ryan Cotterell</pw:authors>
 <pw:met>Tim Vieira</pw:met>
 <pw:relationships>Tim Vieira=following</pw:relationships>
-<pw:venue></pw:venue>
+<pw:venue>arXiv.org</pw:venue>
 <pw:arxiv>2610.11399</pw:arxiv>
 <pw:date>2026-10-08</pw:date>
 <pw:year>2026</pw:year>
@@ -3978,11 +3977,11 @@
 <title>DSReg: Provably Recovering Individual World Latents without Reconstruction</title>
 <link>https://www.semanticscholar.org/paper/0afe814a99b13172fba2ae15e84e3e508c65631d</link>
 <guid isPermaLink="false">0afe814a99b13172fba2ae15e84e3e508c65631d</guid>
-<description>By Yujia Zheng, David A. Klindt, Randall Balestriero, B. Schölkopf. . (Met: Bernhard Schölkopf) arXiv:2610.09457</description>
+<description>By Yujia Zheng, David A. Klindt, Randall Balestriero, B. Schölkopf. arXiv.org. (Met: Bernhard Schölkopf) arXiv:2610.09457</description>
 <pw:authors>Yujia Zheng, David A. Klindt, Randall Balestriero, B. Schölkopf</pw:authors>
 <pw:met>Bernhard Schölkopf</pw:met>
 <pw:relationships>Bernhard Schölkopf=following</pw:relationships>
-<pw:venue></pw:venue>
+<pw:venue>arXiv.org</pw:venue>
 <pw:arxiv>2610.09457</pw:arxiv>
 <pw:date>2026-10-07</pw:date>
 <pw:year>2026</pw:year>
@@ -3992,11 +3991,11 @@
 <title>When Forgetting is not Catastrophic: On the Mechanics of Spurious Forgetting</title>
 <link>https://www.semanticscholar.org/paper/94c62ff59fd1b9e0c71ce6227b431d745f87f61a</link>
 <guid isPermaLink="false">94c62ff59fd1b9e0c71ce6227b431d745f87f61a</guid>
-<description>By Vedant Palit, Florent Draye, Nicolas Zucchet, Zhijing Jin, B. Schölkopf. . (Met: Bernhard Schölkopf) arXiv:2610.08718</description>
+<description>By Vedant Palit, Florent Draye, Nicolas Zucchet, Zhijing Jin, B. Schölkopf. arXiv.org. (Met: Bernhard Schölkopf) arXiv:2610.08718</description>
 <pw:authors>Vedant Palit, Florent Draye, Nicolas Zucchet, Zhijing Jin, B. Schölkopf</pw:authors>
 <pw:met>Bernhard Schölkopf</pw:met>
 <pw:relationships>Bernhard Schölkopf=following</pw:relationships>
-<pw:venue></pw:venue>
+<pw:venue>arXiv.org</pw:venue>
 <pw:arxiv>2610.08718</pw:arxiv>
 <pw:date>2026-10-06</pw:date>
 <pw:year>2026</pw:year>
@@ -4006,11 +4005,11 @@
 <title>Preserving Unstable Modes Through Inverse Dynamics in JEPA World Models</title>
 <link>https://www.semanticscholar.org/paper/8b39cf2adfbecf073108ad70a67b45c0fd6bef67</link>
 <guid isPermaLink="false">8b39cf2adfbecf073108ad70a67b45c0fd6bef67</guid>
-<description>By L. Toso, Yann LeCun, James Anderson, Oumayma Bounou. . (Met: Yann LeCun) arXiv:2610.07540</description>
+<description>By L. Toso, Yann LeCun, James Anderson, Oumayma Bounou. arXiv.org. (Met: Yann LeCun) arXiv:2610.07540</description>
 <pw:authors>L. Toso, Yann LeCun, James Anderson, Oumayma Bounou</pw:authors>
 <pw:met>Yann LeCun</pw:met>
 <pw:relationships>Yann LeCun=following</pw:relationships>
-<pw:venue></pw:venue>
+<pw:venue>arXiv.org</pw:venue>
 <pw:arxiv>2610.07540</pw:arxiv>
 <pw:date>2026-10-06</pw:date>
 <pw:year>2026</pw:year>
@@ -4020,11 +4019,11 @@
 <title>Learning What to Imitate: Entropy-Aware Distribution Mixing</title>
 <link>https://www.semanticscholar.org/paper/99149cb5ca8bcc540386c01af84b8c1ef4b08d04</link>
 <guid isPermaLink="false">99149cb5ca8bcc540386c01af84b8c1ef4b08d04</guid>
-<description>By Juan Garc'ia Giraldo, Matteo Santelmo, E. Durech, Imanol Schlag, V. Pyatkin, Antoine Bosselut. . (Met: Antoine Bosselut) arXiv:2610.06671</description>
+<description>By Juan Garc'ia Giraldo, Matteo Santelmo, E. Durech, Imanol Schlag, V. Pyatkin, Antoine Bosselut. arXiv.org. (Met: Antoine Bosselut) arXiv:2610.06671</description>
 <pw:authors>Juan Garc'ia Giraldo, Matteo Santelmo, E. Durech, Imanol Schlag, V. Pyatkin, Antoine Bosselut</pw:authors>
 <pw:met>Antoine Bosselut</pw:met>
 <pw:relationships>Antoine Bosselut=following</pw:relationships>
-<pw:venue></pw:venue>
+<pw:venue>arXiv.org</pw:venue>
 <pw:arxiv>2610.06671</pw:arxiv>
 <pw:date>2026-10-05</pw:date>
 <pw:year>2026</pw:year>
@@ -4034,11 +4033,11 @@
 <title>LightMTP: Lightweight Latent Multi-Token Prediction</title>
 <link>https://www.semanticscholar.org/paper/89a993b54099d294d6b1c8fb81709a7b9ca021e9</link>
 <guid isPermaLink="false">89a993b54099d294d6b1c8fb81709a7b9ca021e9</guid>
-<description>By Tamara Czinczoll, Julie Kallini, Gerard de Melo, Sha-Ni Chen. . (Met: Julie Kallini) arXiv:2610.06031</description>
+<description>By Tamara Czinczoll, Julie Kallini, Gerard de Melo, Sha-Ni Chen. arXiv.org. (Met: Julie Kallini) arXiv:2610.06031</description>
 <pw:authors>Tamara Czinczoll, Julie Kallini, Gerard de Melo, Sha-Ni Chen</pw:authors>
 <pw:met>Julie Kallini</pw:met>
 <pw:relationships>Julie Kallini=following</pw:relationships>
-<pw:venue></pw:venue>
+<pw:venue>arXiv.org</pw:venue>
 <pw:arxiv>2610.06031</pw:arxiv>
 <pw:date>2026-10-05</pw:date>
 <pw:year>2026</pw:year>
@@ -4048,11 +4047,11 @@
 <title>LRCC: Generalizing Low-Rank Compression with Conditional Computation</title>
 <link>https://www.semanticscholar.org/paper/c56ee452a4c9661ecdfbf6135165a6113c585894</link>
 <guid isPermaLink="false">c56ee452a4c9661ecdfbf6135165a6113c585894</guid>
-<description>By T. Fontanari, Maximo Eduardo Rulli, Federico Alvetreti, Donatella Genovese, Simone Scardapane. . (Met: Maximo Rulli) arXiv:2610.08858</description>
+<description>By T. Fontanari, Maximo Eduardo Rulli, Federico Alvetreti, Donatella Genovese, Simone Scardapane. arXiv.org. (Met: Maximo Rulli) arXiv:2610.08858</description>
 <pw:authors>T. Fontanari, Maximo Eduardo Rulli, Federico Alvetreti, Donatella Genovese, Simone Scardapane</pw:authors>
 <pw:met>Maximo Rulli</pw:met>
 <pw:relationships>Maximo Rulli=met</pw:relationships>
-<pw:venue></pw:venue>
+<pw:venue>arXiv.org</pw:venue>
 <pw:arxiv>2610.08858</pw:arxiv>
 <pw:date>2026-10-05</pw:date>
 <pw:year>2026</pw:year>
@@ -4062,11 +4061,11 @@
 <title>CroissantMiner: Automated Extraction and Validation of Croissant Metadata for ML Datasets</title>
 <link>https://www.semanticscholar.org/paper/1d59b44624768b4bd2807f4a12bfa25b4c6da1b5</link>
 <guid isPermaLink="false">1d59b44624768b4bd2807f4a12bfa25b4c6da1b5</guid>
-<description>By Berke Arda, A. Yavuz, Paul Gerry, S. Lobentanzer, Nobin Sarwar, J. Giner-Miguelez, Kong-Tao Chen, Lu-Yao Zhang, Mrinmaya Sachan, Mubashara Akhtar. . (Met: Mrinmaya Sachan) arXiv:2610.07132</description>
+<description>By Berke Arda, A. Yavuz, Paul Gerry, S. Lobentanzer, Nobin Sarwar, J. Giner-Miguelez, Kong-Tao Chen, Lu-Yao Zhang, Mrinmaya Sachan, Mubashara Akhtar. arXiv.org. (Met: Mrinmaya Sachan) arXiv:2610.07132</description>
 <pw:authors>Berke Arda, A. Yavuz, Paul Gerry, S. Lobentanzer, Nobin Sarwar, J. Giner-Miguelez, Kong-Tao Chen, Lu-Yao Zhang, Mrinmaya Sachan, Mubashara Akhtar</pw:authors>
 <pw:met>Mrinmaya Sachan</pw:met>
 <pw:relationships>Mrinmaya Sachan=met</pw:relationships>
-<pw:venue></pw:venue>
+<pw:venue>arXiv.org</pw:venue>
 <pw:arxiv>2610.07132</pw:arxiv>
 <pw:date>2026-10-05</pw:date>
 <pw:year>2026</pw:year>
@@ -4076,11 +4075,11 @@
 <title>The Assistance Dilemma: Learning to Teach via Multi-Turn Reinforcement Learning</title>
 <link>https://www.semanticscholar.org/paper/9db91ea59c84c68da90df2e154b52c7253220be3</link>
 <guid isPermaLink="false">9db91ea59c84c68da90df2e154b52c7253220be3</guid>
-<description>By Jakub Macina, Manu Kapur, Mrinmaya Sachan. . (Met: Mrinmaya Sachan) arXiv:2610.06446</description>
+<description>By Jakub Macina, Manu Kapur, Mrinmaya Sachan. arXiv.org. (Met: Mrinmaya Sachan) arXiv:2610.06446</description>
 <pw:authors>Jakub Macina, Manu Kapur, Mrinmaya Sachan</pw:authors>
 <pw:met>Mrinmaya Sachan</pw:met>
 <pw:relationships>Mrinmaya Sachan=met</pw:relationships>
-<pw:venue></pw:venue>
+<pw:venue>arXiv.org</pw:venue>
 <pw:arxiv>2610.06446</pw:arxiv>
 <pw:date>2026-10-05</pw:date>
 <pw:year>2026</pw:year>
@@ -4090,11 +4089,11 @@
 <title>H-JEPA: End-to-End Learning of Hierarchical World Models for Visual Planning</title>
 <link>https://www.semanticscholar.org/paper/1b793cc81165f84d9b3fdd10b43451761b12170f</link>
 <guid isPermaLink="false">1b793cc81165f84d9b3fdd10b43451761b12170f</guid>
-<description>By Wan-Cong Zhang, Basile Terver, Michael G. Rabbat, Yann LeCun, Randall Balestriero. . (Met: Yann LeCun) arXiv:2610.06805</description>
+<description>By Wan-Cong Zhang, Basile Terver, Michael G. Rabbat, Yann LeCun, Randall Balestriero. arXiv.org. (Met: Yann LeCun) arXiv:2610.06805</description>
 <pw:authors>Wan-Cong Zhang, Basile Terver, Michael G. Rabbat, Yann LeCun, Randall Balestriero</pw:authors>
 <pw:met>Yann LeCun</pw:met>
 <pw:relationships>Yann LeCun=following</pw:relationships>
-<pw:venue></pw:venue>
+<pw:venue>arXiv.org</pw:venue>
 <pw:arxiv>2610.06805</pw:arxiv>
 <pw:date>2026-10-05</pw:date>
 <pw:year>2026</pw:year>
@@ -4104,11 +4103,11 @@
 <title>GitSwarm: Decentralized Compounding Inference</title>
 <link>https://www.semanticscholar.org/paper/850d08a475713d4d293bfa74449fe8f36533e6c9</link>
 <guid isPermaLink="false">850d08a475713d4d293bfa74449fe8f36533e6c9</guid>
-<description>By Vedant Shah, Ankur Samanta, P. Dahal, Mikhail Plekhanov, Carole-Jean Wu, S. Yih, R. Munos, R. Fergus, J. Foerster, R. Salakhutdinov et al.. . (Met: Jakob Foerster) arXiv:2610.04862</description>
-<pw:authors>Vedant Shah, Ankur Samanta, P. Dahal, Mikhail Plekhanov, Carole-Jean Wu, S. Yih, R. Munos, R. Fergus, J. Foerster, R. Salakhutdinov et al.</pw:authors>
+<description>By Vedant Shah, Ankur Samanta, Paras Dahal, Mikhail Plekhanov, Carole-Jean Wu, S. Yih, R. Munos, R. Fergus, J. Foerster, R. Salakhutdinov et al.. arXiv.org. (Met: Jakob Foerster) arXiv:2610.04862</description>
+<pw:authors>Vedant Shah, Ankur Samanta, Paras Dahal, Mikhail Plekhanov, Carole-Jean Wu, S. Yih, R. Munos, R. Fergus, J. Foerster, R. Salakhutdinov et al.</pw:authors>
 <pw:met>Jakob Foerster</pw:met>
 <pw:relationships>Jakob Foerster=following</pw:relationships>
-<pw:venue></pw:venue>
+<pw:venue>arXiv.org</pw:venue>
 <pw:arxiv>2610.04862</pw:arxiv>
 <pw:date>2026-10-04</pw:date>
 <pw:year>2026</pw:year>
@@ -4118,11 +4117,11 @@
 <title>SheetSage2: Coherent Lead-Sheet Transcription with Synthetic Supervision</title>
 <link>https://www.semanticscholar.org/paper/dd2746b870572a22c58e66b9c34606ee09c4d318</link>
 <guid isPermaLink="false">dd2746b870572a22c58e66b9c34606ee09c4d318</guid>
-<description>By Jun-Yan Jiang, Rui-Bin Yuan, Jia-Hao Pan, Wei Xue, Yi-Ke Guo, Gus G. Xia, Yann LeCun. . (Met: Yann LeCun) arXiv:2610.05336</description>
+<description>By Jun-Yan Jiang, Rui-Bin Yuan, Jia-Hao Pan, Wei Xue, Yi-Ke Guo, Gus G. Xia, Yann LeCun. arXiv.org. (Met: Yann LeCun) arXiv:2610.05336</description>
 <pw:authors>Jun-Yan Jiang, Rui-Bin Yuan, Jia-Hao Pan, Wei Xue, Yi-Ke Guo, Gus G. Xia, Yann LeCun</pw:authors>
 <pw:met>Yann LeCun</pw:met>
 <pw:relationships>Yann LeCun=following</pw:relationships>
-<pw:venue></pw:venue>
+<pw:venue>arXiv.org</pw:venue>
 <pw:arxiv>2610.05336</pw:arxiv>
 <pw:date>2026-10-04</pw:date>
 <pw:year>2026</pw:year>
@@ -4146,11 +4145,11 @@
 <title>Anticipating the Consequences of Curriculum Decisions with Large Language Models</title>
 <link>https://www.semanticscholar.org/paper/6426f9ac5c5b3a3ce82b4c1afba50738f4f39c6a</link>
 <guid isPermaLink="false">6426f9ac5c5b3a3ce82b4c1afba50738f4f39c6a</guid>
-<description>By Octavio Pappalardo, Nathan Herr, Tim Rocktäschel. . (Met: Tim Rocktäschel) arXiv:2610.04604</description>
+<description>By Octavio Pappalardo, Nathan Herr, Tim Rocktäschel. arXiv.org. (Met: Tim Rocktäschel) arXiv:2610.04604</description>
 <pw:authors>Octavio Pappalardo, Nathan Herr, Tim Rocktäschel</pw:authors>
 <pw:met>Tim Rocktäschel</pw:met>
 <pw:relationships>Tim Rocktäschel=following</pw:relationships>
-<pw:venue></pw:venue>
+<pw:venue>arXiv.org</pw:venue>
 <pw:arxiv>2610.04604</pw:arxiv>
 <pw:date>2026-10-03</pw:date>
 <pw:year>2026</pw:year>
@@ -4160,11 +4159,11 @@
 <title>CUAWright: A Minimal Unified Interface for Digital Agents</title>
 <link>https://www.semanticscholar.org/paper/b5b643eb80664e58e060650de3bef4f9e0344ddc</link>
 <guid isPermaLink="false">b5b643eb80664e58e060650de3bef4f9e0344ddc</guid>
-<description>By Ya-Dong Lu, Theo Lee, Yi-Fei Li, L. Jang, Tianci Xue, Yu Su, Huan Sun, A. Awadallah. . (Met: Yu Su) arXiv:2610.04116</description>
+<description>By Ya-Dong Lu, Theo Lee, Yi-Fei Li, L. Jang, Tianci Xue, Yu Su, Huan Sun, A. Awadallah. arXiv.org. (Met: Yu Su) arXiv:2610.04116</description>
 <pw:authors>Ya-Dong Lu, Theo Lee, Yi-Fei Li, L. Jang, Tianci Xue, Yu Su, Huan Sun, A. Awadallah</pw:authors>
 <pw:met>Yu Su</pw:met>
 <pw:relationships>Yu Su=following</pw:relationships>
-<pw:venue></pw:venue>
+<pw:venue>arXiv.org</pw:venue>
 <pw:arxiv>2610.04116</pw:arxiv>
 <pw:date>2026-10-02</pw:date>
 <pw:year>2026</pw:year>
@@ -4174,11 +4173,11 @@
 <title>WAMJET: A Harness for World Action Model Acceleration</title>
 <link>https://www.semanticscholar.org/paper/fec8ad59af6fe3aa266b53855d589da39e835e3e</link>
 <guid isPermaLink="false">fec8ad59af6fe3aa266b53855d589da39e835e3e</guid>
-<description>By Le Chen, Li-Xin Liu, Jan Schneider, Ze-Ju Qiu, Simon Guist, B. Schölkopf, Dieter Büchler. . (Met: Bernhard Schölkopf) arXiv:2610.03797</description>
+<description>By Le Chen, Li-Xin Liu, Jan Schneider, Ze-Ju Qiu, Simon Guist, B. Schölkopf, Dieter Büchler. arXiv.org. (Met: Bernhard Schölkopf) arXiv:2610.03797</description>
 <pw:authors>Le Chen, Li-Xin Liu, Jan Schneider, Ze-Ju Qiu, Simon Guist, B. Schölkopf, Dieter Büchler</pw:authors>
 <pw:met>Bernhard Schölkopf</pw:met>
 <pw:relationships>Bernhard Schölkopf=following</pw:relationships>
-<pw:venue></pw:venue>
+<pw:venue>arXiv.org</pw:venue>
 <pw:arxiv>2610.03797</pw:arxiv>
 <pw:date>2026-10-01</pw:date>
 <pw:year>2026</pw:year>
@@ -4188,11 +4187,11 @@
 <title>What Makes Something Hard(er)? Explaining Question Difficulty in Natural Language</title>
 <link>https://www.semanticscholar.org/paper/4340c43af7cbffce09c9ef9d491fe8d7372f3fa5</link>
 <guid isPermaLink="false">4340c43af7cbffce09c9ef9d491fe8d7372f3fa5</guid>
-<description>By Peng Cui, Q. Zheng, R. Debelak, Mrinmaya Sachan. . (Met: Mrinmaya Sachan) arXiv:2610.01627</description>
+<description>By Peng Cui, Q. Zheng, R. Debelak, Mrinmaya Sachan. arXiv.org. (Met: Mrinmaya Sachan) arXiv:2610.01627</description>
 <pw:authors>Peng Cui, Q. Zheng, R. Debelak, Mrinmaya Sachan</pw:authors>
 <pw:met>Mrinmaya Sachan</pw:met>
 <pw:relationships>Mrinmaya Sachan=met</pw:relationships>
-<pw:venue></pw:venue>
+<pw:venue>arXiv.org</pw:venue>
 <pw:arxiv>2610.01627</pw:arxiv>
 <pw:date>2026-10-01</pw:date>
 <pw:year>2026</pw:year>
@@ -4202,11 +4201,11 @@
 <title>The Surprising Effectiveness of Shared Memory in Looped Transformers</title>
 <link>https://www.semanticscholar.org/paper/40ae26ba0e49e04231d0c0f0590f4153aff765fd</link>
 <guid isPermaLink="false">40ae26ba0e49e04231d0c0f0590f4153aff765fd</guid>
-<description>By Giovanni Monea, Keshav Ramji, Yousef El-Kurdi, L. Lastras, Yoav Artzi, Nathan Godey, R. Astudillo. . (Met: Nathan Godey) arXiv:2610.02383</description>
+<description>By Giovanni Monea, Keshav Ramji, Yousef El-Kurdi, L. Lastras, Yoav Artzi, Nathan Godey, R. Astudillo. arXiv.org. (Met: Nathan Godey) arXiv:2610.02383</description>
 <pw:authors>Giovanni Monea, Keshav Ramji, Yousef El-Kurdi, L. Lastras, Yoav Artzi, Nathan Godey, R. Astudillo</pw:authors>
 <pw:met>Nathan Godey</pw:met>
 <pw:relationships>Nathan Godey=met</pw:relationships>
-<pw:venue></pw:venue>
+<pw:venue>arXiv.org</pw:venue>
 <pw:arxiv>2610.02383</pw:arxiv>
 <pw:date>2026-10-01</pw:date>
 <pw:year>2026</pw:year>
@@ -4216,11 +4215,11 @@
 <title>Invent a Dataset: Measuring Dataset Generation Abilities with Zero Seed Data</title>
 <link>https://www.semanticscholar.org/paper/2cbb56ce76e9c26263d8afacf889848c75b8922c</link>
 <guid isPermaLink="false">2cbb56ce76e9c26263d8afacf889848c75b8922c</guid>
-<description>By Shivalika Singh, Andrija Djurisic, Gbemileke Onilude, Sudip Roy, Sara Hooker. . (Met: Sara Hooker) arXiv:2610.01674</description>
+<description>By Shivalika Singh, Andrija Djurisic, Gbemileke Onilude, Sudip Roy, Sara Hooker. arXiv.org. (Met: Sara Hooker) arXiv:2610.01674</description>
 <pw:authors>Shivalika Singh, Andrija Djurisic, Gbemileke Onilude, Sudip Roy, Sara Hooker</pw:authors>
 <pw:met>Sara Hooker</pw:met>
 <pw:relationships>Sara Hooker=following</pw:relationships>
-<pw:venue></pw:venue>
+<pw:venue>arXiv.org</pw:venue>
 <pw:arxiv>2610.01674</pw:arxiv>
 <pw:date>2026-10-01</pw:date>
 <pw:year>2026</pw:year>
@@ -4272,11 +4271,11 @@
 <title>EurekaBench: Measuring Agentic Ability to Discover New Scientific Insights</title>
 <link>https://www.semanticscholar.org/paper/d1e97c94131f6f9fcbcabec34ee3773a888c5693</link>
 <guid isPermaLink="false">d1e97c94131f6f9fcbcabec34ee3773a888c5693</guid>
-<description>By Jia-Yi Geng, Zhengxuan Wu, Kevin S. Chen, Seungone Kim, J. Janssen, Zora Zhiruo Wang, Bhupalee Kalita, Run-Tian Gao, Aaron Ho, A. O. Nelson et al.. . (Met: Graham Neubig) arXiv:2610.00492</description>
+<description>By Jia-Yi Geng, Zhengxuan Wu, Kevin S. Chen, Seungone Kim, J. Janssen, Zora Zhiruo Wang, Bhupalee Kalita, Run-Tian Gao, Aaron Ho, A. O. Nelson et al.. arXiv.org. (Met: Graham Neubig) arXiv:2610.00492</description>
 <pw:authors>Jia-Yi Geng, Zhengxuan Wu, Kevin S. Chen, Seungone Kim, J. Janssen, Zora Zhiruo Wang, Bhupalee Kalita, Run-Tian Gao, Aaron Ho, A. O. Nelson et al.</pw:authors>
 <pw:met>Graham Neubig</pw:met>
 <pw:relationships>Graham Neubig=following</pw:relationships>
-<pw:venue></pw:venue>
+<pw:venue>arXiv.org</pw:venue>
 <pw:arxiv>2610.00492</pw:arxiv>
 <pw:date>2026-09-30</pw:date>
 <pw:year>2026</pw:year>
@@ -4566,8 +4565,8 @@
 <title>NemotronLabs VoiceChat: An Open Full-duplex Speech-to-Speech Model with Tool Calling Capabilities</title>
 <link>https://www.semanticscholar.org/paper/dbdebed6153d3a370a8ab90a06244f2a309e9931</link>
 <guid isPermaLink="false">dbdebed6153d3a370a8ab90a06244f2a309e9931</guid>
-<description>By Jagadeesh Balam, Travis M. Bartley, Edresson Casanova, Sanjay Chauhan, Chen Chen, Zhe-Huai Chen, Zi-Jia Chen, Francesco Ciannella, Shalini De Mello, Slyne Deng et al.. arXiv.org. (Met: Yu Su) arXiv:2609.21967</description>
-<pw:authors>Jagadeesh Balam, Travis M. Bartley, Edresson Casanova, Sanjay Chauhan, Chen Chen, Zhe-Huai Chen, Zi-Jia Chen, Francesco Ciannella, Shalini De Mello, Slyne Deng et al.</pw:authors>
+<description>By Jagadeesh Balam, Travis M. Bartley, Edresson Casanova, S. Chauhan, Chen Chen, Zhe-Huai Chen, Zi-Jia Chen, Francesco Ciannella, Shalini De Mello, Slyne Deng et al.. arXiv.org. (Met: Yu Su) arXiv:2609.21967</description>
+<pw:authors>Jagadeesh Balam, Travis M. Bartley, Edresson Casanova, S. Chauhan, Chen Chen, Zhe-Huai Chen, Zi-Jia Chen, Francesco Ciannella, Shalini De Mello, Slyne Deng et al.</pw:authors>
 <pw:met>Yu Su</pw:met>
 <pw:relationships>Yu Su=following</pw:relationships>
 <pw:venue>arXiv.org</pw:venue>
@@ -4650,25 +4649,25 @@
 <title>Target-Language Generation in Multilingual Models: Activation Steering and Optimal Control</title>
 <link>https://www.semanticscholar.org/paper/8820a2141c06ded9c2de85df323d4ad8679ccfb1</link>
 <guid isPermaLink="false">8820a2141c06ded9c2de85df323d4ad8679ccfb1</guid>
-<description>By James A. Michaelov, C. A. Alonso, Tyler A. Chang, R. Levy. Proceedings of the 2026 Conference on Empirical Methods in Natural Language Processing. (Met: James A. Michaelov) arXiv:2609.16967</description>
+<description>By James A. Michaelov, C. A. Alonso, Tyler A. Chang, R. Levy. Conference on Empirical Methods in Natural Language Processing. (Met: James A. Michaelov) arXiv:2609.16967</description>
 <pw:authors>James A. Michaelov, C. A. Alonso, Tyler A. Chang, R. Levy</pw:authors>
 <pw:met>James A. Michaelov</pw:met>
 <pw:relationships>James A. Michaelov=met</pw:relationships>
-<pw:venue>Proceedings of the 2026 Conference on Empirical Methods in Natural Language Processing</pw:venue>
+<pw:venue>Conference on Empirical Methods in Natural Language Processing</pw:venue>
 <pw:arxiv>2609.16967</pw:arxiv>
 <pw:date>2026-09-15</pw:date>
 <pw:year>2026</pw:year>
 <pubDate>Tue, 15 Sep 2026 00:00:00 +0000</pubDate>
 </item>
 <item>
-<title>LLMs as Oracles: Reliance on LLMs for Subjective Personal Questions</title>
-<link>https://www.semanticscholar.org/paper/24714bda07c039e067da9137f15c9df13ae45eb0</link>
-<guid isPermaLink="false">24714bda07c039e067da9137f15c9df13ae45eb0</guid>
-<description>By Myra Cheng, Lujain Ibrahim, Grace Liu, Michelle S. Lam, Vishakh Padmakumar, Nick Madibekov, Di-Yi Yang, Dan Jurafsky. arXiv.org. (Met: Dan Jurafsky) arXiv:2609.14849</description>
+<title>LLMs as Oracles: How Users Turn To LLMs for Subjective Personal Questions</title>
+<link>https://www.semanticscholar.org/paper/a8056da2164e281406f4c2c45bdb5122c28b5793</link>
+<guid isPermaLink="false">a8056da2164e281406f4c2c45bdb5122c28b5793</guid>
+<description>By Myra Cheng, Lujain Ibrahim, Grace Liu, Michelle S. Lam, Vishakh Padmakumar, Nick Madibekov, Di-Yi Yang, Dan Jurafsky. . (Met: Dan Jurafsky) arXiv:2609.14849</description>
 <pw:authors>Myra Cheng, Lujain Ibrahim, Grace Liu, Michelle S. Lam, Vishakh Padmakumar, Nick Madibekov, Di-Yi Yang, Dan Jurafsky</pw:authors>
 <pw:met>Dan Jurafsky</pw:met>
 <pw:relationships>Dan Jurafsky=following</pw:relationships>
-<pw:venue>arXiv.org</pw:venue>
+<pw:venue></pw:venue>
 <pw:arxiv>2609.14849</pw:arxiv>
 <pw:date>2026-09-13</pw:date>
 <pw:year>2026</pw:year>
@@ -5630,11 +5629,11 @@
 <title>Jais 2: A Family of Arabic-Centric Open Large Language Models</title>
 <link>https://www.semanticscholar.org/paper/ef4761439f3f054dc5addab19417fc6ffebc1450</link>
 <guid isPermaLink="false">ef4761439f3f054dc5addab19417fc6ffebc1450</guid>
-<description>By Mohamed Anwar, A. Freihat, George Ibrahim, Mostafa Awad, A. Sadallah, Gurpreet Gosal, Gokul Ramakrishnan, Sarath Chandran, Biswajit Mishra, Rituraj Joshi et al.. Proceedings of the 2026 Conference on Empirical Methods in Natural Language Processing. (Met: Mervat Abassy) arXiv:2608.13580</description>
+<description>By Mohamed Anwar, A. Freihat, George Ibrahim, Mostafa Awad, A. Sadallah, Gurpreet Gosal, Gokul Ramakrishnan, Sarath Chandran, Biswajit Mishra, Rituraj Joshi et al.. Conference on Empirical Methods in Natural Language Processing. (Met: Mervat Abassy) arXiv:2608.13580</description>
 <pw:authors>Mohamed Anwar, A. Freihat, George Ibrahim, Mostafa Awad, A. Sadallah, Gurpreet Gosal, Gokul Ramakrishnan, Sarath Chandran, Biswajit Mishra, Rituraj Joshi et al.</pw:authors>
 <pw:met>Mervat Abassy</pw:met>
 <pw:relationships>Mervat Abassy=met</pw:relationships>
-<pw:venue>Proceedings of the 2026 Conference on Empirical Methods in Natural Language Processing</pw:venue>
+<pw:venue>Conference on Empirical Methods in Natural Language Processing</pw:venue>
 <pw:arxiv>2608.13580</pw:arxiv>
 <pw:date>2026-07-07</pw:date>
 <pw:year>2026</pw:year>
@@ -6484,11 +6483,11 @@
 <title>Unifying Object-Centric World Models and Diffusion Policy: A Hierarchical Framework for Multi-Stage Robotic Tasks</title>
 <link>https://www.semanticscholar.org/paper/e218c1a1fcba59c463082f9a1824ebeecae50f65</link>
 <guid isPermaLink="false">e218c1a1fcba59c463082f9a1824ebeecae50f65</guid>
-<description>By Raktim Gautam Goswami, P. Krishnamurthy, Yann LeCun, F. Khorrami. arXiv.org. (Met: Yann LeCun) arXiv:2606.08775</description>
+<description>By Raktim Gautam Goswami, P. Krishnamurthy, Yann LeCun, F. Khorrami. Trans. Mach. Learn. Res.. (Met: Yann LeCun) arXiv:2606.08775</description>
 <pw:authors>Raktim Gautam Goswami, P. Krishnamurthy, Yann LeCun, F. Khorrami</pw:authors>
 <pw:met>Yann LeCun</pw:met>
 <pw:relationships>Yann LeCun=following</pw:relationships>
-<pw:venue>arXiv.org</pw:venue>
+<pw:venue>Trans. Mach. Learn. Res.</pw:venue>
 <pw:arxiv>2606.08775</pw:arxiv>
 <pw:date>2026-06-07</pw:date>
 <pw:year>2026</pw:year>
@@ -7240,11 +7239,11 @@
 <title>Language Modeling with Hyperspherical Flows</title>
 <link>https://www.semanticscholar.org/paper/45c920ce3ce60be4198eeab2e8724309d5f8b15b</link>
 <guid isPermaLink="false">45c920ce3ce60be4198eeab2e8724309d5f8b15b</guid>
-<description>By Justin Deschenaux, Caglar Gulcehre. arXiv.org. (Met: Caglar Gulcehre) arXiv:2605.11125</description>
+<description>By Justin Deschenaux, Caglar Gulcehre. Trans. Mach. Learn. Res.. (Met: Caglar Gulcehre) arXiv:2605.11125</description>
 <pw:authors>Justin Deschenaux, Caglar Gulcehre</pw:authors>
 <pw:met>Caglar Gulcehre</pw:met>
 <pw:relationships>Caglar Gulcehre=following</pw:relationships>
-<pw:venue>arXiv.org</pw:venue>
+<pw:venue>Trans. Mach. Learn. Res.</pw:venue>
 <pw:arxiv>2605.11125</pw:arxiv>
 <pw:date>2026-05-11</pw:date>
 <pw:year>2026</pw:year>
@@ -7422,11 +7421,11 @@
 <title>Compute Optimal Tokenization</title>
 <link>https://www.semanticscholar.org/paper/5d15424cb7f03bfa328399a76fde7c8ed6deb3ca</link>
 <guid isPermaLink="false">5d15424cb7f03bfa328399a76fde7c8ed6deb3ca</guid>
-<description>By Tomasz Limisiewicz, Artidoro Pagnoni, Srinivasan Iyer, Mike Lewis, Sachin Mehta, Alisa Liu, Margaret Li, Gargi Ghosh, Luke S. Zettlemoyer. arXiv.org. (Met: Alisa Liu) arXiv:2605.01188</description>
+<description>By Tomasz Limisiewicz, Artidoro Pagnoni, Srinivasan Iyer, Mike Lewis, Sachin Mehta, Alisa Liu, Margaret Li, Gargi Ghosh, Luke S. Zettlemoyer. Trans. Mach. Learn. Res.. (Met: Alisa Liu) arXiv:2605.01188</description>
 <pw:authors>Tomasz Limisiewicz, Artidoro Pagnoni, Srinivasan Iyer, Mike Lewis, Sachin Mehta, Alisa Liu, Margaret Li, Gargi Ghosh, Luke S. Zettlemoyer</pw:authors>
 <pw:met>Alisa Liu</pw:met>
 <pw:relationships>Alisa Liu=following</pw:relationships>
-<pw:venue>arXiv.org</pw:venue>
+<pw:venue>Trans. Mach. Learn. Res.</pw:venue>
 <pw:arxiv>2605.01188</pw:arxiv>
 <pw:date>2026-05-02</pw:date>
 <pw:year>2026</pw:year>
@@ -7590,11 +7589,11 @@
 <title>Read the Paper, Write the Code: Agentic Reproduction of Social-Science Results</title>
 <link>https://www.semanticscholar.org/paper/18ed885a5cbb2d29cf0b744b9b084b69fb6ac52f</link>
 <guid isPermaLink="false">18ed885a5cbb2d29cf0b744b9b084b69fb6ac52f</guid>
-<description>By B. Kohler, David Zollikofer, Johanna Einsiedler, Alexander Miserlis Hoyle, Elliott Ash. Proceedings of the 2026 Conference on Empirical Methods in Natural Language Processing. (Met: Alexander Hoyle) arXiv:2604.21965</description>
+<description>By B. Kohler, David Zollikofer, Johanna Einsiedler, Alexander Miserlis Hoyle, Elliott Ash. Conference on Empirical Methods in Natural Language Processing. (Met: Alexander Hoyle) arXiv:2604.21965</description>
 <pw:authors>B. Kohler, David Zollikofer, Johanna Einsiedler, Alexander Miserlis Hoyle, Elliott Ash</pw:authors>
 <pw:met>Alexander Hoyle</pw:met>
 <pw:relationships>Alexander Hoyle=following</pw:relationships>
-<pw:venue>Proceedings of the 2026 Conference on Empirical Methods in Natural Language Processing</pw:venue>
+<pw:venue>Conference on Empirical Methods in Natural Language Processing</pw:venue>
 <pw:arxiv>2604.21965</pw:arxiv>
 <pw:date>2026-04-23</pw:date>
 <pw:year>2026</pw:year>
@@ -8094,11 +8093,11 @@
 <title>KoALa-Bench: Evaluating Large Audio Language Models on Korean Speech Understanding and Faithfulness</title>
 <link>https://www.semanticscholar.org/paper/a396f99afe6a9ac759c9fc71fd11420c7d6a2b50</link>
 <guid isPermaLink="false">a396f99afe6a9ac759c9fc71fd11420c7d6a2b50</guid>
-<description>By Jinyoung Kim, Hyeongsoo Lim, Eunjoo Seo, Min-Ho Jang, Keunwoo Choi, Seungyoung Shin, J. Yoon. Proceedings of the 2026 Conference on Empirical Methods in Natural Language Processing. (Met: Hyeongsoo Lim) arXiv:2604.19782</description>
+<description>By Jinyoung Kim, Hyeongsoo Lim, Eunjoo Seo, Min-Ho Jang, Keunwoo Choi, Seungyoung Shin, J. Yoon. Conference on Empirical Methods in Natural Language Processing. (Met: Hyeongsoo Lim) arXiv:2604.19782</description>
 <pw:authors>Jinyoung Kim, Hyeongsoo Lim, Eunjoo Seo, Min-Ho Jang, Keunwoo Choi, Seungyoung Shin, J. Yoon</pw:authors>
 <pw:met>Hyeongsoo Lim</pw:met>
 <pw:relationships>Hyeongsoo Lim=met</pw:relationships>
-<pw:venue>Proceedings of the 2026 Conference on Empirical Methods in Natural Language Processing</pw:venue>
+<pw:venue>Conference on Empirical Methods in Natural Language Processing</pw:venue>
 <pw:arxiv>2604.19782</pw:arxiv>
 <pw:date>2026-03-30</pw:date>
 <pw:year>2026</pw:year>
@@ -9099,7 +9098,7 @@
 <pubDate>Wed, 25 Feb 2026 00:00:00 +0000</pubDate>
 </item>
 <item>
-<title>International AI Safety Report 2026</title>
+<title>From Frontier Model Evaluation to Authority-Transition Assurance: A Base-Zero Structural Admissibility Framework for Consequential, Composed, and Evolving AI Systems</title>
 <link>https://www.semanticscholar.org/paper/3d26043ed944cc1969ab873273dc28f6c6046c35</link>
 <guid isPermaLink="false">3d26043ed944cc1969ab873273dc28f6c6046c35</guid>
 <description>By Y. Bengio, Stephen Clare, C. Prunkl, Maksym Andriushchenko, Ben Bucknall, Malcolm Murray, Rishi Bommasani, Stephen Casper, Tom Davidson, Raymond Douglas et al.. arXiv.org. (Met: Bernhard Schölkopf) arXiv:2602.21012</description>
@@ -9466,11 +9465,11 @@
 <title>Unlocking Reasoning Capability on Machine Translation in Large Language Models</title>
 <link>https://www.semanticscholar.org/paper/4e8d83029e92e1b5071ff65a032c5e766e838e9c</link>
 <guid isPermaLink="false">4e8d83029e92e1b5071ff65a032c5e766e838e9c</guid>
-<description>By Sara Rajaee, Sebastian Vincent, Alexandre Berard, Marzieh Fadaee, Kelly Marchisio, Tom Kocmi. Proceedings of the Eleventh Conference on Machine Translation. (Met: Marzieh Fadaee) arXiv:2602.14763</description>
+<description>By Sara Rajaee, Sebastian Vincent, Alexandre Berard, Marzieh Fadaee, Kelly Marchisio, Tom Kocmi. Conference on Machine Translation. (Met: Marzieh Fadaee) arXiv:2602.14763</description>
 <pw:authors>Sara Rajaee, Sebastian Vincent, Alexandre Berard, Marzieh Fadaee, Kelly Marchisio, Tom Kocmi</pw:authors>
 <pw:met>Marzieh Fadaee</pw:met>
 <pw:relationships>Marzieh Fadaee=following</pw:relationships>
-<pw:venue>Proceedings of the Eleventh Conference on Machine Translation</pw:venue>
+<pw:venue>Conference on Machine Translation</pw:venue>
 <pw:arxiv>2602.14763</pw:arxiv>
 <pw:date>2026-02-16</pw:date>
 <pw:year>2026</pw:year>
@@ -9634,11 +9633,11 @@
 <title>AIRS-Bench: a Suite of Tasks for Frontier AI Research Science Agents</title>
 <link>https://www.semanticscholar.org/paper/794a6ca735a74610002b164c0cad6909ca55e370</link>
 <guid isPermaLink="false">794a6ca735a74610002b164c0cad6909ca55e370</guid>
-<description>By A. Lupidi, Bhavul Gauri, T. Foster, Bassel Al Omari, Despoina Magka, A. Pepe, Alexis Audran-Reiss, Muna Aghamelu, N. Baldwin, Lucia Cipolina-Kun et al.. arXiv.org. (Met: Jakob Foerster) arXiv:2602.06855</description>
-<pw:authors>A. Lupidi, Bhavul Gauri, T. Foster, Bassel Al Omari, Despoina Magka, A. Pepe, Alexis Audran-Reiss, Muna Aghamelu, N. Baldwin, Lucia Cipolina-Kun et al.</pw:authors>
+<description>By Alisia Maria Lupidi, Bhavul Gauri, T. Foster, Bassel Al Omari, Despoina Magka, A. Pepe, Alexis Audran-Reiss, Muna Aghamelu, N. Baldwin, Lucia Cipolina-Kun et al.. Trans. Mach. Learn. Res.. (Met: Jakob Foerster) arXiv:2602.06855</description>
+<pw:authors>Alisia Maria Lupidi, Bhavul Gauri, T. Foster, Bassel Al Omari, Despoina Magka, A. Pepe, Alexis Audran-Reiss, Muna Aghamelu, N. Baldwin, Lucia Cipolina-Kun et al.</pw:authors>
 <pw:met>Jakob Foerster</pw:met>
 <pw:relationships>Jakob Foerster=following</pw:relationships>
-<pw:venue>arXiv.org</pw:venue>
+<pw:venue>Trans. Mach. Learn. Res.</pw:venue>
 <pw:arxiv>2602.06855</pw:arxiv>
 <pw:date>2026-02-06</pw:date>
 <pw:year>2026</pw:year>
@@ -10278,8 +10277,8 @@
 <title>Will it Merge? On The Causes of Model Mergeability</title>
 <link>https://www.semanticscholar.org/paper/3c6a85dcb4e6951eefb359f7d11ddcef43e7bbf0</link>
 <guid isPermaLink="false">3c6a85dcb4e6951eefb359f7d11ddcef43e7bbf0</guid>
-<description>By Adir Rahamim, Asaf Yehudai, Boaz Carmeli, Leshem Choshen, Y. Mass, Yonatan Belinkov. Annual Meeting of the Association for Computational Linguistics. (Met: Leshem Choshen) arXiv:2601.06672</description>
-<pw:authors>Adir Rahamim, Asaf Yehudai, Boaz Carmeli, Leshem Choshen, Y. Mass, Yonatan Belinkov</pw:authors>
+<description>By Adir Rahamim, Asaf Yehudai, B. Carmeli, Leshem Choshen, Y. Mass, Yonatan Belinkov. Annual Meeting of the Association for Computational Linguistics. (Met: Leshem Choshen) arXiv:2601.06672</description>
+<pw:authors>Adir Rahamim, Asaf Yehudai, B. Carmeli, Leshem Choshen, Y. Mass, Yonatan Belinkov</pw:authors>
 <pw:met>Leshem Choshen</pw:met>
 <pw:relationships>Leshem Choshen=met</pw:relationships>
 <pw:venue>Annual Meeting of the Association for Computational Linguistics</pw:venue>
@@ -10404,8 +10403,8 @@
 <title>Apertus: Democratizing Open and Compliant LLMs for Global Language Environments</title>
 <link>https://www.semanticscholar.org/paper/b855b205593d00ec5548ae15b9b52e2b9eed52aa</link>
 <guid isPermaLink="false">b855b205593d00ec5548ae15b9b52e2b9eed52aa</guid>
-<description>By Alejandro Hernández-Cano, Alexander Hägele, A. Huang, Angelika Romanou, Antoni-Joan Solergibert I. Llaquet, Barna Pásztor, Bettina Messmer, Dhia Garbaya, E. Durech, Ido Hakimi et al.. Annual Meeting of the Association for Computational Linguistics. (Met: Alexander Hoyle, Antoine Bosselut, Barna Pásztor, Caglar Gulcehre)</description>
-<pw:authors>Alejandro Hernández-Cano, Alexander Hägele, A. Huang, Angelika Romanou, Antoni-Joan Solergibert I. Llaquet, Barna Pásztor, Bettina Messmer, Dhia Garbaya, E. Durech, Ido Hakimi et al.</pw:authors>
+<description>By Alejandro Hernández-Cano, Alexander Hägele, Allen Hao Huang, Angelika Romanou, Antoni-Joan Solergibert I. Llaquet, Barna Pásztor, Bettina Messmer, Dhia Garbaya, E. Durech, Ido Hakimi et al.. Annual Meeting of the Association for Computational Linguistics. (Met: Alexander Hoyle, Antoine Bosselut, Barna Pásztor, Caglar Gulcehre)</description>
+<pw:authors>Alejandro Hernández-Cano, Alexander Hägele, Allen Hao Huang, Angelika Romanou, Antoni-Joan Solergibert I. Llaquet, Barna Pásztor, Bettina Messmer, Dhia Garbaya, E. Durech, Ido Hakimi et al.</pw:authors>
 <pw:met>Alexander Hoyle, Antoine Bosselut, Barna Pásztor, Caglar Gulcehre</pw:met>
 <pw:relationships>Alexander Hoyle=following|Antoine Bosselut=following|Barna Pásztor=following|Caglar Gulcehre=following</pw:relationships>
 <pw:venue>Annual Meeting of the Association for Computational Linguistics</pw:venue>
@@ -10502,11 +10501,11 @@
 <title>Preserving Historical Truth: Detecting Historical Revisionism in Large Language Models</title>
 <link>https://www.semanticscholar.org/paper/31b66892280f0745690e9a7c73982848adeaa9cb</link>
 <guid isPermaLink="false">31b66892280f0745690e9a7c73982848adeaa9cb</guid>
-<description>By Francesco Ortu, Joeun Yook, Punya Syon Pandey, Keenan Samway, B. Schölkopf, Alberto Cazzaniga, Rada Mihalcea, Zhijing Jin. Proceedings of the 2026 Conference on Empirical Methods in Natural Language Processing. (Met: Bernhard Schölkopf)</description>
+<description>By Francesco Ortu, Joeun Yook, Punya Syon Pandey, Keenan Samway, B. Schölkopf, Alberto Cazzaniga, Rada Mihalcea, Zhijing Jin. Conference on Empirical Methods in Natural Language Processing. (Met: Bernhard Schölkopf)</description>
 <pw:authors>Francesco Ortu, Joeun Yook, Punya Syon Pandey, Keenan Samway, B. Schölkopf, Alberto Cazzaniga, Rada Mihalcea, Zhijing Jin</pw:authors>
 <pw:met>Bernhard Schölkopf</pw:met>
 <pw:relationships>Bernhard Schölkopf=following</pw:relationships>
-<pw:venue>Proceedings of the 2026 Conference on Empirical Methods in Natural Language Processing</pw:venue>
+<pw:venue>Conference on Empirical Methods in Natural Language Processing</pw:venue>
 <pw:arxiv></pw:arxiv>
 <pw:date></pw:date>
 <pw:year>2026</pw:year>
@@ -10618,6 +10617,20 @@
 <pw:authors>Tian-Yu Yang, Sihong Wu, Yilun Zhao, Zhen-Wen Liang, Lisen Dai, Chen Zhao, Min-Hao Cheng, Arman Cohan, Xiang-Liang Zhang</pw:authors>
 <pw:met>Chen Zhao</pw:met>
 <pw:relationships>Chen Zhao=following</pw:relationships>
+<pw:venue>arXiv.org</pw:venue>
+<pw:arxiv></pw:arxiv>
+<pw:date></pw:date>
+<pw:year>2026</pw:year>
+<pubDate>Thu, 01 Jan 2026 00:00:00 +0000</pubDate>
+</item>
+<item>
+<title>LLMs as Oracles: Reliance on LLMs for Subjective Personal Questions</title>
+<link>https://www.semanticscholar.org/paper/24714bda07c039e067da9137f15c9df13ae45eb0</link>
+<guid isPermaLink="false">24714bda07c039e067da9137f15c9df13ae45eb0</guid>
+<description>By Myra Cheng, Lujain Ibrahim, Grace Liu, Michelle S. Lam, Vishakh Padmakumar, Nick Madibekov, Di-Yi Yang, Dan Jurafsky. arXiv.org. (Met: Dan Jurafsky)</description>
+<pw:authors>Myra Cheng, Lujain Ibrahim, Grace Liu, Michelle S. Lam, Vishakh Padmakumar, Nick Madibekov, Di-Yi Yang, Dan Jurafsky</pw:authors>
+<pw:met>Dan Jurafsky</pw:met>
+<pw:relationships>Dan Jurafsky=following</pw:relationships>
 <pw:venue>arXiv.org</pw:venue>
 <pw:arxiv></pw:arxiv>
 <pw:date></pw:date>
@@ -10877,6 +10890,20 @@
 <pubDate>Thu, 01 Jan 2026 00:00:00 +0000</pubDate>
 </item>
 <item>
+<title>StepBench: Diagnosing Real-World Procedural Understanding in AI Agents</title>
+<link>https://www.semanticscholar.org/paper/76adc4bd12c250f7d692afd7fae00a4b4de58420</link>
+<guid isPermaLink="false">76adc4bd12c250f7d692afd7fae00a4b4de58420</guid>
+<description>By Hossein A. Rahmani, Bin Wu, Chaeeun Lee, Fang-Hua Ye, Sahan Bulathwela, S. Jauhar, Marzieh Fadaee, Nick Craswell, Emine Yilmaz. arXiv.org. (Met: Marzieh Fadaee)</description>
+<pw:authors>Hossein A. Rahmani, Bin Wu, Chaeeun Lee, Fang-Hua Ye, Sahan Bulathwela, S. Jauhar, Marzieh Fadaee, Nick Craswell, Emine Yilmaz</pw:authors>
+<pw:met>Marzieh Fadaee</pw:met>
+<pw:relationships>Marzieh Fadaee=following</pw:relationships>
+<pw:venue>arXiv.org</pw:venue>
+<pw:arxiv></pw:arxiv>
+<pw:date></pw:date>
+<pw:year>2026</pw:year>
+<pubDate>Thu, 01 Jan 2026 00:00:00 +0000</pubDate>
+</item>
+<item>
 <title>Kaleidoscope: In-language Exams for Massively Multilingual Vision Evaluation</title>
 <link>https://www.semanticscholar.org/paper/86d19a43022e6e82476e24939c4b332c3b7e99d2</link>
 <guid isPermaLink="false">86d19a43022e6e82476e24939c4b332c3b7e99d2</guid>
@@ -10894,11 +10921,11 @@
 <title>Probe Before you Answer! Answerability Probing for Abstention in Cross-Lingual Context-Based Question Answering</title>
 <link>https://www.semanticscholar.org/paper/f0f59dcfa48fc590f6c188a578895763ecc325ce</link>
 <guid isPermaLink="false">f0f59dcfa48fc590f6c188a578895763ecc325ce</guid>
-<description>By Lea Krause, Stefan F. Schouten, Michiel van der Meer, Piek Vossen. Proceedings of the Eleventh Conference on Machine Translation. (Met: Michiel van der Meer)</description>
+<description>By Lea Krause, Stefan F. Schouten, Michiel van der Meer, Piek Vossen. Conference on Machine Translation. (Met: Michiel van der Meer)</description>
 <pw:authors>Lea Krause, Stefan F. Schouten, Michiel van der Meer, Piek Vossen</pw:authors>
 <pw:met>Michiel van der Meer</pw:met>
 <pw:relationships>Michiel van der Meer=met</pw:relationships>
-<pw:venue>Proceedings of the Eleventh Conference on Machine Translation</pw:venue>
+<pw:venue>Conference on Machine Translation</pw:venue>
 <pw:arxiv></pw:arxiv>
 <pw:date></pw:date>
 <pw:year>2026</pw:year>
@@ -11300,11 +11327,11 @@
 <title>World Models for Learning Dexterous Hand-Object Interactions from Human Videos</title>
 <link>https://www.semanticscholar.org/paper/088a45338d45f05f6a7460fb152615fb96150f6e</link>
 <guid isPermaLink="false">088a45338d45f05f6a7460fb152615fb96150f6e</guid>
-<description>By Raktim Gautam Goswami, Amir Bar, David Fan, Tsung-Yen Yang, Gao-Yue Zhou, P. Krishnamurthy, Michael G. Rabbat, F. Khorrami, Yann LeCun. . (Met: Yann LeCun) arXiv:2512.13644</description>
+<description>By Raktim Gautam Goswami, Amir Bar, David Fan, Tsung-Yen Yang, Gao-Yue Zhou, P. Krishnamurthy, Michael G. Rabbat, F. Khorrami, Yann LeCun. European Conference on Computer Vision. (Met: Yann LeCun) arXiv:2512.13644</description>
 <pw:authors>Raktim Gautam Goswami, Amir Bar, David Fan, Tsung-Yen Yang, Gao-Yue Zhou, P. Krishnamurthy, Michael G. Rabbat, F. Khorrami, Yann LeCun</pw:authors>
 <pw:met>Yann LeCun</pw:met>
 <pw:relationships>Yann LeCun=following</pw:relationships>
-<pw:venue></pw:venue>
+<pw:venue>European Conference on Computer Vision</pw:venue>
 <pw:arxiv>2512.13644</pw:arxiv>
 <pw:date>2025-12-15</pw:date>
 <pw:year>2025</pw:year>
@@ -13260,8 +13287,8 @@
 <title>Apertus: Democratizing Open and Compliant LLMs for Global Language Environments</title>
 <link>https://www.semanticscholar.org/paper/ffa18585a16330b9f585ca0578f8d2c4000dfd01</link>
 <guid isPermaLink="false">ffa18585a16330b9f585ca0578f8d2c4000dfd01</guid>
-<description>By Project Apertus, Alejandro Hernández-Cano, Alexander Hägele, A. Huang, Angelika Romanou, Antoni-Joan Solergibert, Barna Pásztor, Bettina Messmer, Dhia Garbaya, E. Durech et al.. . (Met: Alexander Hoyle, Antoine Bosselut, Barna Pásztor, Caglar Gulcehre) arXiv:2509.14233</description>
-<pw:authors>Project Apertus, Alejandro Hernández-Cano, Alexander Hägele, A. Huang, Angelika Romanou, Antoni-Joan Solergibert, Barna Pásztor, Bettina Messmer, Dhia Garbaya, E. Durech et al.</pw:authors>
+<description>By Project Apertus, Alejandro Hernández-Cano, Alexander Hägele, Allen Hao Huang, Angelika Romanou, Antoni-Joan Solergibert, Barna Pásztor, Bettina Messmer, Dhia Garbaya, E. Durech et al.. . (Met: Alexander Hoyle, Antoine Bosselut, Barna Pásztor, Caglar Gulcehre) arXiv:2509.14233</description>
+<pw:authors>Project Apertus, Alejandro Hernández-Cano, Alexander Hägele, Allen Hao Huang, Angelika Romanou, Antoni-Joan Solergibert, Barna Pásztor, Bettina Messmer, Dhia Garbaya, E. Durech et al.</pw:authors>
 <pw:met>Alexander Hoyle, Antoine Bosselut, Barna Pásztor, Caglar Gulcehre</pw:met>
 <pw:relationships>Alexander Hoyle=following|Antoine Bosselut=following|Barna Pásztor=following|Caglar Gulcehre=following</pw:relationships>
 <pw:venue></pw:venue>
@@ -14086,8 +14113,8 @@
 <title>AI Research Agents for Machine Learning: Search, Exploration, and Generalization in MLE-bench</title>
 <link>https://www.semanticscholar.org/paper/c1eea704b482cf43dfacb25cc3d7e48e49e77214</link>
 <guid isPermaLink="false">c1eea704b482cf43dfacb25cc3d7e48e49e77214</guid>
-<description>By Edan Toledo, Karen Hambardzumyan, Martin Josifoski, Rishi Hazra, N. Baldwin, Alexis Audran-Reiss, Michael Kuchnik, Despoina Magka, Minqi Jiang, A. Lupidi et al.. Neural Information Processing Systems. (Met: Jakob Foerster) arXiv:2507.02554</description>
-<pw:authors>Edan Toledo, Karen Hambardzumyan, Martin Josifoski, Rishi Hazra, N. Baldwin, Alexis Audran-Reiss, Michael Kuchnik, Despoina Magka, Minqi Jiang, A. Lupidi et al.</pw:authors>
+<description>By Edan Toledo, Karen Hambardzumyan, Martin Josifoski, Rishi Hazra, N. Baldwin, Alexis Audran-Reiss, Michael Kuchnik, Despoina Magka, Minqi Jiang, Alisia Maria Lupidi et al.. Neural Information Processing Systems. (Met: Jakob Foerster) arXiv:2507.02554</description>
+<pw:authors>Edan Toledo, Karen Hambardzumyan, Martin Josifoski, Rishi Hazra, N. Baldwin, Alexis Audran-Reiss, Michael Kuchnik, Despoina Magka, Minqi Jiang, Alisia Maria Lupidi et al.</pw:authors>
 <pw:met>Jakob Foerster</pw:met>
 <pw:relationships>Jakob Foerster=following</pw:relationships>
 <pw:venue>Neural Information Processing Systems</pw:venue>
@@ -15696,8 +15723,8 @@
 <title>Positional Fragility in LLMs: How Offset Effects Reshape Our Understanding of Memorization Risks</title>
 <link>https://www.semanticscholar.org/paper/c940f607de702c198df06e60eba1f6f54a6cc0b1</link>
 <guid isPermaLink="false">c940f607de702c198df06e60eba1f6f54a6cc0b1</guid>
-<description>By Yi-Xuan Xu, Antoni-Joan Solergibert I. Llaquet, Antoine Bosselut, Imanol Schlag. Neural Information Processing Systems. (Met: Antoine Bosselut) arXiv:2505.13171</description>
-<pw:authors>Yi-Xuan Xu, Antoni-Joan Solergibert I. Llaquet, Antoine Bosselut, Imanol Schlag</pw:authors>
+<description>By Y. Xu, Antoni-Joan Solergibert I. Llaquet, Antoine Bosselut, Imanol Schlag. Neural Information Processing Systems. (Met: Antoine Bosselut) arXiv:2505.13171</description>
+<pw:authors>Y. Xu, Antoni-Joan Solergibert I. Llaquet, Antoine Bosselut, Imanol Schlag</pw:authors>
 <pw:met>Antoine Bosselut</pw:met>
 <pw:relationships>Antoine Bosselut=following</pw:relationships>
 <pw:venue>Neural Information Processing Systems</pw:venue>
@@ -15794,8 +15821,8 @@
 <title>A Head to Predict and a Head to Question: Pre-trained Uncertainty Quantification Heads for Hallucination Detection in LLM Outputs</title>
 <link>https://www.semanticscholar.org/paper/cca687992c11d54daed5d0c6e4d60c7f1e71bcbd</link>
 <guid isPermaLink="false">cca687992c11d54daed5d0c6e4d60c7f1e71bcbd</guid>
-<description>By Artem Shelmanov, Ekaterina Fadeeva, Akim Tsvigun, I. Tsvigun, Zhuo-Han Xie, I. Kiselev, Nico Daheim, Caiqi Zhang, Artem Vazhentsev, Mrinmaya Sachan et al.. Conference on Empirical Methods in Natural Language Processing. (Met: Mrinmaya Sachan) arXiv:2505.08200</description>
-<pw:authors>Artem Shelmanov, Ekaterina Fadeeva, Akim Tsvigun, I. Tsvigun, Zhuo-Han Xie, I. Kiselev, Nico Daheim, Caiqi Zhang, Artem Vazhentsev, Mrinmaya Sachan et al.</pw:authors>
+<description>By Artem Shelmanov, Ekaterina Fadeeva, Akim Tsvigun, I. Tsvigun, Zhuo-Han Xie, Igor Kiselev, Nico Daheim, Caiqi Zhang, Artem Vazhentsev, Mrinmaya Sachan et al.. Conference on Empirical Methods in Natural Language Processing. (Met: Mrinmaya Sachan) arXiv:2505.08200</description>
+<pw:authors>Artem Shelmanov, Ekaterina Fadeeva, Akim Tsvigun, I. Tsvigun, Zhuo-Han Xie, Igor Kiselev, Nico Daheim, Caiqi Zhang, Artem Vazhentsev, Mrinmaya Sachan et al.</pw:authors>
 <pw:met>Mrinmaya Sachan</pw:met>
 <pw:relationships>Mrinmaya Sachan=met</pw:relationships>
 <pw:venue>Conference on Empirical Methods in Natural Language Processing</pw:venue>
@@ -15906,8 +15933,8 @@
 <title>MICE for CATs: Model-Internal Confidence Estimation for Calibrating Agents with Tools</title>
 <link>https://www.semanticscholar.org/paper/4f9ea82e5eccb871f3fc2907485d0e087044b2e3</link>
 <guid isPermaLink="false">4f9ea82e5eccb871f3fc2907485d0e087044b2e3</guid>
-<description>By Nishant Subramani, Jason M. Eisner, Justin Svegliato, Benjamin Van Durme, Yu Su, Sam Thomson. North American Chapter of the Association for Computational Linguistics. (Met: Yu Su) arXiv:2504.20168</description>
-<pw:authors>Nishant Subramani, Jason M. Eisner, Justin Svegliato, Benjamin Van Durme, Yu Su, Sam Thomson</pw:authors>
+<description>By Nishant Subramani, Jason Eisner, Justin Svegliato, Benjamin Van Durme, Yu Su, Sam Thomson. North American Chapter of the Association for Computational Linguistics. (Met: Yu Su) arXiv:2504.20168</description>
+<pw:authors>Nishant Subramani, Jason Eisner, Justin Svegliato, Benjamin Van Durme, Yu Su, Sam Thomson</pw:authors>
 <pw:met>Yu Su</pw:met>
 <pw:relationships>Yu Su=following</pw:relationships>
 <pw:venue>North American Chapter of the Association for Computational Linguistics</pw:venue>
@@ -17793,6 +17820,20 @@
 <pubDate>Sat, 01 Feb 2025 00:00:00 +0000</pubDate>
 </item>
 <item>
+<title>Thank you very much!</title>
+<link>https://www.semanticscholar.org/paper/ca0097edf8c4293361510efc989223a5eb038b21</link>
+<guid isPermaLink="false">ca0097edf8c4293361510efc989223a5eb038b21</guid>
+<description>By S. Chopra, Trivikraman Thampy, J. Leahy, A. Caplin, Yann LeCun. Ultraschall in der Medizin - European Journal of Ultrasound. (Met: Yann LeCun)</description>
+<pw:authors>S. Chopra, Trivikraman Thampy, J. Leahy, A. Caplin, Yann LeCun</pw:authors>
+<pw:met>Yann LeCun</pw:met>
+<pw:relationships>Yann LeCun=following</pw:relationships>
+<pw:venue>Ultraschall in der Medizin - European Journal of Ultrasound</pw:venue>
+<pw:arxiv></pw:arxiv>
+<pw:date>2025-02-01</pw:date>
+<pw:year>2025</pw:year>
+<pubDate>Sat, 01 Feb 2025 00:00:00 +0000</pubDate>
+</item>
+<item>
 <title>BTS: Harmonizing Specialized Experts into a Generalist LLM</title>
 <link>https://www.semanticscholar.org/paper/dd400a3cd120b3025b76cc57b8b382af2c188aab</link>
 <guid isPermaLink="false">dd400a3cd120b3025b76cc57b8b382af2c188aab</guid>
@@ -18160,8 +18201,8 @@
 <title>Apertus: Democratizing Open and Compliant LLMs for Global Language Environments</title>
 <link>https://www.semanticscholar.org/paper/dc2a293db3e12e19da1d048bff3424ac7f1432a3</link>
 <guid isPermaLink="false">dc2a293db3e12e19da1d048bff3424ac7f1432a3</guid>
-<description>By Alejandro Hernández-Cano, Alexander Hägele, A. Huang, Angelika Romanou, Antoni-Joan Solergibert, Barna Pásztor, Bettina Messmer, Dhia Garbaya, Eduard Frank vDurech, Ido Hakimi et al.. arXiv.org. (Met: Alexander Hoyle, Antoine Bosselut, Barna Pásztor, Caglar Gulcehre)</description>
-<pw:authors>Alejandro Hernández-Cano, Alexander Hägele, A. Huang, Angelika Romanou, Antoni-Joan Solergibert, Barna Pásztor, Bettina Messmer, Dhia Garbaya, Eduard Frank vDurech, Ido Hakimi et al.</pw:authors>
+<description>By Alejandro Hernández-Cano, Alexander Hägele, Allen Hao Huang, Angelika Romanou, Antoni-Joan Solergibert, Barna Pásztor, Bettina Messmer, Dhia Garbaya, Eduard Frank vDurech, Ido Hakimi et al.. arXiv.org. (Met: Alexander Hoyle, Antoine Bosselut, Barna Pásztor, Caglar Gulcehre)</description>
+<pw:authors>Alejandro Hernández-Cano, Alexander Hägele, Allen Hao Huang, Angelika Romanou, Antoni-Joan Solergibert, Barna Pásztor, Bettina Messmer, Dhia Garbaya, Eduard Frank vDurech, Ido Hakimi et al.</pw:authors>
 <pw:met>Alexander Hoyle, Antoine Bosselut, Barna Pásztor, Caglar Gulcehre</pw:met>
 <pw:relationships>Alexander Hoyle=following|Antoine Bosselut=following|Barna Pásztor=following|Caglar Gulcehre=following</pw:relationships>
 <pw:venue>arXiv.org</pw:venue>
@@ -19434,40 +19475,12 @@
 <title>Findings of the Second BabyLM Challenge: Sample-Efficient Pretraining on Developmentally Plausible Corpora</title>
 <link>https://www.semanticscholar.org/paper/31a035e6f4e9d1909ce4ea9be9afee25829b516f</link>
 <guid isPermaLink="false">31a035e6f4e9d1909ce4ea9be9afee25829b516f</guid>
-<description>By Michael Y. Hu, Aaron Mueller, Candace Ross, Adina Williams, Tal Linzen, Chengxu Zhuang, Ryan Cotterell, Leshem Choshen, Alex Warstadt, E. Wilcox. arXiv.org. (Met: Ethan Gotlieb Wilcox, Leshem Choshen) arXiv:2412.05149</description>
+<description>By Michael Y. Hu, Aaron Mueller, Candace Ross, Adina Williams, Tal Linzen, Chengxu Zhuang, Ryan Cotterell, Leshem Choshen, Alex Warstadt, E. Wilcox. arXiv.org. (Met: Leshem Choshen) arXiv:2412.05149</description>
 <pw:authors>Michael Y. Hu, Aaron Mueller, Candace Ross, Adina Williams, Tal Linzen, Chengxu Zhuang, Ryan Cotterell, Leshem Choshen, Alex Warstadt, E. Wilcox</pw:authors>
-<pw:met>Ethan Gotlieb Wilcox, Leshem Choshen</pw:met>
-<pw:relationships>Ethan Gotlieb Wilcox=following|Leshem Choshen=met</pw:relationships>
+<pw:met>Leshem Choshen</pw:met>
+<pw:relationships>Leshem Choshen=met</pw:relationships>
 <pw:venue>arXiv.org</pw:venue>
 <pw:arxiv>2412.05149</pw:arxiv>
-<pw:date>2024-12-06</pw:date>
-<pw:year>2024</pw:year>
-<pubDate>Fri, 06 Dec 2024 00:00:00 +0000</pubDate>
-</item>
-<item>
-<title>MAmmoTH-VL: Eliciting Multimodal Reasoning with Instruction Tuning at Scale</title>
-<link>https://www.semanticscholar.org/paper/dda1b3091d2a5f4bdb61ec0ad4b2a6f2f8b96a5a</link>
-<guid isPermaLink="false">dda1b3091d2a5f4bdb61ec0ad4b2a6f2f8b96a5a</guid>
-<description>By Jarvis Guo, T. Zheng, Yuelin Bai, Bo Li, Yubo Wang, King Zhu, Yizhi Li, Graham Neubig, Wen-Hu Chen, Xiang Yue. arXiv.org. (Met: Graham Neubig) arXiv:2412.05237</description>
-<pw:authors>Jarvis Guo, T. Zheng, Yuelin Bai, Bo Li, Yubo Wang, King Zhu, Yizhi Li, Graham Neubig, Wen-Hu Chen, Xiang Yue</pw:authors>
-<pw:met>Graham Neubig</pw:met>
-<pw:relationships>Graham Neubig=following</pw:relationships>
-<pw:venue>arXiv.org</pw:venue>
-<pw:arxiv>2412.05237</pw:arxiv>
-<pw:date>2024-12-06</pw:date>
-<pw:year>2024</pw:year>
-<pubDate>Fri, 06 Dec 2024 00:00:00 +0000</pubDate>
-</item>
-<item>
-<title>The BrowserGym Ecosystem for Web Agent Research</title>
-<link>https://www.semanticscholar.org/paper/cdee27ca18f11adae733aa9baf1b1377b864cfa1</link>
-<guid isPermaLink="false">cdee27ca18f11adae733aa9baf1b1377b864cfa1</guid>
-<description>By Thibault Le Sellier de Chezelles, Maxime Gasse, Alexandre Lacoste, Alexandre Drouin, Massimo Caccia, Léo Boisvert, M. Thakkar, Thomas Marty, Rim Assouel, S. Shayegan et al.. Trans. Mach. Learn. Res.. (Met: Graham Neubig) arXiv:2412.05467</description>
-<pw:authors>Thibault Le Sellier de Chezelles, Maxime Gasse, Alexandre Lacoste, Alexandre Drouin, Massimo Caccia, Léo Boisvert, M. Thakkar, Thomas Marty, Rim Assouel, S. Shayegan et al.</pw:authors>
-<pw:met>Graham Neubig</pw:met>
-<pw:relationships>Graham Neubig=following</pw:relationships>
-<pw:venue>Trans. Mach. Learn. Res.</pw:venue>
-<pw:arxiv>2412.05467</pw:arxiv>
 <pw:date>2024-12-06</pw:date>
 <pw:year>2024</pw:year>
 <pubDate>Fri, 06 Dec 2024 00:00:00 +0000</pubDate>
@@ -21114,8 +21127,8 @@
 <title>Genie: Achieving Human Parity in Content-Grounded Datasets Generation</title>
 <link>https://www.semanticscholar.org/paper/fd5331eb998ce21acb272a3d71ad88cca245e52f</link>
 <guid isPermaLink="false">fd5331eb998ce21acb272a3d71ad88cca245e52f</guid>
-<description>By Asaf Yehudai, Boaz Carmeli, Y. Mass, Ofir Arviv, Nathaniel Mills, Assaf Toledo, E. Shnarch, Leshem Choshen. arXiv.org. (Met: Leshem Choshen) arXiv:2401.14367</description>
-<pw:authors>Asaf Yehudai, Boaz Carmeli, Y. Mass, Ofir Arviv, Nathaniel Mills, Assaf Toledo, E. Shnarch, Leshem Choshen</pw:authors>
+<description>By Asaf Yehudai, B. Carmeli, Y. Mass, Ofir Arviv, Nathaniel Mills, Assaf Toledo, E. Shnarch, Leshem Choshen. arXiv.org. (Met: Leshem Choshen) arXiv:2401.14367</description>
+<pw:authors>Asaf Yehudai, B. Carmeli, Y. Mass, Ofir Arviv, Nathaniel Mills, Assaf Toledo, E. Shnarch, Leshem Choshen</pw:authors>
 <pw:met>Leshem Choshen</pw:met>
 <pw:relationships>Leshem Choshen=met</pw:relationships>
 <pw:venue>arXiv.org</pw:venue>
