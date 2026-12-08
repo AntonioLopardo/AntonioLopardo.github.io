@@ -3,7 +3,7 @@
 <title>Papers from people I like</title>
 <link>https://AntonioLopardo.github.io/assets/feeds/people-met-papers.xml</link>
 <description>Recent papers by researchers I like — people I've interacted with or follow. Via Semantic Scholar.</description>
-<lastBuildDate>Mon, 07 Dec 2026 04:04:30 +0000</lastBuildDate>
+<lastBuildDate>Tue, 08 Dec 2026 04:04:54 +0000</lastBuildDate>
 <pw:person name="Aditya Yadavalli" relationship="met" affiliation="UCSD PhD (lemn-lab), prev. Karya / IIIT Hyderabad"/>
 <pw:person name="Akshat Gupta" relationship="met" affiliation="UC Berkeley (BAIR)"/>
 <pw:person name="Aldo Lipani" relationship="following" affiliation="University College London"/>
@@ -387,8 +387,8 @@
 <title>Cross-Lingual Multi-Hop Knowledge Editing – Benchmarks, Analysis and a Simple Contrastive Learning based Approach</title>
 <link>https://www.semanticscholar.org/paper/3a626e2adf0e9c39d8e3deb90a9d6c0090c40d9f</link>
 <guid isPermaLink="false">3a626e2adf0e9c39d8e3deb90a9d6c0090c40d9f</guid>
-<description>By Aditi Khandelwal, Harman Singh, Hengrui Gu, Tianlong Chen, Kaixiong Zhou, Microsoft, Omar Khattab, Keshav Santhanam, Xiang Lisa, David Li et al.. . (Met: Antoine Bosselut)</description>
-<pw:authors>Aditi Khandelwal, Harman Singh, Hengrui Gu, Tianlong Chen, Kaixiong Zhou, Microsoft, Omar Khattab, Keshav Santhanam, Xiang Lisa, David Li et al.</pw:authors>
+<description>By Aditi Khandelwal, Harman Singh, Hengrui Gu, Tianlong Chen, Kai-Xiong Zhou, Microsoft, Omar Khattab, Keshav Santhanam, Xiang Lisa, David Li et al.. . (Met: Antoine Bosselut)</description>
+<pw:authors>Aditi Khandelwal, Harman Singh, Hengrui Gu, Tianlong Chen, Kai-Xiong Zhou, Microsoft, Omar Khattab, Keshav Santhanam, Xiang Lisa, David Li et al.</pw:authors>
 <pw:met>Antoine Bosselut</pw:met>
 <pw:relationships>Antoine Bosselut=following</pw:relationships>
 <pw:venue></pw:venue>
@@ -400,8 +400,8 @@
 <title>Routing-Free Mixture-of-Experts</title>
 <link>https://www.semanticscholar.org/paper/88329bf40dd88595890df6f9e2efd7202eae83b6</link>
 <guid isPermaLink="false">88329bf40dd88595890df6f9e2efd7202eae83b6</guid>
-<description>By YilunLiu, JinruHan, Si-Kuan Yan, Volker Tresp, Yun-Pu Ma, Rishi Bommasani, Drew A. Hudson, E. Adeli, R. Altman, Simran Arora et al.. . (Met: Antoine Bosselut)</description>
-<pw:authors>YilunLiu, JinruHan, Si-Kuan Yan, Volker Tresp, Yun-Pu Ma, Rishi Bommasani, Drew A. Hudson, E. Adeli, R. Altman, Simran Arora et al.</pw:authors>
+<description>By YilunLiu, JinruHan, Si-Kuan Yan, Volker Tresp, Yunpu Ma, Rishi Bommasani, Drew A. Hudson, E. Adeli, R. Altman, Simran Arora et al.. . (Met: Antoine Bosselut)</description>
+<pw:authors>YilunLiu, JinruHan, Si-Kuan Yan, Volker Tresp, Yunpu Ma, Rishi Bommasani, Drew A. Hudson, E. Adeli, R. Altman, Simran Arora et al.</pw:authors>
 <pw:met>Antoine Bosselut</pw:met>
 <pw:relationships>Antoine Bosselut=following</pw:relationships>
 <pw:venue></pw:venue>
@@ -482,6 +482,19 @@
 <pw:authors>Felix Sarnthein, Sidak Pal Singh, Antonio Orvieto, Thomas Hofmann</pw:authors>
 <pw:met>Antonio Orvieto</pw:met>
 <pw:relationships>Antonio Orvieto=following</pw:relationships>
+<pw:venue></pw:venue>
+<pw:arxiv></pw:arxiv>
+<pw:date></pw:date>
+<pw:year></pw:year>
+</item>
+<item>
+<title>: A Framework for Studying the Linguistic Landscape of Africa</title>
+<link>https://www.semanticscholar.org/paper/af018f4fe8ad4c23e9a62cb0e89ba7486bde3049</link>
+<guid isPermaLink="false">af018f4fe8ad4c23e9a62cb0e89ba7486bde3049</guid>
+<description>By Sang Yun, Kwon, AbdelRahim Elmadany, M. Abdul-Mageed, Aaron Grattafiori, Abhimanyu Dubey, Abhinav Jauhri, Abhinav Pandey, Abhishek Kadian, Ahmad Al-Dahle et al.. . (Met: Catherine Arnett, Leshem Choshen, Pedro Ortiz Suarez)</description>
+<pw:authors>Sang Yun, Kwon, AbdelRahim Elmadany, M. Abdul-Mageed, Aaron Grattafiori, Abhimanyu Dubey, Abhinav Jauhri, Abhinav Pandey, Abhishek Kadian, Ahmad Al-Dahle et al.</pw:authors>
+<pw:met>Catherine Arnett, Leshem Choshen, Pedro Ortiz Suarez</pw:met>
+<pw:relationships>Catherine Arnett=met|Leshem Choshen=met|Pedro Ortiz Suarez=met</pw:relationships>
 <pw:venue></pw:venue>
 <pw:arxiv></pw:arxiv>
 <pw:date></pw:date>
@@ -909,6 +922,19 @@
 <guid isPermaLink="false">61e7f55d114c84c3c17adefefec84302f8389b9e</guid>
 <description>By Bo Chen, Calvin Zhang, Giorgia Ramponi. . (Met: Giorgia Ramponi)</description>
 <pw:authors>Bo Chen, Calvin Zhang, Giorgia Ramponi</pw:authors>
+<pw:met>Giorgia Ramponi</pw:met>
+<pw:relationships>Giorgia Ramponi=following</pw:relationships>
+<pw:venue></pw:venue>
+<pw:arxiv></pw:arxiv>
+<pw:date></pw:date>
+<pw:year></pw:year>
+</item>
+<item>
+<title>Information Processing and Management</title>
+<link>https://www.semanticscholar.org/paper/bf31aca7005f731370b8e4b3f05df8c54252feb6</link>
+<guid isPermaLink="false">bf31aca7005f731370b8e4b3f05df8c54252feb6</guid>
+<description>By Giorgia Ramponi, Marco Brambilla, S. Ceri, F. Daniel, Marco Di. . (Met: Giorgia Ramponi)</description>
+<pw:authors>Giorgia Ramponi, Marco Brambilla, S. Ceri, F. Daniel, Marco Di</pw:authors>
 <pw:met>Giorgia Ramponi</pw:met>
 <pw:relationships>Giorgia Ramponi=following</pw:relationships>
 <pw:venue></pw:venue>
@@ -10053,8 +10079,8 @@
 <title>Tracking the Limits of Knowledge Propagation: How LLMs Fail at Multi-Step Reasoning with Conflicting Knowledge</title>
 <link>https://www.semanticscholar.org/paper/59d2a6c4e755781855118920b7bf2eff8f80d0dd</link>
 <guid isPermaLink="false">59d2a6c4e755781855118920b7bf2eff8f80d0dd</guid>
-<description>By Yiyang Feng, Ze-Ming Chen, Hao-Tian Wu, Jiawei Zhou, Antoine Bosselut. Conference of the European Chapter of the Association for Computational Linguistics. (Met: Antoine Bosselut) arXiv:2601.15495</description>
-<pw:authors>Yiyang Feng, Ze-Ming Chen, Hao-Tian Wu, Jiawei Zhou, Antoine Bosselut</pw:authors>
+<description>By Yiyang Feng, Ze-Ming Chen, Hao-Tian Wu, Jia-Wei Zhou, Antoine Bosselut. Conference of the European Chapter of the Association for Computational Linguistics. (Met: Antoine Bosselut) arXiv:2601.15495</description>
+<pw:authors>Yiyang Feng, Ze-Ming Chen, Hao-Tian Wu, Jia-Wei Zhou, Antoine Bosselut</pw:authors>
 <pw:met>Antoine Bosselut</pw:met>
 <pw:relationships>Antoine Bosselut=following</pw:relationships>
 <pw:venue>Conference of the European Chapter of the Association for Computational Linguistics</pw:venue>
@@ -15345,8 +15371,8 @@
 <title>RedTeamCUA: Realistic Adversarial Testing of Computer-Use Agents in Hybrid Web-OS Environments</title>
 <link>https://www.semanticscholar.org/paper/39361a6a3d86f8831de8537965ec4f9f65ea31f2</link>
 <guid isPermaLink="false">39361a6a3d86f8831de8537965ec4f9f65ea31f2</guid>
-<description>By Ze-Yi Liao, Jaylen Jones, Lin-Xi Jiang, Yu-Ting Ning, E. Fosler-Lussier, Yu Su, Zhiqiang Lin, Huan Sun. International Conference on Learning Representations. (Met: Yu Su) arXiv:2505.21936</description>
-<pw:authors>Ze-Yi Liao, Jaylen Jones, Lin-Xi Jiang, Yu-Ting Ning, E. Fosler-Lussier, Yu Su, Zhiqiang Lin, Huan Sun</pw:authors>
+<description>By Ze-Yi Liao, Jaylen Jones, Lin-Xi Jiang, Yu-Ting Ning, E. Fosler-Lussier, Yu Su, Zhi-Qiang Lin, Huan Sun. International Conference on Learning Representations. (Met: Yu Su) arXiv:2505.21936</description>
+<pw:authors>Ze-Yi Liao, Jaylen Jones, Lin-Xi Jiang, Yu-Ting Ning, E. Fosler-Lussier, Yu Su, Zhi-Qiang Lin, Huan Sun</pw:authors>
 <pw:met>Yu Su</pw:met>
 <pw:relationships>Yu Su=following</pw:relationships>
 <pw:venue>International Conference on Learning Representations</pw:venue>
