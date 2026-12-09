@@ -3,7 +3,7 @@
 <title>Papers from people I like</title>
 <link>https://AntonioLopardo.github.io/assets/feeds/people-met-papers.xml</link>
 <description>Recent papers by researchers I like — people I've interacted with or follow. Via Semantic Scholar.</description>
-<lastBuildDate>Tue, 08 Dec 2026 04:04:54 +0000</lastBuildDate>
+<lastBuildDate>Wed, 09 Dec 2026 04:04:20 +0000</lastBuildDate>
 <pw:person name="Aditya Yadavalli" relationship="met" affiliation="UCSD PhD (lemn-lab), prev. Karya / IIIT Hyderabad"/>
 <pw:person name="Akshat Gupta" relationship="met" affiliation="UC Berkeley (BAIR)"/>
 <pw:person name="Aldo Lipani" relationship="following" affiliation="University College London"/>
@@ -2712,6 +2712,62 @@
 <pubDate>Mon, 01 Feb 2027 00:00:00 +0000</pubDate>
 </item>
 <item>
+<title>Heavy-ball acceleration beyond quadratics via Verlet energies</title>
+<link>https://www.semanticscholar.org/paper/4114fd055e20ccf4f16203569e3b8b158d033bf7</link>
+<guid isPermaLink="false">4114fd055e20ccf4f16203569e3b8b158d033bf7</guid>
+<description>By Antonio Orvieto. . (Met: Antonio Orvieto) arXiv:2612.10227</description>
+<pw:authors>Antonio Orvieto</pw:authors>
+<pw:met>Antonio Orvieto</pw:met>
+<pw:relationships>Antonio Orvieto=following</pw:relationships>
+<pw:venue></pw:venue>
+<pw:arxiv>2612.10227</pw:arxiv>
+<pw:date>2026-12-07</pw:date>
+<pw:year>2026</pw:year>
+<pubDate>Mon, 07 Dec 2026 00:00:00 +0000</pubDate>
+</item>
+<item>
+<title>Where, When, and How to Steer Diffusion Language Models</title>
+<link>https://www.semanticscholar.org/paper/db343f6d68c3df5241d4342fd94c792cea0b96c8</link>
+<guid isPermaLink="false">db343f6d68c3df5241d4342fd94c792cea0b96c8</guid>
+<description>By Simone Petruzzi, M. Rulli, Asia Uboldi, André F. T. Martins, Simone Scardapane, Giuseppe Attanasio. . (Met: Maximo Rulli) arXiv:2612.11158</description>
+<pw:authors>Simone Petruzzi, M. Rulli, Asia Uboldi, André F. T. Martins, Simone Scardapane, Giuseppe Attanasio</pw:authors>
+<pw:met>Maximo Rulli</pw:met>
+<pw:relationships>Maximo Rulli=met</pw:relationships>
+<pw:venue></pw:venue>
+<pw:arxiv>2612.11158</pw:arxiv>
+<pw:date>2026-12-07</pw:date>
+<pw:year>2026</pw:year>
+<pubDate>Mon, 07 Dec 2026 00:00:00 +0000</pubDate>
+</item>
+<item>
+<title>EffiMem: Efficient Multimodal Agent Memory through Joint Fidelity and Cache Optimization</title>
+<link>https://www.semanticscholar.org/paper/77bf7c5bee0a8b78d2f68d908258a26cacd076a6</link>
+<guid isPermaLink="false">77bf7c5bee0a8b78d2f68d908258a26cacd076a6</guid>
+<description>By Hong-Jun Liu, Shu-Yu Chen, Kaiser Sun, Ruo-Hao Li, Chen Zhao. . (Met: Chen Zhao) arXiv:2612.08451</description>
+<pw:authors>Hong-Jun Liu, Shu-Yu Chen, Kaiser Sun, Ruo-Hao Li, Chen Zhao</pw:authors>
+<pw:met>Chen Zhao</pw:met>
+<pw:relationships>Chen Zhao=following</pw:relationships>
+<pw:venue></pw:venue>
+<pw:arxiv>2612.08451</pw:arxiv>
+<pw:date>2026-12-05</pw:date>
+<pw:year>2026</pw:year>
+<pubDate>Sat, 05 Dec 2026 00:00:00 +0000</pubDate>
+</item>
+<item>
+<title>Ad-Hoc Teamwork from Human Demonstrations</title>
+<link>https://www.semanticscholar.org/paper/fda7fd19bc264f918c7cfcffd5f695e19fbdacee</link>
+<guid isPermaLink="false">fda7fd19bc264f918c7cfcffd5f695e19fbdacee</guid>
+<description>By Darius Muglich, Niklas T. Lauffer, Tin Dizdarevic, J. Foerster. . (Met: Jakob Foerster) arXiv:2612.08646</description>
+<pw:authors>Darius Muglich, Niklas T. Lauffer, Tin Dizdarevic, J. Foerster</pw:authors>
+<pw:met>Jakob Foerster</pw:met>
+<pw:relationships>Jakob Foerster=following</pw:relationships>
+<pw:venue></pw:venue>
+<pw:arxiv>2612.08646</pw:arxiv>
+<pw:date>2026-12-05</pw:date>
+<pw:year>2026</pw:year>
+<pubDate>Sat, 05 Dec 2026 00:00:00 +0000</pubDate>
+</item>
+<item>
 <title>Crashtral: A Foundation Model for Full-Vehicle Crash Simulation</title>
 <link>https://www.semanticscholar.org/paper/5ea1bc6daa22dde39345a437e6da7b50deb1866f</link>
 <guid isPermaLink="false">5ea1bc6daa22dde39345a437e6da7b50deb1866f</guid>
@@ -4073,8 +4129,8 @@
 <title>LRCC: Generalizing Low-Rank Compression with Conditional Computation</title>
 <link>https://www.semanticscholar.org/paper/c56ee452a4c9661ecdfbf6135165a6113c585894</link>
 <guid isPermaLink="false">c56ee452a4c9661ecdfbf6135165a6113c585894</guid>
-<description>By T. Fontanari, Maximo Eduardo Rulli, Federico Alvetreti, Donatella Genovese, Simone Scardapane. arXiv.org. (Met: Maximo Rulli) arXiv:2610.08858</description>
-<pw:authors>T. Fontanari, Maximo Eduardo Rulli, Federico Alvetreti, Donatella Genovese, Simone Scardapane</pw:authors>
+<description>By T. Fontanari, M. Rulli, Federico Alvetreti, Donatella Genovese, Simone Scardapane. arXiv.org. (Met: Maximo Rulli) arXiv:2610.08858</description>
+<pw:authors>T. Fontanari, M. Rulli, Federico Alvetreti, Donatella Genovese, Simone Scardapane</pw:authors>
 <pw:met>Maximo Rulli</pw:met>
 <pw:relationships>Maximo Rulli=met</pw:relationships>
 <pw:venue>arXiv.org</pw:venue>
@@ -5795,8 +5851,8 @@
 <title>Subliminal Clocks: Latent Time Modelling in Diffusion Language Models</title>
 <link>https://www.semanticscholar.org/paper/0bc450f67200636ff55e215976f20df8d179a468</link>
 <guid isPermaLink="false">0bc450f67200636ff55e215976f20df8d179a468</guid>
-<description>By Maximo Eduardo Rulli, T. Fontanari, Simone Petruzzi, Federico Alvetreti, Giorgio Strano, Donato Crisostomi, Γιώργος Β. Νικολάου, Tommaso Mencattini, Andrea Santilli, E. Rodolá et al.. Proceedings of the 2026 Conference on Empirical Methods in Natural Language Processing. (Met: Maximo Rulli) arXiv:2607.01774</description>
-<pw:authors>Maximo Eduardo Rulli, T. Fontanari, Simone Petruzzi, Federico Alvetreti, Giorgio Strano, Donato Crisostomi, Γιώργος Β. Νικολάου, Tommaso Mencattini, Andrea Santilli, E. Rodolá et al.</pw:authors>
+<description>By M. Rulli, T. Fontanari, Simone Petruzzi, Federico Alvetreti, Giorgio Strano, Donato Crisostomi, Γιώργος Β. Νικολάου, Tommaso Mencattini, Andrea Santilli, E. Rodolá et al.. Proceedings of the 2026 Conference on Empirical Methods in Natural Language Processing. (Met: Maximo Rulli) arXiv:2607.01774</description>
+<pw:authors>M. Rulli, T. Fontanari, Simone Petruzzi, Federico Alvetreti, Giorgio Strano, Donato Crisostomi, Γιώργος Β. Νικολάου, Tommaso Mencattini, Andrea Santilli, E. Rodolá et al.</pw:authors>
 <pw:met>Maximo Rulli</pw:met>
 <pw:relationships>Maximo Rulli=met</pw:relationships>
 <pw:venue>Proceedings of the 2026 Conference on Empirical Methods in Natural Language Processing</pw:venue>
@@ -12557,8 +12613,8 @@
 <title>Attention Sinks in Diffusion Language Models</title>
 <link>https://www.semanticscholar.org/paper/a395b1dc4718899d203a32fb36bad05c6f5306ec</link>
 <guid isPermaLink="false">a395b1dc4718899d203a32fb36bad05c6f5306ec</guid>
-<description>By Maximo Eduardo Rulli, Simone Petruzzi, E. Michielon, F. Silvestri, Simone Scardapane, Alessio Devoto. Annual Meeting of the Association for Computational Linguistics. (Met: Maximo Rulli) arXiv:2510.15731</description>
-<pw:authors>Maximo Eduardo Rulli, Simone Petruzzi, E. Michielon, F. Silvestri, Simone Scardapane, Alessio Devoto</pw:authors>
+<description>By M. Rulli, Simone Petruzzi, E. Michielon, F. Silvestri, Simone Scardapane, Alessio Devoto. Annual Meeting of the Association for Computational Linguistics. (Met: Maximo Rulli) arXiv:2510.15731</description>
+<pw:authors>M. Rulli, Simone Petruzzi, E. Michielon, F. Silvestri, Simone Scardapane, Alessio Devoto</pw:authors>
 <pw:met>Maximo Rulli</pw:met>
 <pw:relationships>Maximo Rulli=met</pw:relationships>
 <pw:venue>Annual Meeting of the Association for Computational Linguistics</pw:venue>
@@ -17259,8 +17315,8 @@
 </item>
 <item>
 <title>On the Trustworthiness of Generative Foundation Models: Guideline, Assessment, and Perspective</title>
-<link>https://www.semanticscholar.org/paper/961aeb868bac4632f16fa6b276bb11d3458c152f</link>
-<guid isPermaLink="false">961aeb868bac4632f16fa6b276bb11d3458c152f</guid>
+<link>https://www.semanticscholar.org/paper/16eb07c7210bba41db8e408861b6d0077142eb8c</link>
+<guid isPermaLink="false">16eb07c7210bba41db8e408861b6d0077142eb8c</guid>
 <description>By Yue Huang, Chu-Jie Gao, Si-Yuan Wu, Haoran Wang, Xiang-Qi Wang, Yu-Jun Zhou, Yan-Bo Wang, Jia-Yi Ye, Jia-Wen Shi, Qi-Hui Zhang et al.. arXiv.org. (Met: Swabha Swayamdipta, Yu Su) arXiv:2502.14296</description>
 <pw:authors>Yue Huang, Chu-Jie Gao, Si-Yuan Wu, Haoran Wang, Xiang-Qi Wang, Yu-Jun Zhou, Yan-Bo Wang, Jia-Yi Ye, Jia-Wen Shi, Qi-Hui Zhang et al.</pw:authors>
 <pw:met>Swabha Swayamdipta, Yu Su</pw:met>
@@ -19482,20 +19538,6 @@
 <pw:date>2024-12-09</pw:date>
 <pw:year>2024</pw:year>
 <pubDate>Mon, 09 Dec 2024 00:00:00 +0000</pubDate>
-</item>
-<item>
-<title>The 1st Workshop on User Modelling in Conversational Information Retrieval (UM-CIR)</title>
-<link>https://www.semanticscholar.org/paper/349cd21ea4ec9b7cd08df18474db2a0a26e90f4d</link>
-<guid isPermaLink="false">349cd21ea4ec9b7cd08df18474db2a0a26e90f4d</guid>
-<description>By Praveen Acharya, Gareth J. F. Jones, Xiao Fu, Aldo Lipani, F. Crestani, Noriko Kando. SIGIR-AP. (Met: Aldo Lipani)</description>
-<pw:authors>Praveen Acharya, Gareth J. F. Jones, Xiao Fu, Aldo Lipani, F. Crestani, Noriko Kando</pw:authors>
-<pw:met>Aldo Lipani</pw:met>
-<pw:relationships>Aldo Lipani=following</pw:relationships>
-<pw:venue>SIGIR-AP</pw:venue>
-<pw:arxiv></pw:arxiv>
-<pw:date>2024-12-08</pw:date>
-<pw:year>2024</pw:year>
-<pubDate>Sun, 08 Dec 2024 00:00:00 +0000</pubDate>
 </item>
 <item>
 <title>Findings of the Second BabyLM Challenge: Sample-Efficient Pretraining on Developmentally Plausible Corpora</title>
