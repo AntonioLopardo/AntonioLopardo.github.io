@@ -3,7 +3,7 @@
 <title>Papers from people I like</title>
 <link>https://AntonioLopardo.github.io/assets/feeds/people-met-papers.xml</link>
 <description>Recent papers by researchers I like — people I've interacted with or follow. Via Semantic Scholar.</description>
-<lastBuildDate>Wed, 09 Dec 2026 04:04:20 +0000</lastBuildDate>
+<lastBuildDate>Thu, 10 Dec 2026 04:06:35 +0000</lastBuildDate>
 <pw:person name="Aditya Yadavalli" relationship="met" affiliation="UCSD PhD (lemn-lab), prev. Karya / IIIT Hyderabad"/>
 <pw:person name="Akshat Gupta" relationship="met" affiliation="UC Berkeley (BAIR)"/>
 <pw:person name="Aldo Lipani" relationship="following" affiliation="University College London"/>
@@ -930,19 +930,6 @@
 <pw:year></pw:year>
 </item>
 <item>
-<title>Information Processing and Management</title>
-<link>https://www.semanticscholar.org/paper/bf31aca7005f731370b8e4b3f05df8c54252feb6</link>
-<guid isPermaLink="false">bf31aca7005f731370b8e4b3f05df8c54252feb6</guid>
-<description>By Giorgia Ramponi, Marco Brambilla, S. Ceri, F. Daniel, Marco Di. . (Met: Giorgia Ramponi)</description>
-<pw:authors>Giorgia Ramponi, Marco Brambilla, S. Ceri, F. Daniel, Marco Di</pw:authors>
-<pw:met>Giorgia Ramponi</pw:met>
-<pw:relationships>Giorgia Ramponi=following</pw:relationships>
-<pw:venue></pw:venue>
-<pw:arxiv></pw:arxiv>
-<pw:date></pw:date>
-<pw:year></pw:year>
-</item>
-<item>
 <title>On Imitation in Mean-ﬁeld Games</title>
 <link>https://www.semanticscholar.org/paper/d748c4370bbe530e9d3b83a305693e4a3fa60e38</link>
 <guid isPermaLink="false">d748c4370bbe530e9d3b83a305693e4a3fa60e38</guid>
@@ -1208,6 +1195,19 @@
 <guid isPermaLink="false">c0b2585fb1ed3439cef2e4b77684bd243316b283</guid>
 <description>By Alfie Lamerton, Bidipta Sarkar, Roberto-Rafael Maura-Rivero, J. Foerster. . (Met: Jakob Foerster)</description>
 <pw:authors>Alfie Lamerton, Bidipta Sarkar, Roberto-Rafael Maura-Rivero, J. Foerster</pw:authors>
+<pw:met>Jakob Foerster</pw:met>
+<pw:relationships>Jakob Foerster=following</pw:relationships>
+<pw:venue></pw:venue>
+<pw:arxiv></pw:arxiv>
+<pw:date></pw:date>
+<pw:year></pw:year>
+</item>
+<item>
+<title>The Automated but Risky Game: Modeling and Benchmarking Agent-to-Agent Negotiations and Transactions in Consumer Markets</title>
+<link>https://www.semanticscholar.org/paper/df56eefff8ea9694843e2f317d38c943df77111c</link>
+<guid isPermaLink="false">df56eefff8ea9694843e2f317d38c943df77111c</guid>
+<description>By Shen-Zhe Zhu, Jiao Sun, Nian Yi, Tobin South, A. Pentland, Jia-Xin Pei, Google DeepMind, Lewis Hammond, Alan Chan, Jesse Clifton et al.. . (Met: Jakob Foerster)</description>
+<pw:authors>Shen-Zhe Zhu, Jiao Sun, Nian Yi, Tobin South, A. Pentland, Jia-Xin Pei, Google DeepMind, Lewis Hammond, Alan Chan, Jesse Clifton et al.</pw:authors>
 <pw:met>Jakob Foerster</pw:met>
 <pw:relationships>Jakob Foerster=following</pw:relationships>
 <pw:venue></pw:venue>
@@ -2721,6 +2721,20 @@
 <pw:relationships>Antonio Orvieto=following</pw:relationships>
 <pw:venue></pw:venue>
 <pw:arxiv>2612.10227</pw:arxiv>
+<pw:date>2026-12-07</pw:date>
+<pw:year>2026</pw:year>
+<pubDate>Mon, 07 Dec 2026 00:00:00 +0000</pubDate>
+</item>
+<item>
+<title>Strategy of Inquiry: Operationalizing Discourse Theory for Learning to Ask</title>
+<link>https://www.semanticscholar.org/paper/9e5977ce75bee4795e5b8abcc2a6d383dc996cba</link>
+<guid isPermaLink="false">9e5977ce75bee4795e5b8abcc2a6d383dc996cba</guid>
+<description>By Prabhav Singh, Elias Stengel-Eskin, Junyi Jessy Li. . (Met: Junyi Jessy Li) arXiv:2612.10285</description>
+<pw:authors>Prabhav Singh, Elias Stengel-Eskin, Junyi Jessy Li</pw:authors>
+<pw:met>Junyi Jessy Li</pw:met>
+<pw:relationships>Junyi Jessy Li=following</pw:relationships>
+<pw:venue></pw:venue>
+<pw:arxiv>2612.10285</pw:arxiv>
 <pw:date>2026-12-07</pw:date>
 <pw:year>2026</pw:year>
 <pubDate>Mon, 07 Dec 2026 00:00:00 +0000</pubDate>
@@ -8033,8 +8047,8 @@
 </item>
 <item>
 <title>Gym-Anything: Turn any Software into an Agent Environment</title>
-<link>https://www.semanticscholar.org/paper/ba77cd7717971a79246ee08651aa05c0fe01da30</link>
-<guid isPermaLink="false">ba77cd7717971a79246ee08651aa05c0fe01da30</guid>
+<link>https://www.semanticscholar.org/paper/473250c5b78c8d17aa15c63783262348a99d4261</link>
+<guid isPermaLink="false">473250c5b78c8d17aa15c63783262348a99d4261</guid>
 <description>By Pranjal Aggarwal, Graham Neubig, S. Welleck. arXiv.org. (Met: Graham Neubig) arXiv:2604.06126</description>
 <pw:authors>Pranjal Aggarwal, Graham Neubig, S. Welleck</pw:authors>
 <pw:met>Graham Neubig</pw:met>
@@ -17902,20 +17916,6 @@
 <pubDate>Sat, 01 Feb 2025 00:00:00 +0000</pubDate>
 </item>
 <item>
-<title>Thank you very much!</title>
-<link>https://www.semanticscholar.org/paper/ca0097edf8c4293361510efc989223a5eb038b21</link>
-<guid isPermaLink="false">ca0097edf8c4293361510efc989223a5eb038b21</guid>
-<description>By S. Chopra, Trivikraman Thampy, J. Leahy, A. Caplin, Yann LeCun. Ultraschall in der Medizin - European Journal of Ultrasound. (Met: Yann LeCun)</description>
-<pw:authors>S. Chopra, Trivikraman Thampy, J. Leahy, A. Caplin, Yann LeCun</pw:authors>
-<pw:met>Yann LeCun</pw:met>
-<pw:relationships>Yann LeCun=following</pw:relationships>
-<pw:venue>Ultraschall in der Medizin - European Journal of Ultrasound</pw:venue>
-<pw:arxiv></pw:arxiv>
-<pw:date>2025-02-01</pw:date>
-<pw:year>2025</pw:year>
-<pubDate>Sat, 01 Feb 2025 00:00:00 +0000</pubDate>
-</item>
-<item>
 <title>BTS: Harmonizing Specialized Experts into a Generalist LLM</title>
 <link>https://www.semanticscholar.org/paper/dd400a3cd120b3025b76cc57b8b382af2c188aab</link>
 <guid isPermaLink="false">dd400a3cd120b3025b76cc57b8b382af2c188aab</guid>
@@ -19521,20 +19521,6 @@
 <pw:relationships>Leshem Choshen=met</pw:relationships>
 <pw:venue>Neural Information Processing Systems</pw:venue>
 <pw:arxiv>2412.06540</pw:arxiv>
-<pw:date>2024-12-09</pw:date>
-<pw:year>2024</pw:year>
-<pubDate>Mon, 09 Dec 2024 00:00:00 +0000</pubDate>
-</item>
-<item>
-<title>Political-LLM: Large Language Models in Political Science</title>
-<link>https://www.semanticscholar.org/paper/aa7b433150591d9eae496a168cea670216775e23</link>
-<guid isPermaLink="false">aa7b433150591d9eae496a168cea670216775e23</guid>
-<description>By Lin-Can Li, Jia-Qi Li, C. Chen, Fred Gui, Hong-Jian Yang, Chen-Xiao Yu, Zheng-Guang Wang, Jian-Long Cai, J. Zhou, Bo-Lin Shen et al.. arXiv.org. (Met: Swabha Swayamdipta) arXiv:2412.06864</description>
-<pw:authors>Lin-Can Li, Jia-Qi Li, C. Chen, Fred Gui, Hong-Jian Yang, Chen-Xiao Yu, Zheng-Guang Wang, Jian-Long Cai, J. Zhou, Bo-Lin Shen et al.</pw:authors>
-<pw:met>Swabha Swayamdipta</pw:met>
-<pw:relationships>Swabha Swayamdipta=following</pw:relationships>
-<pw:venue>arXiv.org</pw:venue>
-<pw:arxiv>2412.06864</pw:arxiv>
 <pw:date>2024-12-09</pw:date>
 <pw:year>2024</pw:year>
 <pubDate>Mon, 09 Dec 2024 00:00:00 +0000</pubDate>
