@@ -3,7 +3,7 @@
 <title>Papers from people I like</title>
 <link>https://AntonioLopardo.github.io/assets/feeds/people-met-papers.xml</link>
 <description>Recent papers by researchers I like — people I've interacted with or follow. Via Semantic Scholar.</description>
-<lastBuildDate>Fri, 11 Dec 2026 04:04:35 +0000</lastBuildDate>
+<lastBuildDate>Sat, 12 Dec 2026 04:04:21 +0000</lastBuildDate>
 <pw:person name="Aditya Yadavalli" relationship="met" affiliation="UCSD PhD (lemn-lab), prev. Karya / IIIT Hyderabad"/>
 <pw:person name="Akshat Gupta" relationship="met" affiliation="UC Berkeley (BAIR)"/>
 <pw:person name="Aldo Lipani" relationship="following" affiliation="University College London"/>
@@ -2740,6 +2740,20 @@
 <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
 </item>
 <item>
+<title>AI Goes Mainstream: The Scaling Era and the Rise of Generative AI</title>
+<link>https://www.semanticscholar.org/paper/fa232da8609fc042a839146405ef43b724b34474</link>
+<guid isPermaLink="false">fa232da8609fc042a839146405ef43b724b34474</guid>
+<description>By M. Wooldridge, P. Asaro, Lucie Flek, Iryna Gurevych, Sara Hooker, G. Neff, Peter Norvig, R. Perrault, I. Rahwan, Samantha Shorey et al.. . (Met: Sara Hooker) arXiv:2612.15820</description>
+<pw:authors>M. Wooldridge, P. Asaro, Lucie Flek, Iryna Gurevych, Sara Hooker, G. Neff, Peter Norvig, R. Perrault, I. Rahwan, Samantha Shorey et al.</pw:authors>
+<pw:met>Sara Hooker</pw:met>
+<pw:relationships>Sara Hooker=following</pw:relationships>
+<pw:venue></pw:venue>
+<pw:arxiv>2612.15820</pw:arxiv>
+<pw:date>2026-12-09</pw:date>
+<pw:year>2026</pw:year>
+<pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
+</item>
+<item>
 <title>Heavy-ball acceleration beyond quadratics via Verlet energies</title>
 <link>https://www.semanticscholar.org/paper/4114fd055e20ccf4f16203569e3b8b158d033bf7</link>
 <guid isPermaLink="false">4114fd055e20ccf4f16203569e3b8b158d033bf7</guid>
@@ -3191,8 +3205,8 @@
 <title>When Should Semantic Priors Enter Partially-Identified Causal Discovery?</title>
 <link>https://www.semanticscholar.org/paper/9b1d4bcd55a9b7d6209869dd463daf106418b1f0</link>
 <guid isPermaLink="false">9b1d4bcd55a9b7d6209869dd463daf106418b1f0</guid>
-<description>By Muhammad Ahmed Mohsin, Saad Bin Ather, Valentin Six, Lancelot Da Costa, Tommaso Salvatori, B. Schölkopf. . (Met: Bernhard Schölkopf) arXiv:2611.14736</description>
-<pw:authors>Muhammad Ahmed Mohsin, Saad Bin Ather, Valentin Six, Lancelot Da Costa, Tommaso Salvatori, B. Schölkopf</pw:authors>
+<description>By Muhammad Ahmed Mohsin, Saad Bin Ather, Valentin Six, B. Schölkopf, Tommaso Salvatori, Lancelot Da Costa. . (Met: Bernhard Schölkopf) arXiv:2611.14736</description>
+<pw:authors>Muhammad Ahmed Mohsin, Saad Bin Ather, Valentin Six, B. Schölkopf, Tommaso Salvatori, Lancelot Da Costa</pw:authors>
 <pw:met>Bernhard Schölkopf</pw:met>
 <pw:relationships>Bernhard Schölkopf=following</pw:relationships>
 <pw:venue></pw:venue>
@@ -7388,14 +7402,14 @@
 <pubDate>Sat, 09 May 2026 00:00:00 +0000</pubDate>
 </item>
 <item>
-<title>Mechanism Design Is Not Enough: Prosocial Agents for Cooperative AI</title>
-<link>https://www.semanticscholar.org/paper/fc79538796ed0fccf0de9cee1f850fdfcf29ab92</link>
-<guid isPermaLink="false">fc79538796ed0fccf0de9cee1f850fdfcf29ab92</guid>
-<description>By Xuan-Qi Huang, Charlie Tharas, Samuele G. Marro, Van Q. Truong, B. Schölkopf, Emanuele La Malfa, Zhijing Jin. arXiv.org. (Met: Bernhard Schölkopf) arXiv:2605.08426</description>
-<pw:authors>Xuan-Qi Huang, Charlie Tharas, Samuele G. Marro, Van Q. Truong, B. Schölkopf, Emanuele La Malfa, Zhijing Jin</pw:authors>
+<title>Group Alignment: Internal and External Incentives for Cooperation in Social Dilemmas</title>
+<link>https://www.semanticscholar.org/paper/328c570be709c13cf7f56657767ee037dc810338</link>
+<guid isPermaLink="false">328c570be709c13cf7f56657767ee037dc810338</guid>
+<description>By Xuan-Qi Huang, Samuele G. Marro, Charlie Tharas, Van Q. Truong, B. Schölkopf, Emanuele La Malfa, Zhijing Jin. . (Met: Bernhard Schölkopf) arXiv:2605.08426</description>
+<pw:authors>Xuan-Qi Huang, Samuele G. Marro, Charlie Tharas, Van Q. Truong, B. Schölkopf, Emanuele La Malfa, Zhijing Jin</pw:authors>
 <pw:met>Bernhard Schölkopf</pw:met>
 <pw:relationships>Bernhard Schölkopf=following</pw:relationships>
-<pw:venue>arXiv.org</pw:venue>
+<pw:venue></pw:venue>
 <pw:arxiv>2605.08426</pw:arxiv>
 <pw:date>2026-05-08</pw:date>
 <pw:year>2026</pw:year>
@@ -9945,6 +9959,20 @@
 <pw:relationships>Yann LeCun=following</pw:relationships>
 <pw:venue>arXiv.org</pw:venue>
 <pw:arxiv>2602.01456</pw:arxiv>
+<pw:date>2026-02-01</pw:date>
+<pw:year>2026</pw:year>
+<pubDate>Sun, 01 Feb 2026 00:00:00 +0000</pubDate>
+</item>
+<item>
+<title>Thank you very much!</title>
+<link>https://www.semanticscholar.org/paper/ca0097edf8c4293361510efc989223a5eb038b21</link>
+<guid isPermaLink="false">ca0097edf8c4293361510efc989223a5eb038b21</guid>
+<description>By S. Chopra, Trivikraman Thampy, J. Leahy, A. Caplin, Yann LeCun. Ultraschall in der Medizin - European Journal of Ultrasound. (Met: Yann LeCun)</description>
+<pw:authors>S. Chopra, Trivikraman Thampy, J. Leahy, A. Caplin, Yann LeCun</pw:authors>
+<pw:met>Yann LeCun</pw:met>
+<pw:relationships>Yann LeCun=following</pw:relationships>
+<pw:venue>Ultraschall in der Medizin - European Journal of Ultrasound</pw:venue>
+<pw:arxiv></pw:arxiv>
 <pw:date>2026-02-01</pw:date>
 <pw:year>2026</pw:year>
 <pubDate>Sun, 01 Feb 2026 00:00:00 +0000</pubDate>
@@ -15203,8 +15231,8 @@
 <title>High Accuracy, Less Talk (HALT): Reliable LLMs through Capability-Aligned Finetuning</title>
 <link>https://www.semanticscholar.org/paper/c3e718c9ee3cc961d601f4b5b14bd0d1cada68bb</link>
 <guid isPermaLink="false">c3e718c9ee3cc961d601f4b5b14bd0d1cada68bb</guid>
-<description>By Tim Franzmeyer, A. Sravankumar, Li-Juan Liu, Yuning Mao, Rui Hou, Sinong Wang, J. Foerster, Luke S. Zettlemoyer, Madian Khabsa. International Conference on Learning Representations. (Met: Jakob Foerster) arXiv:2506.04051</description>
-<pw:authors>Tim Franzmeyer, A. Sravankumar, Li-Juan Liu, Yuning Mao, Rui Hou, Sinong Wang, J. Foerster, Luke S. Zettlemoyer, Madian Khabsa</pw:authors>
+<description>By Tim Franzmeyer, A. Sravankumar, Li-Juan Liu, Yuning Mao, Rui Hou, Si-Nong Wang, J. Foerster, Luke S. Zettlemoyer, Madian Khabsa. International Conference on Learning Representations. (Met: Jakob Foerster) arXiv:2506.04051</description>
+<pw:authors>Tim Franzmeyer, A. Sravankumar, Li-Juan Liu, Yuning Mao, Rui Hou, Si-Nong Wang, J. Foerster, Luke S. Zettlemoyer, Madian Khabsa</pw:authors>
 <pw:met>Jakob Foerster</pw:met>
 <pw:relationships>Jakob Foerster=following</pw:relationships>
 <pw:venue>International Conference on Learning Representations</pw:venue>
