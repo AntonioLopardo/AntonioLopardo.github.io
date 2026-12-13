@@ -3,7 +3,7 @@
 <title>Papers from people I like</title>
 <link>https://AntonioLopardo.github.io/assets/feeds/people-met-papers.xml</link>
 <description>Recent papers by researchers I like — people I've interacted with or follow. Via Semantic Scholar.</description>
-<lastBuildDate>Sat, 12 Dec 2026 04:04:21 +0000</lastBuildDate>
+<lastBuildDate>Sun, 13 Dec 2026 04:07:47 +0000</lastBuildDate>
 <pw:person name="Aditya Yadavalli" relationship="met" affiliation="UCSD PhD (lemn-lab), prev. Karya / IIIT Hyderabad"/>
 <pw:person name="Akshat Gupta" relationship="met" affiliation="UC Berkeley (BAIR)"/>
 <pw:person name="Aldo Lipani" relationship="following" affiliation="University College London"/>
@@ -1128,8 +1128,8 @@
 <title>Conference on Empirical Methods in Natural Language Processing Proceedings of the Fourth International Workshop on Natural Language Processing for Social Media Socialnlp@emnlp2016 Chairs' Welcome Identifying and Categorizing Disaster-related Tweets Why Do They Leave: Modeling Participation in Online</title>
 <link>https://www.semanticscholar.org/paper/51db583f89e0191c7ebf3fe212c5271c98b33c6b</link>
 <guid isPermaLink="false">51db583f89e0191c7ebf3fe212c5271c98b33c6b</guid>
-<description>By Annie Louis, Greg Kondrak, Jane Organizers, Yung-Jen Hsu, Jane, Zeljko Agic, Hadi Amiri, A. Balahur, Taylor Cassidy, Hai Leong Chieu et al.. . (Met: Isabelle Augenstein, Tim Rocktäschel)</description>
-<pw:authors>Annie Louis, Greg Kondrak, Jane Organizers, Yung-Jen Hsu, Jane, Zeljko Agic, Hadi Amiri, A. Balahur, Taylor Cassidy, Hai Leong Chieu et al.</pw:authors>
+<description>By Annie Louis, Greg Kondrak, Jane Organizers, Y. Hsu, Jane, Zeljko Agic, Hadi Amiri, A. Balahur, Taylor Cassidy, Hai Leong Chieu et al.. . (Met: Isabelle Augenstein, Tim Rocktäschel)</description>
+<pw:authors>Annie Louis, Greg Kondrak, Jane Organizers, Y. Hsu, Jane, Zeljko Agic, Hadi Amiri, A. Balahur, Taylor Cassidy, Hai Leong Chieu et al.</pw:authors>
 <pw:met>Isabelle Augenstein, Tim Rocktäschel</pw:met>
 <pw:relationships>Isabelle Augenstein=following|Tim Rocktäschel=following</pw:relationships>
 <pw:venue></pw:venue>
@@ -9959,20 +9959,6 @@
 <pw:relationships>Yann LeCun=following</pw:relationships>
 <pw:venue>arXiv.org</pw:venue>
 <pw:arxiv>2602.01456</pw:arxiv>
-<pw:date>2026-02-01</pw:date>
-<pw:year>2026</pw:year>
-<pubDate>Sun, 01 Feb 2026 00:00:00 +0000</pubDate>
-</item>
-<item>
-<title>Thank you very much!</title>
-<link>https://www.semanticscholar.org/paper/ca0097edf8c4293361510efc989223a5eb038b21</link>
-<guid isPermaLink="false">ca0097edf8c4293361510efc989223a5eb038b21</guid>
-<description>By S. Chopra, Trivikraman Thampy, J. Leahy, A. Caplin, Yann LeCun. Ultraschall in der Medizin - European Journal of Ultrasound. (Met: Yann LeCun)</description>
-<pw:authors>S. Chopra, Trivikraman Thampy, J. Leahy, A. Caplin, Yann LeCun</pw:authors>
-<pw:met>Yann LeCun</pw:met>
-<pw:relationships>Yann LeCun=following</pw:relationships>
-<pw:venue>Ultraschall in der Medizin - European Journal of Ultrasound</pw:venue>
-<pw:arxiv></pw:arxiv>
 <pw:date>2026-02-01</pw:date>
 <pw:year>2026</pw:year>
 <pubDate>Sun, 01 Feb 2026 00:00:00 +0000</pubDate>
@@ -19510,20 +19496,6 @@
 <pw:date>2024-12-13</pw:date>
 <pw:year>2024</pw:year>
 <pubDate>Fri, 13 Dec 2024 00:00:00 +0000</pubDate>
-</item>
-<item>
-<title>Does Representation Matter? Exploring Intermediate Layers in Large Language Models</title>
-<link>https://www.semanticscholar.org/paper/9020bd2c135513e300f5b21c9de00f2e7df035e8</link>
-<guid isPermaLink="false">9020bd2c135513e300f5b21c9de00f2e7df035e8</guid>
-<description>By Oscar Skean, Md Rifat Arefin, Yann LeCun, Ravid Shwartz-Ziv. arXiv.org. (Met: Yann LeCun) arXiv:2412.09563</description>
-<pw:authors>Oscar Skean, Md Rifat Arefin, Yann LeCun, Ravid Shwartz-Ziv</pw:authors>
-<pw:met>Yann LeCun</pw:met>
-<pw:relationships>Yann LeCun=following</pw:relationships>
-<pw:venue>arXiv.org</pw:venue>
-<pw:arxiv>2412.09563</pw:arxiv>
-<pw:date>2024-12-12</pw:date>
-<pw:year>2024</pw:year>
-<pubDate>Thu, 12 Dec 2024 00:00:00 +0000</pubDate>
 </item>
 <item>
 <title>Searching for Structure: Investigating Emergent Communication with Large Language Models</title>
