@@ -3,7 +3,7 @@
 <title>Papers from people I like</title>
 <link>https://AntonioLopardo.github.io/assets/feeds/people-met-papers.xml</link>
 <description>Recent papers by researchers I like — people I've interacted with or follow. Via Semantic Scholar.</description>
-<lastBuildDate>Tue, 15 Dec 2026 04:12:44 +0000</lastBuildDate>
+<lastBuildDate>Wed, 16 Dec 2026 04:07:22 +0000</lastBuildDate>
 <pw:person name="Aditya Yadavalli" relationship="met" affiliation="UCSD PhD (lemn-lab), prev. Karya / IIIT Hyderabad"/>
 <pw:person name="Akshat Gupta" relationship="met" affiliation="UC Berkeley (BAIR)"/>
 <pw:person name="Aldo Lipani" relationship="following" affiliation="University College London"/>
@@ -1713,8 +1713,8 @@
 <title>Breaking mBad! Supervised Fine-tuning for Cross-Lingual Detoxification</title>
 <link>https://www.semanticscholar.org/paper/7084ff76fbb81fdb4024ed5ee3cc2b8404d540eb</link>
 <guid isPermaLink="false">7084ff76fbb81fdb4024ed5ee3cc2b8404d540eb</guid>
-<description>By Himanshu Beniwal, Youngwoo Kim, Soham Dan, Thomas Hartvigsen, Viraat Aryabumi, John Dang, Dwarak Talupuru, Saurabh Dash, David Cairuz, Hangyu Lin et al.. . (Met: Marzieh Fadaee, Sara Hooker)</description>
-<pw:authors>Himanshu Beniwal, Youngwoo Kim, Soham Dan, Thomas Hartvigsen, Viraat Aryabumi, John Dang, Dwarak Talupuru, Saurabh Dash, David Cairuz, Hangyu Lin et al.</pw:authors>
+<description>By Himanshu Beniwal, Young-Woo Kim, Soham Dan, Thomas Hartvigsen, Viraat Aryabumi, John Dang, Dwarak Talupuru, Saurabh Dash, David Cairuz, Hangyu Lin et al.. . (Met: Marzieh Fadaee, Sara Hooker)</description>
+<pw:authors>Himanshu Beniwal, Young-Woo Kim, Soham Dan, Thomas Hartvigsen, Viraat Aryabumi, John Dang, Dwarak Talupuru, Saurabh Dash, David Cairuz, Hangyu Lin et al.</pw:authors>
 <pw:met>Marzieh Fadaee, Sara Hooker</pw:met>
 <pw:relationships>Marzieh Fadaee=following|Sara Hooker=following</pw:relationships>
 <pw:venue></pw:venue>
@@ -2679,6 +2679,19 @@
 <pw:authors>Yann LeCun, Yoshua Bengio, Geoffrey E. Hinton</pw:authors>
 <pw:met>Yann LeCun</pw:met>
 <pw:relationships>Yann LeCun=following</pw:relationships>
+<pw:venue></pw:venue>
+<pw:arxiv></pw:arxiv>
+<pw:date></pw:date>
+<pw:year></pw:year>
+</item>
+<item>
+<title>S-Agent: an Agent Collaborative Framework Inspired by the Scientific Methodology</title>
+<link>https://www.semanticscholar.org/paper/573a5e96a2cbb32a288614b1969f6079fe69ce60</link>
+<guid isPermaLink="false">573a5e96a2cbb32a288614b1969f6079fe69ce60</guid>
+<description>By G. Brockman, Vicki Cheung, Ludwig Pettersson, Tom Brown, B. Mann, N. Ryder, M. Subbiah, Jared Kaplan, P. Dhariwal, Arvind Neelakantan et al.. . (Met: Yu Su)</description>
+<pw:authors>G. Brockman, Vicki Cheung, Ludwig Pettersson, Tom Brown, B. Mann, N. Ryder, M. Subbiah, Jared Kaplan, P. Dhariwal, Arvind Neelakantan et al.</pw:authors>
+<pw:met>Yu Su</pw:met>
+<pw:relationships>Yu Su=following</pw:relationships>
 <pw:venue></pw:venue>
 <pw:arxiv></pw:arxiv>
 <pw:date></pw:date>
@@ -3651,8 +3664,8 @@
 </item>
 <item>
 <title>Same Beliefs, Different Policies: Learning Reusable Representations for Early Stopping in LLM Reasoning</title>
-<link>https://www.semanticscholar.org/paper/c8df8520064ceb91113b5f848880cafe3e910d53</link>
-<guid isPermaLink="false">c8df8520064ceb91113b5f848880cafe3e910d53</guid>
+<link>https://www.semanticscholar.org/paper/2dad08d94fd83b4b6b493e380f326e26a59a24e8</link>
+<guid isPermaLink="false">2dad08d94fd83b4b6b493e380f326e26a59a24e8</guid>
 <description>By Jingwei Ni, Dmitry Abulkhanov, V. Smirnov, Markus Leippold, Elliott Ash, Timothy Baldwin, Artem Shelmanov, Mrinmaya Sachan. arXiv.org. (Met: Mrinmaya Sachan) arXiv:2610.30450</description>
 <pw:authors>Jingwei Ni, Dmitry Abulkhanov, V. Smirnov, Markus Leippold, Elliott Ash, Timothy Baldwin, Artem Shelmanov, Mrinmaya Sachan</pw:authors>
 <pw:met>Mrinmaya Sachan</pw:met>
@@ -6033,8 +6046,8 @@
 <title>When Summaries Distort Decisions: Information Fidelity in LLM-Compressed Financial Analysis</title>
 <link>https://www.semanticscholar.org/paper/f83ab3538202125781e41ebb86c5ef41ed07a08e</link>
 <guid isPermaLink="false">f83ab3538202125781e41ebb86c5ef41ed07a08e</guid>
-<description>By Hoyoung Lee, Suhwan Park, Seung-Han Lee, Jun Seo, Jaehoon Lee, Sungdong Yoo, Minjae Kim, CheolWon Na, Zhang-Yang Wang, Zach Golkhou et al.. Proceedings of the 2026 Conference on Empirical Methods in Natural Language Processing: Industry Track. (Met: Minjae Kim) arXiv:2606.29251</description>
-<pw:authors>Hoyoung Lee, Suhwan Park, Seung-Han Lee, Jun Seo, Jaehoon Lee, Sungdong Yoo, Minjae Kim, CheolWon Na, Zhang-Yang Wang, Zach Golkhou et al.</pw:authors>
+<description>By Hoyoung Lee, Suhwan Park, Seung-Han Lee, Jun Seo, Jaehoon Lee, Sung-Dong Yoo, Minjae Kim, CheolWon Na, Zhang-Yang Wang, Zach Golkhou et al.. Proceedings of the 2026 Conference on Empirical Methods in Natural Language Processing: Industry Track. (Met: Minjae Kim) arXiv:2606.29251</description>
+<pw:authors>Hoyoung Lee, Suhwan Park, Seung-Han Lee, Jun Seo, Jaehoon Lee, Sung-Dong Yoo, Minjae Kim, CheolWon Na, Zhang-Yang Wang, Zach Golkhou et al.</pw:authors>
 <pw:met>Minjae Kim</pw:met>
 <pw:relationships>Minjae Kim=met</pw:relationships>
 <pw:venue>Proceedings of the 2026 Conference on Empirical Methods in Natural Language Processing: Industry Track</pw:venue>
@@ -6159,8 +6172,8 @@
 <title>Muown Implicitly Performs Angular Step-size Decay</title>
 <link>https://www.semanticscholar.org/paper/b2b0aa5cbfe239aad2deb0deed4f34a5df1de2e3</link>
 <guid isPermaLink="false">b2b0aa5cbfe239aad2deb0deed4f34a5df1de2e3</guid>
-<description>By Florian Hübler, Li-On Kai, Antonio Orvieto, Niao He. arXiv.org. (Met: Antonio Orvieto) arXiv:2606.23637</description>
-<pw:authors>Florian Hübler, Li-On Kai, Antonio Orvieto, Niao He</pw:authors>
+<description>By Florian Hübler, Kai Lion, Antonio Orvieto, Niao He. arXiv.org. (Met: Antonio Orvieto) arXiv:2606.23637</description>
+<pw:authors>Florian Hübler, Kai Lion, Antonio Orvieto, Niao He</pw:authors>
 <pw:met>Antonio Orvieto</pw:met>
 <pw:relationships>Antonio Orvieto=following</pw:relationships>
 <pw:venue>arXiv.org</pw:venue>
@@ -6845,8 +6858,8 @@
 <title>From "Weak" Signals to Strong Models: Preference Delta Aggregation with LoRA Merging</title>
 <link>https://www.semanticscholar.org/paper/c927c03f240404304fc9dd6c8f3ef76551a47375</link>
 <guid isPermaLink="false">c927c03f240404304fc9dd6c8f3ef76551a47375</guid>
-<description>By Qi Sun, Siyue Zhang, Yu-Lin Chen, Yuxiang Xue, Ru Peng, Chen Zhao. arXiv.org. (Met: Chen Zhao) arXiv:2606.00357</description>
-<pw:authors>Qi Sun, Siyue Zhang, Yu-Lin Chen, Yuxiang Xue, Ru Peng, Chen Zhao</pw:authors>
+<description>By Qi Sun, Si-Yue Zhang, Yu-Lin Chen, Yuxiang Xue, Ru Peng, Chen Zhao. arXiv.org. (Met: Chen Zhao) arXiv:2606.00357</description>
+<pw:authors>Qi Sun, Si-Yue Zhang, Yu-Lin Chen, Yuxiang Xue, Ru Peng, Chen Zhao</pw:authors>
 <pw:met>Chen Zhao</pw:met>
 <pw:relationships>Chen Zhao=following</pw:relationships>
 <pw:venue>arXiv.org</pw:venue>
@@ -7405,8 +7418,8 @@
 <title>Muown: Row-Norm Control for Muon Optimization</title>
 <link>https://www.semanticscholar.org/paper/4d3151a26c8d4511d5d0e55d5a3b6e4637ffa9d4</link>
 <guid isPermaLink="false">4d3151a26c8d4511d5d0e55d5a3b6e4637ffa9d4</guid>
-<description>By Li-On Kai, Florian Hübler, Bing-Cong Li, Antonio Orvieto, Niao He. arXiv.org. (Met: Antonio Orvieto) arXiv:2605.10797</description>
-<pw:authors>Li-On Kai, Florian Hübler, Bing-Cong Li, Antonio Orvieto, Niao He</pw:authors>
+<description>By Kai Lion, Florian Hübler, Bing-Cong Li, Antonio Orvieto, Niao He. arXiv.org. (Met: Antonio Orvieto) arXiv:2605.10797</description>
+<pw:authors>Kai Lion, Florian Hübler, Bing-Cong Li, Antonio Orvieto, Niao He</pw:authors>
 <pw:met>Antonio Orvieto</pw:met>
 <pw:relationships>Antonio Orvieto=following</pw:relationships>
 <pw:venue>arXiv.org</pw:venue>
@@ -7447,8 +7460,8 @@
 <title>Soohak: A Mathematician-Curated Benchmark for Evaluating Research-level Math Capabilities of LLMs</title>
 <link>https://www.semanticscholar.org/paper/1a7caaadadc1c92f6da77c76d89dddcd93091e9a</link>
 <guid isPermaLink="false">1a7caaadadc1c92f6da77c76d89dddcd93091e9a</guid>
-<description>By Gui-Jin Son, Seungone Kim, Catherine Arnett, Hyunwoo Ko, Hyein Lee, Hyeonah Kang, Long-Xia Jiang, Jinhyuk Yun, Jungyu Lee, Kyungmin Lee et al.. arXiv.org. (Met: Graham Neubig) arXiv:2605.09063</description>
-<pw:authors>Gui-Jin Son, Seungone Kim, Catherine Arnett, Hyunwoo Ko, Hyein Lee, Hyeonah Kang, Long-Xia Jiang, Jinhyuk Yun, Jungyu Lee, Kyungmin Lee et al.</pw:authors>
+<description>By Gui-Jin Son, Seungone Kim, Catherine Arnett, Hyunwoo Ko, Hyein Lee, Hyeonah Kang, Long-Xia Jiang, Jinhyuk Yun, Jung-Yup Lee, Kyungmin Lee et al.. arXiv.org. (Met: Graham Neubig) arXiv:2605.09063</description>
+<pw:authors>Gui-Jin Son, Seungone Kim, Catherine Arnett, Hyunwoo Ko, Hyein Lee, Hyeonah Kang, Long-Xia Jiang, Jinhyuk Yun, Jung-Yup Lee, Kyungmin Lee et al.</pw:authors>
 <pw:met>Graham Neubig</pw:met>
 <pw:relationships>Graham Neubig=following</pw:relationships>
 <pw:venue>arXiv.org</pw:venue>
@@ -7853,8 +7866,8 @@
 <title>SafetyALFRED: Evaluating Safety-Conscious Planning of Multimodal Large Language Models</title>
 <link>https://www.semanticscholar.org/paper/a5e883cf30c85a3d9f5279ae67ce12f2977b5790</link>
 <guid isPermaLink="false">a5e883cf30c85a3d9f5279ae67ce12f2977b5790</guid>
-<description>By Josue Torres-Fonseca, Nai-Hao Deng, Yin-Pei Dai, Shane Storks, Yichi Zhang, Rada Mihalcea, C. Kennington, Joyce Chai. arXiv.org. (Met: Josue Torres-Fonseca) arXiv:2604.19638</description>
-<pw:authors>Josue Torres-Fonseca, Nai-Hao Deng, Yin-Pei Dai, Shane Storks, Yichi Zhang, Rada Mihalcea, C. Kennington, Joyce Chai</pw:authors>
+<description>By Josue Torres-Fonseca, Nai-Hao Deng, Yin-Pei Dai, Shane Storks, Yi-Chi Zhang, Rada Mihalcea, C. Kennington, Joyce Chai. arXiv.org. (Met: Josue Torres-Fonseca) arXiv:2604.19638</description>
+<pw:authors>Josue Torres-Fonseca, Nai-Hao Deng, Yin-Pei Dai, Shane Storks, Yi-Chi Zhang, Rada Mihalcea, C. Kennington, Joyce Chai</pw:authors>
 <pw:met>Josue Torres-Fonseca</pw:met>
 <pw:relationships>Josue Torres-Fonseca=met</pw:relationships>
 <pw:venue>arXiv.org</pw:venue>
@@ -9600,6 +9613,20 @@
 <pubDate>Tue, 17 Feb 2026 00:00:00 +0000</pubDate>
 </item>
 <item>
+<title>Operationalising the Superficial Alignment Hypothesis via Task Complexity</title>
+<link>https://www.semanticscholar.org/paper/3f89f3a49007cd1093fb970152ec767fb0be1776</link>
+<guid isPermaLink="false">3f89f3a49007cd1093fb970152ec767fb0be1776</guid>
+<description>By Tomás Vergara Browne, Darshan Patil, I. Titov, S. Reddy, Tiago Pimentel, Marius Mosbach. arXiv.org. (Met: Tiago Pimentel) arXiv:2602.15829</description>
+<pw:authors>Tomás Vergara Browne, Darshan Patil, I. Titov, S. Reddy, Tiago Pimentel, Marius Mosbach</pw:authors>
+<pw:met>Tiago Pimentel</pw:met>
+<pw:relationships>Tiago Pimentel=following</pw:relationships>
+<pw:venue>arXiv.org</pw:venue>
+<pw:arxiv>2602.15829</pw:arxiv>
+<pw:date>2026-02-17</pw:date>
+<pw:year>2026</pw:year>
+<pubDate>Tue, 17 Feb 2026 00:00:00 +0000</pubDate>
+</item>
+<item>
 <title>Use What You Know: Causal Foundation Models with Partial Graphs</title>
 <link>https://www.semanticscholar.org/paper/743909b41412f673d5d23b2257ef4a0423c06450</link>
 <guid isPermaLink="false">743909b41412f673d5d23b2257ef4a0423c06450</guid>
@@ -10821,8 +10848,8 @@
 <title>🧑‍🍳 Cooking Up Creativity : Enhancing LLM Creativity through Structured Recombination</title>
 <link>https://www.semanticscholar.org/paper/f1785a045c89afec841329c6a08052f3007aaad0</link>
 <guid isPermaLink="false">f1785a045c89afec841329c6a08052f3007aaad0</guid>
-<description>By Moran Mizrahi, Sha-Ni Chen, Gabriel Stanovsky, Dan Jurafsky, Dafna Shahaf. Transactions of the Association for Computational Linguistics. (Met: Dan Jurafsky)</description>
-<pw:authors>Moran Mizrahi, Sha-Ni Chen, Gabriel Stanovsky, Dan Jurafsky, Dafna Shahaf</pw:authors>
+<description>By Moran Mizrahi, Chen Shani, Gabriel Stanovsky, Dan Jurafsky, Dafna Shahaf. Transactions of the Association for Computational Linguistics. (Met: Dan Jurafsky)</description>
+<pw:authors>Moran Mizrahi, Chen Shani, Gabriel Stanovsky, Dan Jurafsky, Dafna Shahaf</pw:authors>
 <pw:met>Dan Jurafsky</pw:met>
 <pw:relationships>Dan Jurafsky=following</pw:relationships>
 <pw:venue>Transactions of the Association for Computational Linguistics</pw:venue>
@@ -10975,8 +11002,8 @@
 <title>SafetyALFRED: Evaluating Safety-Conscious Planning of Vision Language Models</title>
 <link>https://www.semanticscholar.org/paper/9f4aec061f28ce9cd05a37296269f63b5a79867b</link>
 <guid isPermaLink="false">9f4aec061f28ce9cd05a37296269f63b5a79867b</guid>
-<description>By Josue Torres-Fonseca, Nai-Hao Deng, Yin-Pei Dai, Shane Storks, Yichi Zhang, Rada Mihalcea, C. Kennington, Joyce Chai. Annual Meeting of the Association for Computational Linguistics. (Met: Josue Torres-Fonseca)</description>
-<pw:authors>Josue Torres-Fonseca, Nai-Hao Deng, Yin-Pei Dai, Shane Storks, Yichi Zhang, Rada Mihalcea, C. Kennington, Joyce Chai</pw:authors>
+<description>By Josue Torres-Fonseca, Nai-Hao Deng, Yin-Pei Dai, Shane Storks, Yi-Chi Zhang, Rada Mihalcea, C. Kennington, Joyce Chai. Annual Meeting of the Association for Computational Linguistics. (Met: Josue Torres-Fonseca)</description>
+<pw:authors>Josue Torres-Fonseca, Nai-Hao Deng, Yin-Pei Dai, Shane Storks, Yi-Chi Zhang, Rada Mihalcea, C. Kennington, Joyce Chai</pw:authors>
 <pw:met>Josue Torres-Fonseca</pw:met>
 <pw:relationships>Josue Torres-Fonseca=met</pw:relationships>
 <pw:venue>Annual Meeting of the Association for Computational Linguistics</pw:venue>
@@ -11639,6 +11666,20 @@
 <pw:relationships>Graham Neubig=following</pw:relationships>
 <pw:venue>arXiv.org</pw:venue>
 <pw:arxiv>2512.07783</pw:arxiv>
+<pw:date>2025-12-08</pw:date>
+<pw:year>2025</pw:year>
+<pubDate>Mon, 08 Dec 2025 00:00:00 +0000</pubDate>
+</item>
+<item>
+<title>Do Generalisation Results Generalise?</title>
+<link>https://www.semanticscholar.org/paper/9349a6fdcbc95661f5bbccab50a7b79b6031b130</link>
+<guid isPermaLink="false">9349a6fdcbc95661f5bbccab50a7b79b6031b130</guid>
+<description>By Matteo Boglioni, Andrea Sgobbi, Gabriel Tavernini, Francesco Rita, Marius Mosbach, Tiago Pimentel. Annual Meeting of the Association for Computational Linguistics. (Met: Tiago Pimentel) arXiv:2512.07832</description>
+<pw:authors>Matteo Boglioni, Andrea Sgobbi, Gabriel Tavernini, Francesco Rita, Marius Mosbach, Tiago Pimentel</pw:authors>
+<pw:met>Tiago Pimentel</pw:met>
+<pw:relationships>Tiago Pimentel=following</pw:relationships>
+<pw:venue>Annual Meeting of the Association for Computational Linguistics</pw:venue>
+<pw:arxiv>2512.07832</pw:arxiv>
 <pw:date>2025-12-08</pw:date>
 <pw:year>2025</pw:year>
 <pubDate>Mon, 08 Dec 2025 00:00:00 +0000</pubDate>
@@ -15805,8 +15846,8 @@
 <title>From Tokens to Thoughts: How LLMs and Humans Trade Compression for Meaning</title>
 <link>https://www.semanticscholar.org/paper/69a4c84867d5cc15be298bf4ad728a6413691cbd</link>
 <guid isPermaLink="false">69a4c84867d5cc15be298bf4ad728a6413691cbd</guid>
-<description>By Sha-Ni Chen, Liron Soffer, Dan Jurafsky, Yann LeCun, Ravid Shwartz-Ziv. International Conference on Learning Representations. (Met: Dan Jurafsky, Yann LeCun) arXiv:2505.17117</description>
-<pw:authors>Sha-Ni Chen, Liron Soffer, Dan Jurafsky, Yann LeCun, Ravid Shwartz-Ziv</pw:authors>
+<description>By Chen Shani, Liron Soffer, Dan Jurafsky, Yann LeCun, Ravid Shwartz-Ziv. International Conference on Learning Representations. (Met: Dan Jurafsky, Yann LeCun) arXiv:2505.17117</description>
+<pw:authors>Chen Shani, Liron Soffer, Dan Jurafsky, Yann LeCun, Ravid Shwartz-Ziv</pw:authors>
 <pw:met>Dan Jurafsky, Yann LeCun</pw:met>
 <pw:relationships>Dan Jurafsky=following|Yann LeCun=following</pw:relationships>
 <pw:venue>International Conference on Learning Representations</pw:venue>
@@ -16057,8 +16098,8 @@
 <title>Cooking Up Creativity: Enhancing LLM Creativity through Structured Recombination</title>
 <link>https://www.semanticscholar.org/paper/b14e31b76b6f9925e6b129c2c805a6cb2294bbdf</link>
 <guid isPermaLink="false">b14e31b76b6f9925e6b129c2c805a6cb2294bbdf</guid>
-<description>By Moran Mizrahi, Sha-Ni Chen, Gabriel Stanovsky, Dan Jurafsky, Dafna Shahaf. . (Met: Dan Jurafsky) arXiv:2504.20643</description>
-<pw:authors>Moran Mizrahi, Sha-Ni Chen, Gabriel Stanovsky, Dan Jurafsky, Dafna Shahaf</pw:authors>
+<description>By Moran Mizrahi, Chen Shani, Gabriel Stanovsky, Dan Jurafsky, Dafna Shahaf. . (Met: Dan Jurafsky) arXiv:2504.20643</description>
+<pw:authors>Moran Mizrahi, Chen Shani, Gabriel Stanovsky, Dan Jurafsky, Dafna Shahaf</pw:authors>
 <pw:met>Dan Jurafsky</pw:met>
 <pw:relationships>Dan Jurafsky=following</pw:relationships>
 <pw:venue></pw:venue>
@@ -16631,8 +16672,8 @@
 <title>Advances and Challenges in Foundation Agents: From Brain-Inspired Intelligence to Evolutionary, Collaborative, and Safe Systems</title>
 <link>https://www.semanticscholar.org/paper/305a7422a34a89fb79a84a9cdbecbae5021d6d83</link>
 <guid isPermaLink="false">305a7422a34a89fb79a84a9cdbecbae5021d6d83</guid>
-<description>By Bangbang Liu, Xin-Feng Li, Jiayi Zhang, Jin-Lin Wang, Tan-Jin He, Si-Rui Hong, Hong-Zhang Liu, Shao-Kun Zhang, Kai-Tao Song, Kun-Lun Zhu et al.. arXiv.org. (Met: Yu Su) arXiv:2504.01990</description>
-<pw:authors>Bangbang Liu, Xin-Feng Li, Jiayi Zhang, Jin-Lin Wang, Tan-Jin He, Si-Rui Hong, Hong-Zhang Liu, Shao-Kun Zhang, Kai-Tao Song, Kun-Lun Zhu et al.</pw:authors>
+<description>By Bangbang Liu, Xin-Feng Li, Jiayi Zhang, Jin-Lin Wang, Tanjin He, Si-Rui Hong, Hong-Zhang Liu, Shao-Kun Zhang, Kai-Tao Song, Kun-Lun Zhu et al.. arXiv.org. (Met: Yu Su) arXiv:2504.01990</description>
+<pw:authors>Bangbang Liu, Xin-Feng Li, Jiayi Zhang, Jin-Lin Wang, Tanjin He, Si-Rui Hong, Hong-Zhang Liu, Shao-Kun Zhang, Kai-Tao Song, Kun-Lun Zhu et al.</pw:authors>
 <pw:met>Yu Su</pw:met>
 <pw:relationships>Yu Su=following</pw:relationships>
 <pw:venue>arXiv.org</pw:venue>
@@ -16855,8 +16896,8 @@
 <title>Early warning of complex climate risk with integrated artificial intelligence</title>
 <link>https://www.semanticscholar.org/paper/6d6db2763b8b38d9b42cd3e5a98b025fba43f3fb</link>
 <guid isPermaLink="false">6d6db2763b8b38d9b42cd3e5a98b025fba43f3fb</guid>
-<description>By M. Reichstein, V. Benson, Jan Blunk, G. Camps-Valls, F. Creutzig, C. Fearnley, Bo-Ran Han, K. Kornhuber, Nasim Rahaman, B. Schölkopf et al.. Nature Communications. (Met: Bernhard Schölkopf)</description>
-<pw:authors>M. Reichstein, V. Benson, Jan Blunk, G. Camps-Valls, F. Creutzig, C. Fearnley, Bo-Ran Han, K. Kornhuber, Nasim Rahaman, B. Schölkopf et al.</pw:authors>
+<description>By M. Reichstein, V. Benson, Jan Blunk, G. Camps-Valls, F. Creutzig, C. Fearnley, Boran Han, K. Kornhuber, Nasim Rahaman, B. Schölkopf et al.. Nature Communications. (Met: Bernhard Schölkopf)</description>
+<pw:authors>M. Reichstein, V. Benson, Jan Blunk, G. Camps-Valls, F. Creutzig, C. Fearnley, Boran Han, K. Kornhuber, Nasim Rahaman, B. Schölkopf et al.</pw:authors>
 <pw:met>Bernhard Schölkopf</pw:met>
 <pw:relationships>Bernhard Schölkopf=following</pw:relationships>
 <pw:venue>Nature Communications</pw:venue>
@@ -17793,8 +17834,8 @@
 <title>Rethinking Word Similarity: Semantic Similarity through Classification Confusion</title>
 <link>https://www.semanticscholar.org/paper/3df24b7abb5a1a0a0c272ccb1bf7885fca436524</link>
 <guid isPermaLink="false">3df24b7abb5a1a0a0c272ccb1bf7885fca436524</guid>
-<description>By Kaitlyn Zhou, Hai-Shan Gao, S. Chen, Dan Edelstein, Dan Jurafsky, Sha-Ni Chen. North American Chapter of the Association for Computational Linguistics. (Met: Dan Jurafsky) arXiv:2502.05704</description>
-<pw:authors>Kaitlyn Zhou, Hai-Shan Gao, S. Chen, Dan Edelstein, Dan Jurafsky, Sha-Ni Chen</pw:authors>
+<description>By Kaitlyn Zhou, Hai-Shan Gao, S. Chen, Dan Edelstein, Dan Jurafsky, Chen Shani. North American Chapter of the Association for Computational Linguistics. (Met: Dan Jurafsky) arXiv:2502.05704</description>
+<pw:authors>Kaitlyn Zhou, Hai-Shan Gao, S. Chen, Dan Edelstein, Dan Jurafsky, Chen Shani</pw:authors>
 <pw:met>Dan Jurafsky</pw:met>
 <pw:relationships>Dan Jurafsky=following</pw:relationships>
 <pw:venue>North American Chapter of the Association for Computational Linguistics</pw:venue>
@@ -19482,20 +19523,6 @@
 <pw:date>2024-12-16</pw:date>
 <pw:year>2024</pw:year>
 <pubDate>Mon, 16 Dec 2024 00:00:00 +0000</pubDate>
-</item>
-<item>
-<title>HILITE: Human-in-the-loop Interactive Tool for Image Editing</title>
-<link>https://www.semanticscholar.org/paper/e37d9cfd293d9126107aba6f4d9a3bca9e62fcc1</link>
-<guid isPermaLink="false">e37d9cfd293d9126107aba6f4d9a3bca9e62fcc1</guid>
-<description>By Arya Pasumarthi, Armaan Sharma, Jainish H. Patel, Ayush Bheemaiah, Subhadra Vadlamannati, Seth Chang, Sophia Li, Eshaan Barkataki, Yu-Tong Zhang, Diyi Yang et al.. BigData Congress [Services Society]. (Met: Graham Neubig)</description>
-<pw:authors>Arya Pasumarthi, Armaan Sharma, Jainish H. Patel, Ayush Bheemaiah, Subhadra Vadlamannati, Seth Chang, Sophia Li, Eshaan Barkataki, Yu-Tong Zhang, Diyi Yang et al.</pw:authors>
-<pw:met>Graham Neubig</pw:met>
-<pw:relationships>Graham Neubig=following</pw:relationships>
-<pw:venue>BigData Congress [Services Society]</pw:venue>
-<pw:arxiv></pw:arxiv>
-<pw:date>2024-12-15</pw:date>
-<pw:year>2024</pw:year>
-<pubDate>Sun, 15 Dec 2024 00:00:00 +0000</pubDate>
 </item>
 <item>
 <title>Searching for Structure: Investigating Emergent Communication with Large Language Models</title>
@@ -23743,8 +23770,8 @@
 <title>Mini But Mighty: Efficient Multilingual Pretraining with Linguistically-Informed Data Selection</title>
 <link>https://www.semanticscholar.org/paper/bba7358adc89091934ab32abce9ed5e251ee35e4</link>
 <guid isPermaLink="false">bba7358adc89091934ab32abce9ed5e251ee35e4</guid>
-<description>By Tolúlọpẹ́ Ògúnrẹ̀mí, Dan Jurafsky, Christopher D. Manning. Findings. (Met: Dan Jurafsky)</description>
-<pw:authors>Tolúlọpẹ́ Ògúnrẹ̀mí, Dan Jurafsky, Christopher D. Manning</pw:authors>
+<description>By Tolúlọpẹ́ Ògúnrẹ̀mí, Dan Jurafsky, C. Manning. Findings. (Met: Dan Jurafsky)</description>
+<pw:authors>Tolúlọpẹ́ Ògúnrẹ̀mí, Dan Jurafsky, C. Manning</pw:authors>
 <pw:met>Dan Jurafsky</pw:met>
 <pw:relationships>Dan Jurafsky=following</pw:relationships>
 <pw:venue>Findings</pw:venue>
