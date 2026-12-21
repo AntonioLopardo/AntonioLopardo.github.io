@@ -3,7 +3,7 @@
 <title>Papers from people I like</title>
 <link>https://AntonioLopardo.github.io/assets/feeds/people-met-papers.xml</link>
 <description>Recent papers by researchers I like — people I've interacted with or follow. Via Semantic Scholar.</description>
-<lastBuildDate>Sun, 20 Dec 2026 04:06:31 +0000</lastBuildDate>
+<lastBuildDate>Mon, 21 Dec 2026 04:09:15 +0000</lastBuildDate>
 <pw:person name="Aditya Yadavalli" relationship="met" affiliation="UCSD PhD (lemn-lab), prev. Karya / IIIT Hyderabad"/>
 <pw:person name="Akshat Gupta" relationship="met" affiliation="UC Berkeley (BAIR)"/>
 <pw:person name="Aldo Lipani" relationship="following" affiliation="University College London"/>
@@ -2770,11 +2770,11 @@
 <title>Implicit Neural Tokenizers</title>
 <link>https://www.semanticscholar.org/paper/e76fe2829593da36848a9daa77cf5ba3080b757e</link>
 <guid isPermaLink="false">e76fe2829593da36848a9daa77cf5ba3080b757e</guid>
-<description>By Benjamin Minixhofer, Clara Meister, Omer Goldman, A. Korhonen, E. Ponti. . (Met: Clara Isabel Meister) arXiv:2612.26601</description>
+<description>By Benjamin Minixhofer, Clara Meister, Omer Goldman, A. Korhonen, E. Ponti. arXiv.org. (Met: Clara Isabel Meister) arXiv:2612.26601</description>
 <pw:authors>Benjamin Minixhofer, Clara Meister, Omer Goldman, A. Korhonen, E. Ponti</pw:authors>
 <pw:met>Clara Isabel Meister</pw:met>
 <pw:relationships>Clara Isabel Meister=following</pw:relationships>
-<pw:venue></pw:venue>
+<pw:venue>arXiv.org</pw:venue>
 <pw:arxiv>2612.26601</pw:arxiv>
 <pw:date>2026-12-16</pw:date>
 <pw:year>2026</pw:year>
@@ -3000,6 +3000,20 @@
 <pw:relationships>Barna Pásztor=following</pw:relationships>
 <pw:venue></pw:venue>
 <pw:arxiv>2612.04257</pw:arxiv>
+<pw:date>2026-12-02</pw:date>
+<pw:year>2026</pw:year>
+<pubDate>Wed, 02 Dec 2026 00:00:00 +0000</pubDate>
+</item>
+<item>
+<title>AI in 2050: Three obsessions and a utopia</title>
+<link>https://www.semanticscholar.org/paper/d941e2658951c8cdfb0ce7e907c007682273380f</link>
+<guid isPermaLink="false">d941e2658951c8cdfb0ce7e907c007682273380f</guid>
+<description>By B. Schölkopf. . (Met: Bernhard Schölkopf)</description>
+<pw:authors>B. Schölkopf</pw:authors>
+<pw:met>Bernhard Schölkopf</pw:met>
+<pw:relationships>Bernhard Schölkopf=following</pw:relationships>
+<pw:venue></pw:venue>
+<pw:arxiv></pw:arxiv>
 <pw:date>2026-12-02</pw:date>
 <pw:year>2026</pw:year>
 <pubDate>Wed, 02 Dec 2026 00:00:00 +0000</pubDate>
@@ -3554,8 +3568,8 @@
 <title>GapDPO: Setwise Direct Preference Optimization for LLM Safety Alignment</title>
 <link>https://www.semanticscholar.org/paper/f530214049796c5529bfd00a78bc78539dd7efe6</link>
 <guid isPermaLink="false">f530214049796c5529bfd00a78bc78539dd7efe6</guid>
-<description>By Hyeongsoo Lim, Jinyoung Kim, Min-Ho Jang, Minji Cho, Eunjoo Seo, J. Yoon. Applied Sciences. (Met: Hyeongsoo Lim)</description>
-<pw:authors>Hyeongsoo Lim, Jinyoung Kim, Min-Ho Jang, Minji Cho, Eunjoo Seo, J. Yoon</pw:authors>
+<description>By Hyeongsoo Lim, Jin-Young Kim, Min-Ho Jang, Minji Cho, Eun-Joo Seo, J. Yoon. Applied Sciences. (Met: Hyeongsoo Lim)</description>
+<pw:authors>Hyeongsoo Lim, Jin-Young Kim, Min-Ho Jang, Minji Cho, Eun-Joo Seo, J. Yoon</pw:authors>
 <pw:met>Hyeongsoo Lim</pw:met>
 <pw:relationships>Hyeongsoo Lim=met</pw:relationships>
 <pw:venue>Applied Sciences</pw:venue>
@@ -5500,8 +5514,8 @@
 <title>SelFusion: Self-distillation for Diffusion Language Models</title>
 <link>https://www.semanticscholar.org/paper/4d4f7f1c85d29c2bbe16abb0eb6a5a42be296c6d</link>
 <guid isPermaLink="false">4d4f7f1c85d29c2bbe16abb0eb6a5a42be296c6d</guid>
-<description>By Hyeongsoo Lim, Jinyoung Kim, Eunjoo Seo, Min-Ho Jang, J. Yoon. Annual Meeting of the Association for Computational Linguistics. (Met: Hyeongsoo Lim) arXiv:2608.22898</description>
-<pw:authors>Hyeongsoo Lim, Jinyoung Kim, Eunjoo Seo, Min-Ho Jang, J. Yoon</pw:authors>
+<description>By Hyeongsoo Lim, Jin-Young Kim, Eun-Joo Seo, Min-Ho Jang, J. Yoon. Annual Meeting of the Association for Computational Linguistics. (Met: Hyeongsoo Lim) arXiv:2608.22898</description>
+<pw:authors>Hyeongsoo Lim, Jin-Young Kim, Eun-Joo Seo, Min-Ho Jang, J. Yoon</pw:authors>
 <pw:met>Hyeongsoo Lim</pw:met>
 <pw:relationships>Hyeongsoo Lim=met</pw:relationships>
 <pw:venue>Annual Meeting of the Association for Computational Linguistics</pw:venue>
@@ -7656,8 +7670,8 @@
 <title>Soohak: A Mathematician-Curated Benchmark for Evaluating Research-level Math Capabilities of LLMs</title>
 <link>https://www.semanticscholar.org/paper/1a7caaadadc1c92f6da77c76d89dddcd93091e9a</link>
 <guid isPermaLink="false">1a7caaadadc1c92f6da77c76d89dddcd93091e9a</guid>
-<description>By Guijin Son, Seungone Kim, Catherine Arnett, Hyunwoo Ko, Hyein Lee, Hyeonah Kang, Long-Xia Jiang, Jinhyuk Yun, Jung-Yup Lee, Kyungmin Lee et al.. arXiv.org. (Met: Graham Neubig) arXiv:2605.09063</description>
-<pw:authors>Guijin Son, Seungone Kim, Catherine Arnett, Hyunwoo Ko, Hyein Lee, Hyeonah Kang, Long-Xia Jiang, Jinhyuk Yun, Jung-Yup Lee, Kyungmin Lee et al.</pw:authors>
+<description>By Guijin Son, Seungone Kim, Catherine Arnett, Hyunwoo Ko, Hyein Lee, Hyeonah Kang, Long-Xia Jiang, Jinhyuk Yun, Jung-Yup Lee, Kyung-Min Lee et al.. arXiv.org. (Met: Graham Neubig) arXiv:2605.09063</description>
+<pw:authors>Guijin Son, Seungone Kim, Catherine Arnett, Hyunwoo Ko, Hyein Lee, Hyeonah Kang, Long-Xia Jiang, Jinhyuk Yun, Jung-Yup Lee, Kyung-Min Lee et al.</pw:authors>
 <pw:met>Graham Neubig</pw:met>
 <pw:relationships>Graham Neubig=following</pw:relationships>
 <pw:venue>arXiv.org</pw:venue>
@@ -8482,8 +8496,8 @@
 <title>KoALa-Bench: Evaluating Large Audio Language Models on Korean Speech Understanding and Faithfulness</title>
 <link>https://www.semanticscholar.org/paper/a396f99afe6a9ac759c9fc71fd11420c7d6a2b50</link>
 <guid isPermaLink="false">a396f99afe6a9ac759c9fc71fd11420c7d6a2b50</guid>
-<description>By Jinyoung Kim, Hyeongsoo Lim, Eunjoo Seo, Min-Ho Jang, Keunwoo Choi, Seungyoung Shin, J. Yoon. Conference on Empirical Methods in Natural Language Processing. (Met: Hyeongsoo Lim) arXiv:2604.19782</description>
-<pw:authors>Jinyoung Kim, Hyeongsoo Lim, Eunjoo Seo, Min-Ho Jang, Keunwoo Choi, Seungyoung Shin, J. Yoon</pw:authors>
+<description>By Jin-Young Kim, Hyeongsoo Lim, Eun-Joo Seo, Min-Ho Jang, Keunwoo Choi, Seungyoung Shin, J. Yoon. Conference on Empirical Methods in Natural Language Processing. (Met: Hyeongsoo Lim) arXiv:2604.19782</description>
+<pw:authors>Jin-Young Kim, Hyeongsoo Lim, Eun-Joo Seo, Min-Ho Jang, Keunwoo Choi, Seungyoung Shin, J. Yoon</pw:authors>
 <pw:met>Hyeongsoo Lim</pw:met>
 <pw:relationships>Hyeongsoo Lim=met</pw:relationships>
 <pw:venue>Conference on Empirical Methods in Natural Language Processing</pw:venue>
@@ -8832,8 +8846,8 @@
 <title>GrayKD: Distilling Better Knowledge from Black-box LLM via Multi-rationale Injection</title>
 <link>https://www.semanticscholar.org/paper/45afd41fd1684aa7b870da595f02ee37610d2fc2</link>
 <guid isPermaLink="false">45afd41fd1684aa7b870da595f02ee37610d2fc2</guid>
-<description>By Hyeongsoo Lim, H. Kim, Jin Young Kim, Min-Sung Jang, Eunjoo Seo, Youshin Lim, Shukjae Choi, Jihwan Park, Yunkyu Lim, Hanbin Lee et al.. AAAI Conference on Artificial Intelligence. (Met: Hyeongsoo Lim)</description>
-<pw:authors>Hyeongsoo Lim, H. Kim, Jin Young Kim, Min-Sung Jang, Eunjoo Seo, Youshin Lim, Shukjae Choi, Jihwan Park, Yunkyu Lim, Hanbin Lee et al.</pw:authors>
+<description>By Hyeongsoo Lim, H. Kim, Jin Young Kim, Min-Sung Jang, Eun-Joo Seo, Youshin Lim, Shukjae Choi, Jihwan Park, Yunkyu Lim, Hanbin Lee et al.. AAAI Conference on Artificial Intelligence. (Met: Hyeongsoo Lim)</description>
+<pw:authors>Hyeongsoo Lim, H. Kim, Jin Young Kim, Min-Sung Jang, Eun-Joo Seo, Youshin Lim, Shukjae Choi, Jihwan Park, Yunkyu Lim, Hanbin Lee et al.</pw:authors>
 <pw:met>Hyeongsoo Lim</pw:met>
 <pw:relationships>Hyeongsoo Lim=met</pw:relationships>
 <pw:venue>AAAI Conference on Artificial Intelligence</pw:venue>
@@ -8846,8 +8860,8 @@
 <title>BiCycle: Group-wise Recursive Transformer Based on ASR Mechanism</title>
 <link>https://www.semanticscholar.org/paper/5ed0f00bf2f462329d698830fc7deb589fca3e15</link>
 <guid isPermaLink="false">5ed0f00bf2f462329d698830fc7deb589fca3e15</guid>
-<description>By Min-Sung Jang, Eunjoo Seo, Jin Young Kim, Hyeongsoo Lim, J. Yoon. AAAI Conference on Artificial Intelligence. (Met: Hyeongsoo Lim)</description>
-<pw:authors>Min-Sung Jang, Eunjoo Seo, Jin Young Kim, Hyeongsoo Lim, J. Yoon</pw:authors>
+<description>By Min-Sung Jang, Eun-Joo Seo, Jin Young Kim, Hyeongsoo Lim, J. Yoon. AAAI Conference on Artificial Intelligence. (Met: Hyeongsoo Lim)</description>
+<pw:authors>Min-Sung Jang, Eun-Joo Seo, Jin Young Kim, Hyeongsoo Lim, J. Yoon</pw:authors>
 <pw:met>Hyeongsoo Lim</pw:met>
 <pw:relationships>Hyeongsoo Lim=met</pw:relationships>
 <pw:venue>AAAI Conference on Artificial Intelligence</pw:venue>
@@ -10979,6 +10993,20 @@
 <pw:met>Bernhard Schölkopf, Yann LeCun</pw:met>
 <pw:relationships>Bernhard Schölkopf=following|Yann LeCun=following</pw:relationships>
 <pw:venue>arXiv.org</pw:venue>
+<pw:arxiv></pw:arxiv>
+<pw:date></pw:date>
+<pw:year>2026</pw:year>
+<pubDate>Thu, 01 Jan 2026 00:00:00 +0000</pubDate>
+</item>
+<item>
+<title>Learning from Use: Test-Time Learning in Large Language Models and Agents</title>
+<link>https://www.semanticscholar.org/paper/d6514292fc082091adb32b951242cf4963b1cd31</link>
+<guid isPermaLink="false">d6514292fc082091adb32b951242cf4963b1cd31</guid>
+<description>By Wei-Hao Xuan, Qing-Cheng Zeng, Jia-Rui Liu, Rui Yang, Yunze Xiao, Yin-Xi Li, Ze-Qi Zhou, Wei-Wei Sun, Heli Qi, Le-Yang Cui et al.. Social Science Research Network. (Met: Bernhard Schölkopf)</description>
+<pw:authors>Wei-Hao Xuan, Qing-Cheng Zeng, Jia-Rui Liu, Rui Yang, Yunze Xiao, Yin-Xi Li, Ze-Qi Zhou, Wei-Wei Sun, Heli Qi, Le-Yang Cui et al.</pw:authors>
+<pw:met>Bernhard Schölkopf</pw:met>
+<pw:relationships>Bernhard Schölkopf=following</pw:relationships>
+<pw:venue>Social Science Research Network</pw:venue>
 <pw:arxiv></pw:arxiv>
 <pw:date></pw:date>
 <pw:year>2026</pw:year>
@@ -15045,7 +15073,7 @@
 <pubDate>Mon, 16 Jun 2025 00:00:00 +0000</pubDate>
 </item>
 <item>
-<title>ZINA: Multimodal Fine-grained Hallucination Detection and Editing</title>
+<title>Zina: Multimodal Fine-grained Hallucination Detection and Editing</title>
 <link>https://www.semanticscholar.org/paper/fe7c3e1ba029e1ae4d96842081b570818cb96448</link>
 <guid isPermaLink="false">fe7c3e1ba029e1ae4d96842081b570818cb96448</guid>
 <description>By Yuiga Wada, Kazuki Matsuda, Komei Sugiura, Graham Neubig. Computer Vision and Pattern Recognition. (Met: Graham Neubig) arXiv:2506.13130</description>
@@ -17176,8 +17204,8 @@
 <title>Information-Guided Identification of Training Data Imprint in (Proprietary) Large Language Models</title>
 <link>https://www.semanticscholar.org/paper/74d058a1b5acb55c9d74bf2a42b50b20e019e519</link>
 <guid isPermaLink="false">74d058a1b5acb55c9d74bf2a42b50b20e019e519</guid>
-<description>By Abhilasha Ravichander, Jillian R. Fisher, Taylor Sorensen, Ximing Lu, Maria Antoniak, Bill Yuchen Lin, Niloofar Mireshghallah, Chandra Bhagavatula, Yejin Choi. North American Chapter of the Association for Computational Linguistics. (Met: Maria Antoniak) arXiv:2503.12072</description>
-<pw:authors>Abhilasha Ravichander, Jillian R. Fisher, Taylor Sorensen, Ximing Lu, Maria Antoniak, Bill Yuchen Lin, Niloofar Mireshghallah, Chandra Bhagavatula, Yejin Choi</pw:authors>
+<description>By Abhilasha Ravichander, Jillian R. Fisher, Taylor Sorensen, Ximing Lu, Maria Antoniak, Bill Yuchen Lin, Niloofar Mireshghallah, Chandra Bhagavatula, Ye-Jin Choi. North American Chapter of the Association for Computational Linguistics. (Met: Maria Antoniak) arXiv:2503.12072</description>
+<pw:authors>Abhilasha Ravichander, Jillian R. Fisher, Taylor Sorensen, Ximing Lu, Maria Antoniak, Bill Yuchen Lin, Niloofar Mireshghallah, Chandra Bhagavatula, Ye-Jin Choi</pw:authors>
 <pw:met>Maria Antoniak</pw:met>
 <pw:relationships>Maria Antoniak=following</pw:relationships>
 <pw:venue>North American Chapter of the Association for Computational Linguistics</pw:venue>
@@ -19682,8 +19710,8 @@
 <title>Static Segmentation by Tracking: A Frustratingly Label-Efficient Approach to Fine-Grained Segmentation</title>
 <link>https://www.semanticscholar.org/paper/3901c036ccfd184b38a8358fd41b62ae593f3ef6</link>
 <guid isPermaLink="false">3901c036ccfd184b38a8358fd41b62ae593f3ef6</guid>
-<description>By Zhen-Yang Feng, Zi-He Wang, Saul Ibaven Bueno, Tomasz Frelek, Advikaa Ramesh, Jing-Yan Bai, Lemeng Wang, Zan-Ming Huang, Jian-Yang Gu, Jinsu Yoo et al.. arXiv.org. (Met: Yu Su)</description>
-<pw:authors>Zhen-Yang Feng, Zi-He Wang, Saul Ibaven Bueno, Tomasz Frelek, Advikaa Ramesh, Jing-Yan Bai, Lemeng Wang, Zan-Ming Huang, Jian-Yang Gu, Jinsu Yoo et al.</pw:authors>
+<description>By Zhen-Yang Feng, Zi-He Wang, Saul Ibaven Bueno, Tomasz Frelek, Advikaa Ramesh, Jing-Yan Bai, Le-Meng Wang, Zan-Ming Huang, Jian-Yang Gu, Jinsu Yoo et al.. arXiv.org. (Met: Yu Su)</description>
+<pw:authors>Zhen-Yang Feng, Zi-He Wang, Saul Ibaven Bueno, Tomasz Frelek, Advikaa Ramesh, Jing-Yan Bai, Le-Meng Wang, Zan-Ming Huang, Jian-Yang Gu, Jinsu Yoo et al.</pw:authors>
 <pw:met>Yu Su</pw:met>
 <pw:relationships>Yu Su=following</pw:relationships>
 <pw:venue>arXiv.org</pw:venue>
