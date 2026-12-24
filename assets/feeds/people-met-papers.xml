@@ -3,7 +3,7 @@
 <title>Papers from people I like</title>
 <link>https://AntonioLopardo.github.io/assets/feeds/people-met-papers.xml</link>
 <description>Recent papers by researchers I like — people I've interacted with or follow. Via Semantic Scholar.</description>
-<lastBuildDate>Wed, 23 Dec 2026 04:07:18 +0000</lastBuildDate>
+<lastBuildDate>Thu, 24 Dec 2026 04:07:17 +0000</lastBuildDate>
 <pw:person name="Aditya Yadavalli" relationship="met" affiliation="UCSD PhD (lemn-lab), prev. Karya / IIIT Hyderabad"/>
 <pw:person name="Akshat Gupta" relationship="met" affiliation="UC Berkeley (BAIR)"/>
 <pw:person name="Aldo Lipani" relationship="following" affiliation="University College London"/>
@@ -855,10 +855,10 @@
 <title>DIRAS: Efficient LLM-Assisted Annotation of Document Relevance in Retrieval Augmented Generation</title>
 <link>https://www.semanticscholar.org/paper/bf623420dfd7bbf59822335ec36878353eb4923d</link>
 <guid isPermaLink="false">bf623420dfd7bbf59822335ec36878353eb4923d</guid>
-<description>By Jingwei Ni, Tobias Schimanski, Mei-Hong Lin, Mrinmaya Sachan, Elliott Ash, Markus Leippold, Eth Zürich, Marah I. Abdin, Ammar Sam Ade Jacobs, Ahmad Awan et al.. . (Met: Elliott Ash)</description>
+<description>By Jingwei Ni, Tobias Schimanski, Mei-Hong Lin, Mrinmaya Sachan, Elliott Ash, Markus Leippold, Eth Zürich, Marah I. Abdin, Ammar Sam Ade Jacobs, Ahmad Awan et al.. . (Met: Elliott Ash, Mrinmaya Sachan)</description>
 <pw:authors>Jingwei Ni, Tobias Schimanski, Mei-Hong Lin, Mrinmaya Sachan, Elliott Ash, Markus Leippold, Eth Zürich, Marah I. Abdin, Ammar Sam Ade Jacobs, Ahmad Awan et al.</pw:authors>
-<pw:met>Elliott Ash</pw:met>
-<pw:relationships>Elliott Ash=following</pw:relationships>
+<pw:met>Elliott Ash, Mrinmaya Sachan</pw:met>
+<pw:relationships>Elliott Ash=following|Mrinmaya Sachan=met</pw:relationships>
 <pw:venue></pw:venue>
 <pw:arxiv></pw:arxiv>
 <pw:date></pw:date>
@@ -2770,11 +2770,11 @@
 <title>Post-training World Models for Control</title>
 <link>https://www.semanticscholar.org/paper/fe82ce1b6f92842b1c4580d7f6617a29e7a68ee1</link>
 <guid isPermaLink="false">fe82ce1b6f92842b1c4580d7f6617a29e7a68ee1</guid>
-<description>By Francesco Capuano, Tanish Baranwal, James Harvey, A. Goldie, Uljad Berdica, Lucas Maes, Bidipta Sarkar, Mattie Fellows, I. Posner, João F. Henriques et al.. . (Met: Jakob Foerster) arXiv:2612.29520</description>
+<description>By Francesco Capuano, Tanish Baranwal, James Harvey, A. Goldie, Uljad Berdica, Lucas Maes, Bidipta Sarkar, Mattie Fellows, I. Posner, João F. Henriques et al.. arXiv.org. (Met: Jakob Foerster) arXiv:2612.29520</description>
 <pw:authors>Francesco Capuano, Tanish Baranwal, James Harvey, A. Goldie, Uljad Berdica, Lucas Maes, Bidipta Sarkar, Mattie Fellows, I. Posner, João F. Henriques et al.</pw:authors>
 <pw:met>Jakob Foerster</pw:met>
 <pw:relationships>Jakob Foerster=following</pw:relationships>
-<pw:venue></pw:venue>
+<pw:venue>arXiv.org</pw:venue>
 <pw:arxiv>2612.29520</pw:arxiv>
 <pw:date>2026-12-17</pw:date>
 <pw:year>2026</pw:year>
@@ -13004,8 +13004,8 @@
 <title>Cultural Alien Sampler: Open-ended art generation balancing originality and coherence</title>
 <link>https://www.semanticscholar.org/paper/0d5697c9ea40983c439b844fd8a25801dbcde92c</link>
 <guid isPermaLink="false">0d5697c9ea40983c439b844fd8a25801dbcde92c</guid>
-<description>By A. Artiles, Hiromu Yakura, L. Brinkmann, Mar Canet Sola, Hassan Abu Alhaija, Ignacio Serna, Nasim Rahaman, B. Schölkopf, I. Rahwan. arXiv.org. (Met: Bernhard Schölkopf) arXiv:2510.20849</description>
-<pw:authors>A. Artiles, Hiromu Yakura, L. Brinkmann, Mar Canet Sola, Hassan Abu Alhaija, Ignacio Serna, Nasim Rahaman, B. Schölkopf, I. Rahwan</pw:authors>
+<description>By A. Artiles, H. Yakura, L. Brinkmann, Mar Canet Sola, Hassan Abu Alhaija, Ignacio Serna, Nasim Rahaman, B. Schölkopf, I. Rahwan. arXiv.org. (Met: Bernhard Schölkopf) arXiv:2510.20849</description>
+<pw:authors>A. Artiles, H. Yakura, L. Brinkmann, Mar Canet Sola, Hassan Abu Alhaija, Ignacio Serna, Nasim Rahaman, B. Schölkopf, I. Rahwan</pw:authors>
 <pw:met>Bernhard Schölkopf</pw:met>
 <pw:relationships>Bernhard Schölkopf=following</pw:relationships>
 <pw:venue>arXiv.org</pw:venue>
@@ -17330,11 +17330,11 @@
 <title>Meta-learning characteristics and dynamics of quantum systems</title>
 <link>https://www.semanticscholar.org/paper/f9a292184449325be23d1260c43e89f0dfe68c34</link>
 <guid isPermaLink="false">f9a292184449325be23d1260c43e89f0dfe68c34</guid>
-<description>By Lucas Schorling, Pranav Vaidhyanathan, Jonas Schuff, Miguel J. Carballido, D. Zumbühl, G. Milburn, F. Marquardt, J. Foerster, Michael A. Osborne, N. Ares. arXiv.org. (Met: Jakob Foerster) arXiv:2503.10492</description>
+<description>By Lucas Schorling, Pranav Vaidhyanathan, Jonas Schuff, Miguel J. Carballido, D. Zumbühl, G. Milburn, F. Marquardt, J. Foerster, Michael A. Osborne, N. Ares. Physical Review Research. (Met: Jakob Foerster) arXiv:2503.10492</description>
 <pw:authors>Lucas Schorling, Pranav Vaidhyanathan, Jonas Schuff, Miguel J. Carballido, D. Zumbühl, G. Milburn, F. Marquardt, J. Foerster, Michael A. Osborne, N. Ares</pw:authors>
 <pw:met>Jakob Foerster</pw:met>
 <pw:relationships>Jakob Foerster=following</pw:relationships>
-<pw:venue>arXiv.org</pw:venue>
+<pw:venue>Physical Review Research</pw:venue>
 <pw:arxiv>2503.10492</pw:arxiv>
 <pw:date>2025-03-13</pw:date>
 <pw:year>2025</pw:year>
@@ -18912,8 +18912,8 @@
 <title>Collective Intelligence: On the Promise and Reality of Multi-Agent Systems for AI-Driven Scientific Discovery</title>
 <link>https://www.semanticscholar.org/paper/eae3973a135d89d6dc20b27d342186134032ab44</link>
 <guid isPermaLink="false">eae3973a135d89d6dc20b27d342186134032ab44</guid>
-<description>By Terry Jingchen Zhang, Yongjin Yang, Yinya Huang, Si-Rui Lu, B. Schölkopf, Zhi-Jing Jin. Preprints.org. (Met: Bernhard Schölkopf)</description>
-<pw:authors>Terry Jingchen Zhang, Yongjin Yang, Yinya Huang, Si-Rui Lu, B. Schölkopf, Zhi-Jing Jin</pw:authors>
+<description>By Terry Jingchen Zhang, Yongjin Yang, Yinya Huang, Si-Rui Lu, B. Schölkopf, Zhijing Jin. Preprints.org. (Met: Bernhard Schölkopf)</description>
+<pw:authors>Terry Jingchen Zhang, Yongjin Yang, Yinya Huang, Si-Rui Lu, B. Schölkopf, Zhijing Jin</pw:authors>
 <pw:met>Bernhard Schölkopf</pw:met>
 <pw:relationships>Bernhard Schölkopf=following</pw:relationships>
 <pw:venue>Preprints.org</pw:venue>
@@ -22188,8 +22188,8 @@
 <title>RAGGED: Towards Informed Design of Retrieval Augmented Generation Systems</title>
 <link>https://www.semanticscholar.org/paper/e1446fc9b11e73e9f1d867df9012fdc3d3df60d0</link>
 <guid isPermaLink="false">e1446fc9b11e73e9f1d867df9012fdc3d3df60d0</guid>
-<description>By Jennifer Hsia, Afreen Shaikh, Zhi-Ruo Wang, Graham Neubig. arXiv.org. (Met: Graham Neubig)</description>
-<pw:authors>Jennifer Hsia, Afreen Shaikh, Zhi-Ruo Wang, Graham Neubig</pw:authors>
+<description>By Jennifer F. Hsia, Afreen Shaikh, Zhi-Ruo Wang, Graham Neubig. arXiv.org. (Met: Graham Neubig)</description>
+<pw:authors>Jennifer F. Hsia, Afreen Shaikh, Zhi-Ruo Wang, Graham Neubig</pw:authors>
 <pw:met>Graham Neubig</pw:met>
 <pw:relationships>Graham Neubig=following</pw:relationships>
 <pw:venue>arXiv.org</pw:venue>
