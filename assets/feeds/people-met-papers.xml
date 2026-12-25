@@ -3,7 +3,7 @@
 <title>Papers from people I like</title>
 <link>https://AntonioLopardo.github.io/assets/feeds/people-met-papers.xml</link>
 <description>Recent papers by researchers I like — people I've interacted with or follow. Via Semantic Scholar.</description>
-<lastBuildDate>Thu, 24 Dec 2026 04:07:17 +0000</lastBuildDate>
+<lastBuildDate>Fri, 25 Dec 2026 04:07:39 +0000</lastBuildDate>
 <pw:person name="Aditya Yadavalli" relationship="met" affiliation="UCSD PhD (lemn-lab), prev. Karya / IIIT Hyderabad"/>
 <pw:person name="Akshat Gupta" relationship="met" affiliation="UC Berkeley (BAIR)"/>
 <pw:person name="Aldo Lipani" relationship="following" affiliation="University College London"/>
@@ -348,8 +348,8 @@
 <title>Boyd-Graber . A Good Plan is Hard to Find: Aligning Models with Preferences is Misaligned with What Helps Users . Empirical Methods in Natural Language Processing</title>
 <link>https://www.semanticscholar.org/paper/32b24fb8d639168b02dd21ae266eb91081e03931</link>
 <guid isPermaLink="false">32b24fb8d639168b02dd21ae266eb91081e03931</guid>
-<description>By Nishant Balepur, Matthew Shu, Yeon Sung Yoo, Seraphina Goldfarb-Tarrant, Shi Feng, Fumeng Yang, Rachel Rudinger, J. Boyd-Graber, A. Hurst, A. Lerer et al.. . (Met: Alisa Liu)</description>
-<pw:authors>Nishant Balepur, Matthew Shu, Yeon Sung Yoo, Seraphina Goldfarb-Tarrant, Shi Feng, Fumeng Yang, Rachel Rudinger, J. Boyd-Graber, A. Hurst, A. Lerer et al.</pw:authors>
+<description>By Nishant Balepur, Matthew Shu, Yeon Sung Yoo, Seraphina Goldfarb-Tarrant, Shi Feng, Fu-Meng Yang, Rachel Rudinger, J. Boyd-Graber, A. Hurst, A. Lerer et al.. . (Met: Alisa Liu)</description>
+<pw:authors>Nishant Balepur, Matthew Shu, Yeon Sung Yoo, Seraphina Goldfarb-Tarrant, Shi Feng, Fu-Meng Yang, Rachel Rudinger, J. Boyd-Graber, A. Hurst, A. Lerer et al.</pw:authors>
 <pw:met>Alisa Liu</pw:met>
 <pw:relationships>Alisa Liu=following</pw:relationships>
 <pw:venue></pw:venue>
@@ -2725,6 +2725,20 @@
 <pubDate>Mon, 01 Feb 2027 00:00:00 +0000</pubDate>
 </item>
 <item>
+<title>ParalleLM: Parallel Training Does Not Guarantee Parallel Learning Across Languages</title>
+<link>https://www.semanticscholar.org/paper/8602b8efc5696721b9c081b9b50bd09683623db4</link>
+<guid isPermaLink="false">8602b8efc5696721b9c081b9b50bd09683623db4</guid>
+<description>By Xiulin Yang, Catherine Arnett, E. Wilcox. . (Met: Catherine Arnett, Ethan Gotlieb Wilcox) arXiv:2612.38076</description>
+<pw:authors>Xiulin Yang, Catherine Arnett, E. Wilcox</pw:authors>
+<pw:met>Catherine Arnett, Ethan Gotlieb Wilcox</pw:met>
+<pw:relationships>Catherine Arnett=met|Ethan Gotlieb Wilcox=following</pw:relationships>
+<pw:venue></pw:venue>
+<pw:arxiv>2612.38076</pw:arxiv>
+<pw:date>2026-12-23</pw:date>
+<pw:year>2026</pw:year>
+<pubDate>Wed, 23 Dec 2026 00:00:00 +0000</pubDate>
+</item>
+<item>
 <title>Robust neural inference for gravitational waves through test-time adaptation</title>
 <link>https://www.semanticscholar.org/paper/c8d182e82175f21ce92012fab18aa679a3e4702b</link>
 <guid isPermaLink="false">c8d182e82175f21ce92012fab18aa679a3e4702b</guid>
@@ -2742,11 +2756,11 @@
 <title>How Do Stories Influence Online Conversations?</title>
 <link>https://www.semanticscholar.org/paper/e1b33bd8b68f41f68478511d98c67df46b28833a</link>
 <guid isPermaLink="false">e1b33bd8b68f41f68478511d98c67df46b28833a</guid>
-<description>By Joel Mire, Sophie Wu, Karina Halevy, Jocelyn Jiayue Shen, Maria Antoniak, Steven R. Wilson, A. Piper, Maarten Sap. . (Met: Maria Antoniak) arXiv:2612.31017</description>
+<description>By Joel Mire, Sophie Wu, Karina Halevy, Jocelyn Jiayue Shen, Maria Antoniak, Steven R. Wilson, A. Piper, Maarten Sap. arXiv.org. (Met: Maria Antoniak) arXiv:2612.31017</description>
 <pw:authors>Joel Mire, Sophie Wu, Karina Halevy, Jocelyn Jiayue Shen, Maria Antoniak, Steven R. Wilson, A. Piper, Maarten Sap</pw:authors>
 <pw:met>Maria Antoniak</pw:met>
 <pw:relationships>Maria Antoniak=following</pw:relationships>
-<pw:venue></pw:venue>
+<pw:venue>arXiv.org</pw:venue>
 <pw:arxiv>2612.31017</pw:arxiv>
 <pw:date>2026-12-18</pw:date>
 <pw:year>2026</pw:year>
@@ -3034,10 +3048,10 @@
 </item>
 <item>
 <title>Crashtral: A Foundation Model for Full-Vehicle Crash Simulation</title>
-<link>https://www.semanticscholar.org/paper/5ea1bc6daa22dde39345a437e6da7b50deb1866f</link>
-<guid isPermaLink="false">5ea1bc6daa22dde39345a437e6da7b50deb1866f</guid>
-<description>By Benjamin J. Holzschuh, Cristiana-Diana Diaconu, Yann Dréze, Louis Serrano, Maria Marchenko, Bernhard Stadlbauer, Q. Hernández, Nathan Simpson, L. Cotteleer, Colin Bonatti et al.. . (Met: Barna Pásztor) arXiv:2612.04257</description>
-<pw:authors>Benjamin J. Holzschuh, Cristiana-Diana Diaconu, Yann Dréze, Louis Serrano, Maria Marchenko, Bernhard Stadlbauer, Q. Hernández, Nathan Simpson, L. Cotteleer, Colin Bonatti et al.</pw:authors>
+<link>https://www.semanticscholar.org/paper/ce660cc403b61ec51e2bc7647e13ba08240f6c61</link>
+<guid isPermaLink="false">ce660cc403b61ec51e2bc7647e13ba08240f6c61</guid>
+<description>By Benjamin J. Holzschuh, Cristiana-Diana Diaconu, Yann Dréze, Louis Serrano, Maria Marchenko, Bernhard Stadlbauer, Q. Hernández, Markus Hennerbichler, Nathan Simpson, L. Cotteleer et al.. . (Met: Barna Pásztor) arXiv:2612.04257</description>
+<pw:authors>Benjamin J. Holzschuh, Cristiana-Diana Diaconu, Yann Dréze, Louis Serrano, Maria Marchenko, Bernhard Stadlbauer, Q. Hernández, Markus Hennerbichler, Nathan Simpson, L. Cotteleer et al.</pw:authors>
 <pw:met>Barna Pásztor</pw:met>
 <pw:relationships>Barna Pásztor=following</pw:relationships>
 <pw:venue></pw:venue>
@@ -7516,8 +7530,8 @@
 <title>Open-World Evaluations for Measuring Frontier AI Capabilities</title>
 <link>https://www.semanticscholar.org/paper/07424b1fc6d1ad28090e84bc7c95444fce806f45</link>
 <guid isPermaLink="false">07424b1fc6d1ad28090e84bc7c95444fce806f45</guid>
-<description>By Sayash Kapoor, Peter Kirgis, Andrew Schwartz, Stephan Rabanser, J. Allaire, Rishi Bommasani, H. Coppock, M. Dubois, G. Hadfield, Andrew B. Hall et al.. arXiv.org. (Met: Sara Hooker) arXiv:2605.20520</description>
-<pw:authors>Sayash Kapoor, Peter Kirgis, Andrew Schwartz, Stephan Rabanser, J. Allaire, Rishi Bommasani, H. Coppock, M. Dubois, G. Hadfield, Andrew B. Hall et al.</pw:authors>
+<description>By Sayash Kapoor, Peter Kirgis, Andrew Schwartz, Stephan Rabanser, J. Allaire, Rishi Bommasani, H. Coppock, M. Dubois, Gillian K. Hadfield, Andrew B. Hall et al.. arXiv.org. (Met: Sara Hooker) arXiv:2605.20520</description>
+<pw:authors>Sayash Kapoor, Peter Kirgis, Andrew Schwartz, Stephan Rabanser, J. Allaire, Rishi Bommasani, H. Coppock, M. Dubois, Gillian K. Hadfield, Andrew B. Hall et al.</pw:authors>
 <pw:met>Sara Hooker</pw:met>
 <pw:relationships>Sara Hooker=following</pw:relationships>
 <pw:venue>arXiv.org</pw:venue>
@@ -14264,8 +14278,8 @@
 <title>RepoForge: Training a SOTA Fast-thinking SWE Agent with an End-to-End Data Curation Pipeline Synergizing SFT and RL at Scale</title>
 <link>https://www.semanticscholar.org/paper/5040e9bee84bdfed29cec6933f5a2fd6efda3d88</link>
 <guid isPermaLink="false">5040e9bee84bdfed29cec6933f5a2fd6efda3d88</guid>
-<description>By Zhilong Chen, Chen Zhao, Bo-Yuan Chen, Da-Yi Lin, Yihao Chen, Arthur Leung, Gopi Krishnan Rajbahadur, G. Oliva, Hao-Xiang Zhang, Aaditya Bhatia et al.. arXiv.org. (Met: Chen Zhao) arXiv:2508.01550</description>
-<pw:authors>Zhilong Chen, Chen Zhao, Bo-Yuan Chen, Da-Yi Lin, Yihao Chen, Arthur Leung, Gopi Krishnan Rajbahadur, G. Oliva, Hao-Xiang Zhang, Aaditya Bhatia et al.</pw:authors>
+<description>By Zhilong Chen, Chen Zhao, Bo-Yuan Chen, Da-Yi Lin, Yi-Hao Chen, Arthur Leung, Gopi Krishnan Rajbahadur, G. Oliva, Hao-Xiang Zhang, Aaditya Bhatia et al.. arXiv.org. (Met: Chen Zhao) arXiv:2508.01550</description>
+<pw:authors>Zhilong Chen, Chen Zhao, Bo-Yuan Chen, Da-Yi Lin, Yi-Hao Chen, Arthur Leung, Gopi Krishnan Rajbahadur, G. Oliva, Hao-Xiang Zhang, Aaditya Bhatia et al.</pw:authors>
 <pw:met>Chen Zhao</pw:met>
 <pw:relationships>Chen Zhao=following</pw:relationships>
 <pw:venue>arXiv.org</pw:venue>
@@ -16196,8 +16210,8 @@
 <title>Mechanistic evaluation of Transformers and state space models</title>
 <link>https://www.semanticscholar.org/paper/61a68e730cf1819f9a4c2c351ff3fd38ed45f6cd</link>
 <guid isPermaLink="false">61a68e730cf1819f9a4c2c351ff3fd38ed45f6cd</guid>
-<description>By Aryaman Arora, Neil Rathi, Nikil Roashan Selvam, Róbert Csordás, Dan Jurafsky, Christopher Potts. arXiv.org. (Met: Dan Jurafsky) arXiv:2505.15105</description>
-<pw:authors>Aryaman Arora, Neil Rathi, Nikil Roashan Selvam, Róbert Csordás, Dan Jurafsky, Christopher Potts</pw:authors>
+<description>By Aryaman Arora, Neil Rathi, N. Selvam, Róbert Csordás, Dan Jurafsky, Christopher Potts. arXiv.org. (Met: Dan Jurafsky) arXiv:2505.15105</description>
+<pw:authors>Aryaman Arora, Neil Rathi, N. Selvam, Róbert Csordás, Dan Jurafsky, Christopher Potts</pw:authors>
 <pw:met>Dan Jurafsky</pw:met>
 <pw:relationships>Dan Jurafsky=following</pw:relationships>
 <pw:venue>arXiv.org</pw:venue>
@@ -16322,8 +16336,8 @@
 <title>The CoT Encyclopedia: Analyzing, Predicting, and Controlling how a Reasoning Model will Think</title>
 <link>https://www.semanticscholar.org/paper/6813aee8d932893c2baf934fb7acb72c63fdd3ae</link>
 <guid isPermaLink="false">6813aee8d932893c2baf934fb7acb72c63fdd3ae</guid>
-<description>By Seongyun Lee, Seungone Kim, Minju Seo, Yongrae Jo, Dongyoung Go, Hyeonbin Hwang, Jinho Park, Xiang Yue, S. Welleck, Graham Neubig et al.. International Conference on Learning Representations. (Met: Graham Neubig) arXiv:2505.10185</description>
-<pw:authors>Seongyun Lee, Seungone Kim, Minju Seo, Yongrae Jo, Dongyoung Go, Hyeonbin Hwang, Jinho Park, Xiang Yue, S. Welleck, Graham Neubig et al.</pw:authors>
+<description>By Seongyun Lee, Seungone Kim, Min-Ju Seo, Yongrae Jo, Dongyoung Go, Hyeonbin Hwang, Jinho Park, Xiang Yue, S. Welleck, Graham Neubig et al.. International Conference on Learning Representations. (Met: Graham Neubig) arXiv:2505.10185</description>
+<pw:authors>Seongyun Lee, Seungone Kim, Min-Ju Seo, Yongrae Jo, Dongyoung Go, Hyeonbin Hwang, Jinho Park, Xiang Yue, S. Welleck, Graham Neubig et al.</pw:authors>
 <pw:met>Graham Neubig</pw:met>
 <pw:relationships>Graham Neubig=following</pw:relationships>
 <pw:venue>International Conference on Learning Representations</pw:venue>
