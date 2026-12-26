@@ -3,7 +3,7 @@
 <title>Papers from people I like</title>
 <link>https://AntonioLopardo.github.io/assets/feeds/people-met-papers.xml</link>
 <description>Recent papers by researchers I like — people I've interacted with or follow. Via Semantic Scholar.</description>
-<lastBuildDate>Fri, 25 Dec 2026 04:07:39 +0000</lastBuildDate>
+<lastBuildDate>Sat, 26 Dec 2026 04:07:43 +0000</lastBuildDate>
 <pw:person name="Aditya Yadavalli" relationship="met" affiliation="UCSD PhD (lemn-lab), prev. Karya / IIIT Hyderabad"/>
 <pw:person name="Akshat Gupta" relationship="met" affiliation="UC Berkeley (BAIR)"/>
 <pw:person name="Aldo Lipani" relationship="following" affiliation="University College London"/>
@@ -2723,6 +2723,34 @@
 <pw:date>2027-02-01</pw:date>
 <pw:year>2027</pw:year>
 <pubDate>Mon, 01 Feb 2027 00:00:00 +0000</pubDate>
+</item>
+<item>
+<title>eCREAM-medCorpus-v1.1, a freely accessible dataset of 9.3 million clinical notes from emergency departments of five Italian hospitals</title>
+<link>https://www.semanticscholar.org/paper/9c18141f799879fd20f09fb7749d25f6d06c0b51</link>
+<guid isPermaLink="false">9c18141f799879fd20f09fb7749d25f6d06c0b51</guid>
+<description>By Pietro Ferrazzi, Martina Calderaro, Pedro Gabriel Campana, Felice Catania, Lisa Fontana, David Frontini, G. Ghilardi, Tiziano Labruna, A. Lavelli, G. Nattino et al.. . (Met: Pietro Ferrazzi) arXiv:2612.41323</description>
+<pw:authors>Pietro Ferrazzi, Martina Calderaro, Pedro Gabriel Campana, Felice Catania, Lisa Fontana, David Frontini, G. Ghilardi, Tiziano Labruna, A. Lavelli, G. Nattino et al.</pw:authors>
+<pw:met>Pietro Ferrazzi</pw:met>
+<pw:relationships>Pietro Ferrazzi=met</pw:relationships>
+<pw:venue></pw:venue>
+<pw:arxiv>2612.41323</pw:arxiv>
+<pw:date>2026-12-24</pw:date>
+<pw:year>2026</pw:year>
+<pubDate>Thu, 24 Dec 2026 00:00:00 +0000</pubDate>
+</item>
+<item>
+<title>SuperSycophantic: Stress-Testing Frontier Models from Single- to Multi-Turn Sycophancy</title>
+<link>https://www.semanticscholar.org/paper/0dca669249475d91131033b8a39983ce6419f373</link>
+<guid isPermaLink="false">0dca669249475d91131033b8a39983ce6419f373</guid>
+<description>By Terry Jingchen Zhang, O. Yasunaga, Wen-Yuan Jiang, Jessica Y. Bo, Florent Draye, Aydin Javadov, Arthur Singh, Lucille Muir, Victória Oldemburgo de Mello, B. Schölkopf et al.. . (Met: Bernhard Schölkopf) arXiv:2612.40612</description>
+<pw:authors>Terry Jingchen Zhang, O. Yasunaga, Wen-Yuan Jiang, Jessica Y. Bo, Florent Draye, Aydin Javadov, Arthur Singh, Lucille Muir, Victória Oldemburgo de Mello, B. Schölkopf et al.</pw:authors>
+<pw:met>Bernhard Schölkopf</pw:met>
+<pw:relationships>Bernhard Schölkopf=following</pw:relationships>
+<pw:venue></pw:venue>
+<pw:arxiv>2612.40612</pw:arxiv>
+<pw:date>2026-12-23</pw:date>
+<pw:year>2026</pw:year>
+<pubDate>Wed, 23 Dec 2026 00:00:00 +0000</pubDate>
 </item>
 <item>
 <title>ParalleLM: Parallel Training Does Not Guarantee Parallel Learning Across Languages</title>
@@ -19808,8 +19836,8 @@
 <title>Static Segmentation by Tracking: A Frustratingly Label-Efficient Approach to Fine-Grained Segmentation</title>
 <link>https://www.semanticscholar.org/paper/3901c036ccfd184b38a8358fd41b62ae593f3ef6</link>
 <guid isPermaLink="false">3901c036ccfd184b38a8358fd41b62ae593f3ef6</guid>
-<description>By Zhen-Yang Feng, Zi-He Wang, Saul Ibaven Bueno, Tomasz Frelek, Advikaa Ramesh, Jing-Yan Bai, Le-Meng Wang, Zan-Ming Huang, Jian-Yang Gu, Jinsu Yoo et al.. arXiv.org. (Met: Yu Su)</description>
-<pw:authors>Zhen-Yang Feng, Zi-He Wang, Saul Ibaven Bueno, Tomasz Frelek, Advikaa Ramesh, Jing-Yan Bai, Le-Meng Wang, Zan-Ming Huang, Jian-Yang Gu, Jinsu Yoo et al.</pw:authors>
+<description>By Zhen-Yang Feng, Zi-He Wang, Saul Ibaven Bueno, Tomasz Frelek, Advikaa Ramesh, Jing-Yan Bai, Le-Meng Wang, Zan-Ming Huang, Jian-Yang Gu, Jin-Su Yoo et al.. arXiv.org. (Met: Yu Su)</description>
+<pw:authors>Zhen-Yang Feng, Zi-He Wang, Saul Ibaven Bueno, Tomasz Frelek, Advikaa Ramesh, Jing-Yan Bai, Le-Meng Wang, Zan-Ming Huang, Jian-Yang Gu, Jin-Su Yoo et al.</pw:authors>
 <pw:met>Yu Su</pw:met>
 <pw:relationships>Yu Su=following</pw:relationships>
 <pw:venue>arXiv.org</pw:venue>
