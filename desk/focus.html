@@ -1,0 +1,704 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Focus Sprint</title>
+<style>
+  :root {
+    --bg: #ffffff;
+    --surface: #f7f7f5;
+    --surface-hover: #efefec;
+    --border: rgba(55, 53, 47, 0.12);
+    --border-strong: rgba(55, 53, 47, 0.22);
+    --text: #37352f;
+    --muted: rgba(55, 53, 47, 0.58);
+    --accent: #2383e2;
+    --accent-soft: rgba(35, 131, 226, 0.10);
+    --green: #0f7b6c;
+    --green-soft: rgba(15, 123, 108, 0.12);
+    --amber: #d9730d;
+    --amber-soft: rgba(217, 115, 13, 0.12);
+    --red: #e03e3e;
+    --shadow: 0 1px 2px rgba(0, 0, 0, 0.04);
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --bg: #191919;
+      --surface: #232323;
+      --surface-hover: #2c2c2c;
+      --border: rgba(255, 255, 255, 0.10);
+      --border-strong: rgba(255, 255, 255, 0.20);
+      --text: rgba(255, 255, 255, 0.88);
+      --muted: rgba(255, 255, 255, 0.48);
+      --accent: #529cca;
+      --accent-soft: rgba(82, 156, 202, 0.16);
+      --green: #4dab9a;
+      --green-soft: rgba(77, 171, 154, 0.16);
+      --amber: #ffa344;
+      --amber-soft: rgba(255, 163, 68, 0.16);
+      --red: #ff7369;
+    }
+  }
+  * { box-sizing: border-box; }
+  html, body {
+    margin: 0; padding: 0;
+    background: var(--bg); color: var(--text);
+    font: 13px/1.4 -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif;
+    -webkit-font-smoothing: antialiased;
+  }
+  .wrap {
+    padding: 12px 14px 13px;
+    border: 1px solid var(--border);
+    border-radius: 10px;
+    background: var(--bg);
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+  }
+  .bar {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 8px;
+    font-size: 11.5px;
+    color: var(--muted);
+  }
+  .bar-left, .bar-right { display: flex; align-items: center; gap: 8px; }
+  .dot {
+    width: 7px; height: 7px; border-radius: 50%;
+    background: var(--muted); display: inline-block; flex: 0 0 auto;
+  }
+  .dot.live { background: var(--green); }
+  .dot.running { background: var(--accent); box-shadow: 0 0 0 3px var(--accent-soft); }
+  .dot.done { background: var(--amber); box-shadow: 0 0 0 3px var(--amber-soft); }
+  .stat { font-variant-numeric: tabular-nums; }
+  .link-btn {
+    border: 1px solid var(--border);
+    background: transparent;
+    color: var(--muted);
+    border-radius: 6px;
+    padding: 2px 7px;
+    font: inherit;
+    font-size: 11.5px;
+    cursor: pointer;
+    text-decoration: none;
+    display: inline-flex;
+    align-items: center;
+    gap: 4px;
+    transition: background .12s, color .12s;
+  }
+  .link-btn:hover { background: var(--surface-hover); color: var(--text); }
+
+  /* Task pills */
+  .pills {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 5px;
+    max-height: 62px;
+    overflow-y: auto;
+  }
+  .pill {
+    border: 1px solid var(--border);
+    background: var(--surface);
+    color: var(--text);
+    border-radius: 999px;
+    padding: 3px 9px;
+    font: inherit;
+    font-size: 12px;
+    cursor: pointer;
+    display: inline-flex;
+    align-items: center;
+    gap: 5px;
+    max-width: 280px;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    transition: border-color .12s, background .12s;
+  }
+  .pill:hover { background: var(--surface-hover); border-color: var(--border-strong); }
+  .pill.selected { border-color: var(--accent); background: var(--accent-soft); }
+  .pill .tag {
+    font-size: 10px;
+    font-weight: 600;
+    text-transform: uppercase;
+    letter-spacing: 0.03em;
+    color: var(--muted);
+    flex: 0 0 auto;
+  }
+  .pill.now .tag { color: var(--green); }
+  .pill.star .tag { color: var(--amber); }
+  .pill .txt { overflow: hidden; text-overflow: ellipsis; }
+
+  /* Commit input row */
+  .commit-row {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    flex-wrap: wrap;
+  }
+  .goal-input {
+    flex: 1 1 200px;
+    min-width: 160px;
+    padding: 7px 10px;
+    border-radius: 7px;
+    border: 1px solid var(--border-strong);
+    background: var(--surface);
+    color: var(--text);
+    font: inherit;
+    font-size: 13px;
+    outline: none;
+    transition: border-color .12s, background .12s;
+  }
+  .goal-input:focus { border-color: var(--accent); background: var(--bg); }
+  .seg {
+    display: inline-flex;
+    border: 1px solid var(--border);
+    border-radius: 7px;
+    overflow: hidden;
+    background: var(--surface);
+  }
+  .seg button {
+    border: 0;
+    background: transparent;
+    color: var(--muted);
+    padding: 6px 8px;
+    font: inherit;
+    font-size: 12px;
+    font-weight: 500;
+    cursor: pointer;
+    font-variant-numeric: tabular-nums;
+  }
+  .seg button.active {
+    background: var(--bg);
+    color: var(--text);
+    box-shadow: var(--shadow);
+  }
+  .btn {
+    border: 1px solid var(--border-strong);
+    background: var(--surface);
+    color: var(--text);
+    border-radius: 7px;
+    padding: 6px 11px;
+    font: inherit;
+    font-size: 12.5px;
+    font-weight: 500;
+    cursor: pointer;
+    white-space: nowrap;
+    transition: background .12s, opacity .12s;
+  }
+  .btn:hover { background: var(--surface-hover); }
+  .btn.primary {
+    background: var(--accent);
+    border-color: var(--accent);
+    color: #fff;
+  }
+  .btn.primary:hover { opacity: 0.92; }
+  .btn.success {
+    background: var(--green);
+    border-color: var(--green);
+    color: #fff;
+  }
+  .btn.success:hover { opacity: 0.92; }
+  .btn.ghost {
+    border-color: transparent;
+    background: transparent;
+    color: var(--muted);
+  }
+  .btn.ghost:hover { background: var(--surface-hover); color: var(--text); }
+
+  /* Running & check-out view */
+  .active-box {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+  }
+  .timer-head {
+    display: flex;
+    align-items: baseline;
+    justify-content: space-between;
+    gap: 12px;
+  }
+  .clock {
+    font-size: 32px;
+    font-weight: 650;
+    letter-spacing: -0.02em;
+    font-variant-numeric: tabular-nums;
+    line-height: 1;
+  }
+  .clock.ended { color: var(--amber); }
+  .goal-display {
+    flex: 1;
+    min-width: 0;
+  }
+  .goal-label {
+    font-size: 10.5px;
+    text-transform: uppercase;
+    letter-spacing: 0.04em;
+    color: var(--muted);
+    margin-bottom: 2px;
+  }
+  .goal-text {
+    font-size: 14px;
+    font-weight: 550;
+    color: var(--text);
+    overflow: hidden;
+    text-overflow: ellipsis;
+    display: -webkit-box;
+    -webkit-line-clamp: 2;
+    -webkit-box-orient: vertical;
+  }
+  .progress {
+    height: 4px;
+    border-radius: 999px;
+    background: var(--surface-hover);
+    overflow: hidden;
+  }
+  .progress-fill {
+    height: 100%;
+    background: var(--accent);
+    border-radius: 999px;
+    transition: width 0.6s linear;
+  }
+  .progress-fill.ended { background: var(--amber); }
+  .controls {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 6px;
+    flex-wrap: wrap;
+  }
+  .controls-left, .controls-right { display: flex; align-items: center; gap: 6px; flex-wrap: wrap; }
+  .toast {
+    font-size: 11.5px;
+    color: var(--green);
+    opacity: 0;
+    transition: opacity .2s;
+  }
+  .toast.show { opacity: 1; }
+  .hidden { display: none !important; }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <div class="bar">
+    <div class="bar-left">
+      <span id="statusDot" class="dot"></span>
+      <span id="statusText">Connecting…</span>
+      <span id="todayStat" class="stat"></span>
+      <span id="toast" class="toast"></span>
+    </div>
+    <div class="bar-right">
+      <button id="refreshBtn" class="link-btn" title="Refresh active tasks from Notion">↻ Sync</button>
+      <a class="link-btn" href="https://app.focusmate.com/dashboard" target="_blank" rel="noopener">🎥 Focusmate</a>
+    </div>
+  </div>
+
+  <!-- Idle / Commit View -->
+  <div id="idleView">
+    <div id="pills" class="pills"></div>
+    <div class="commit-row" style="margin-top:8px;">
+      <input id="goalInput" class="goal-input" type="text" placeholder="Commit one concrete outcome for this sprint…" autocomplete="off">
+      <div class="seg" role="group" aria-label="Duration">
+        <button type="button" data-min="15">15m</button>
+        <button type="button" data-min="25" class="active">25m</button>
+        <button type="button" data-min="50">50m</button>
+      </div>
+      <button id="startBtn" class="btn primary" type="button">Commit &amp; Start</button>
+    </div>
+  </div>
+
+  <!-- Running / Check-out View -->
+  <div id="activeView" class="active-box hidden">
+    <div class="timer-head">
+      <div class="goal-display">
+        <div id="goalLabel" class="goal-label">Committed goal</div>
+        <div id="goalText" class="goal-text"></div>
+      </div>
+      <div id="clock" class="clock">25:00</div>
+    </div>
+    <div class="progress"><div id="progressFill" class="progress-fill" style="width:0%"></div></div>
+    <div class="controls">
+      <div id="runningBtns" class="controls-left">
+        <button id="pauseBtn" class="btn" type="button">Pause</button>
+        <button id="extendSmallBtn" class="btn" type="button">+10m</button>
+        <button id="doneEarlyBtn" class="btn success" type="button">Done ✓</button>
+      </div>
+      <div id="checkoutBtns" class="controls-left hidden">
+        <button id="doneBtn" class="btn success" type="button">Done ✓</button>
+        <button id="extendBtn" class="btn primary" type="button">+25m</button>
+        <button id="partialBtn" class="btn" type="button">Not yet</button>
+      </div>
+      <div class="controls-right">
+        <button id="copyBtn" class="btn ghost" type="button" title="Copy summary line to clipboard">Copy line</button>
+        <button id="cancelBtn" class="btn ghost" type="button">Cancel</button>
+      </div>
+    </div>
+  </div>
+</div>
+
+<script>
+(() => {
+  const API = "http://127.0.0.1:47812";
+  const LS_KEY = "focus_sprint_standalone_v1";
+
+  let connected = false;
+  let durationMin = 25;
+  let selectedBlock = null; // {id, url, project, name}
+  let state = { active: null, today_star: null, blocks: [], sprints_today: 0, minutes_today: 0 };
+  let localChimed = false;
+
+  const $ = (id) => document.getElementById(id);
+  const el = {
+    dot: $("statusDot"), status: $("statusText"), stat: $("todayStat"), toast: $("toast"),
+    idle: $("idleView"), active: $("activeView"), pills: $("pills"),
+    input: $("goalInput"), start: $("startBtn"), refresh: $("refreshBtn"),
+    clock: $("clock"), goalLabel: $("goalLabel"), goalText: $("goalText"), fill: $("progressFill"),
+    runningBtns: $("runningBtns"), checkoutBtns: $("checkoutBtns"),
+    pauseBtn: $("pauseBtn"), extendSmallBtn: $("extendSmallBtn"), doneEarlyBtn: $("doneEarlyBtn"),
+    doneBtn: $("doneBtn"), extendBtn: $("extendBtn"), partialBtn: $("partialBtn"),
+    copyBtn: $("copyBtn"), cancelBtn: $("cancelBtn"),
+  };
+
+  function showToast(msg) {
+    el.toast.textContent = msg;
+    el.toast.classList.add("show");
+    clearTimeout(showToast._t);
+    showToast._t = setTimeout(() => el.toast.classList.remove("show"), 2400);
+  }
+
+  function webChime() {
+    try {
+      const ctx = new (window.AudioContext || window.webkitAudioContext)();
+      [523.25, 659.25, 783.99].forEach((freq, i) => {
+        const osc = ctx.createOscillator();
+        const gain = ctx.createGain();
+        osc.type = "sine";
+        osc.frequency.value = freq;
+        const t0 = ctx.currentTime + i * 0.14;
+        gain.gain.setValueAtTime(0.001, t0);
+        gain.gain.exponentialRampToValueAtTime(0.14, t0 + 0.03);
+        gain.gain.exponentialRampToValueAtTime(0.0001, t0 + 0.65);
+        osc.connect(gain).connect(ctx.destination);
+        osc.start(t0);
+        osc.stop(t0 + 0.7);
+      });
+    } catch (_) {}
+  }
+
+  function loadStandalone() {
+    try {
+      const raw = JSON.parse(localStorage.getItem(LS_KEY) || "{}");
+      return {
+        active: raw.active || null,
+        today_star: null,
+        blocks: [],
+        sprints_today: raw.date === todayStr() ? (raw.sprints_today || 0) : 0,
+        minutes_today: raw.date === todayStr() ? (raw.minutes_today || 0) : 0,
+      };
+    } catch (_) {
+      return { active: null, today_star: null, blocks: [], sprints_today: 0, minutes_today: 0 };
+    }
+  }
+
+  function saveStandalone() {
+    try {
+      localStorage.setItem(LS_KEY, JSON.stringify({
+        date: todayStr(),
+        active: state.active,
+        sprints_today: state.sprints_today,
+        minutes_today: state.minutes_today,
+      }));
+    } catch (_) {}
+  }
+
+  function todayStr() {
+    const d = new Date();
+    return d.getFullYear() + "-" + String(d.getMonth() + 1).padStart(2, "0") + "-" + String(d.getDate()).padStart(2, "0");
+  }
+
+  async function api(path, body) {
+    const opts = body !== undefined
+      ? { method: "POST", headers: { "Content-Type": "application/json" }, body: JSON.stringify(body) }
+      : { method: "GET" };
+    const r = await fetch(API + path, opts);
+    if (!r.ok) throw new Error("HTTP " + r.status);
+    return r.json();
+  }
+
+  async function syncState(force = false) {
+    try {
+      const data = await api(force ? "/refresh" : "/state", force ? {} : undefined);
+      connected = true;
+      state = data;
+      if (force) showToast("Synced");
+    } catch (_) {
+      if (connected) showToast("Local bridge offline");
+      connected = false;
+      state = loadStandalone();
+    }
+    render();
+  }
+
+  function fmtClock(sec) {
+    const s = Math.max(0, Math.ceil(sec));
+    const m = Math.floor(s / 60);
+    const r = s % 60;
+    return String(m).padStart(2, "0") + ":" + String(r).padStart(2, "0");
+  }
+
+  function renderPills() {
+    el.pills.innerHTML = "";
+    const list = [];
+    if (state.today_star && state.today_star.text) {
+      list.push({
+        id: "__today_star__",
+        stage: "star",
+        tag: "★",
+        project: state.today_star.slug || "",
+        name: state.today_star.text,
+        url: "",
+      });
+    }
+    for (const b of (state.blocks || [])) {
+      list.push({
+        id: b.id,
+        stage: (b.stage || "").toLowerCase() === "now" ? "now" : "next",
+        tag: (b.stage || "Next") + (b.project_name ? " · " + b.project_name : ""),
+        project: b.project_slug || "",
+        name: b.name,
+        url: b.url || "",
+      });
+    }
+    if (!list.length) {
+      el.pills.classList.add("hidden");
+      return;
+    }
+    el.pills.classList.remove("hidden");
+    for (const item of list) {
+      const btn = document.createElement("button");
+      btn.type = "button";
+      btn.className = "pill " + item.stage + (selectedBlock && selectedBlock.id === item.id ? " selected" : "");
+      btn.title = item.name;
+      btn.innerHTML = `<span class="tag"></span><span class="txt"></span>`;
+      btn.querySelector(".tag").textContent = item.tag;
+      btn.querySelector(".txt").textContent = item.name;
+      btn.onclick = () => {
+        if (selectedBlock && selectedBlock.id === item.id) {
+          selectedBlock = null;
+          el.input.value = "";
+        } else {
+          selectedBlock = item;
+          el.input.value = item.name;
+          el.input.focus();
+        }
+        renderPills();
+      };
+      el.pills.appendChild(btn);
+    }
+  }
+
+  function renderHeader(act, remaining) {
+    if (act) {
+      if (remaining <= 0 && act.paused_remaining == null) {
+        el.dot.className = "dot done";
+        el.status.textContent = "Time's up — check out";
+      } else if (act.paused_remaining != null) {
+        el.dot.className = "dot";
+        el.status.textContent = "Paused";
+      } else {
+        el.dot.className = "dot running";
+        el.status.textContent = connected ? "In sprint · banners muted" : "In sprint (standalone)";
+      }
+    } else {
+      el.dot.className = connected ? "dot live" : "dot";
+      el.status.textContent = connected ? "Synced" : "Standalone";
+    }
+    el.stat.textContent = state.sprints_today > 0
+      ? `· ${state.sprints_today} sprint${state.sprints_today === 1 ? "" : "s"} (${state.minutes_today}m)`
+      : "";
+  }
+
+  function render() {
+    const act = state.active;
+    if (!act) {
+      localChimed = false;
+      el.idle.classList.remove("hidden");
+      el.active.classList.add("hidden");
+      renderPills();
+      renderHeader(null, 0);
+      return;
+    }
+
+    el.idle.classList.add("hidden");
+    el.active.classList.remove("hidden");
+    const nowSec = Date.now() / 1000;
+    const totalSec = Math.max(60, (act.duration_min || 25) * 60);
+    const remaining = act.paused_remaining != null
+      ? Math.max(0, act.paused_remaining)
+      : Math.max(0, (act.ends_at || 0) - nowSec);
+    const pct = Math.min(100, Math.max(0, ((totalSec - remaining) / totalSec) * 100));
+    const ended = remaining <= 0 && act.paused_remaining == null;
+
+    renderHeader(act, remaining);
+    el.goalText.textContent = act.goal || "";
+    const isBlock = act.block_id && !act.block_id.startsWith("__");
+    const isStar = act.block_id === "__today_star__";
+    el.goalLabel.textContent = ended
+      ? "Check-out — did you finish it?"
+      : (isBlock ? "Committed Notion Block" : isStar ? "Committed Today's ★" : "Committed sprint goal");
+    el.clock.textContent = fmtClock(remaining);
+    el.clock.classList.toggle("ended", ended);
+    el.fill.style.width = pct.toFixed(1) + "%";
+    el.fill.classList.toggle("ended", ended);
+
+    el.runningBtns.classList.toggle("hidden", ended);
+    el.checkoutBtns.classList.toggle("hidden", !ended);
+    el.pauseBtn.textContent = act.paused_remaining != null ? "Resume" : "Pause";
+    const doneLabel = isBlock ? "Done & check off Block ✓" : "Done ✓";
+    el.doneBtn.textContent = doneLabel;
+    el.doneEarlyBtn.textContent = isBlock ? "Done & check off ✓" : "Done ✓";
+
+    if (ended && !localChimed) {
+      localChimed = true;
+      webChime();
+    }
+  }
+
+  async function startSprint() {
+    const goal = el.input.value.trim();
+    if (!goal) {
+      el.input.focus();
+      showToast("Write one concrete goal first");
+      return;
+    }
+    const payload = {
+      goal,
+      duration_min: durationMin,
+      block_id: selectedBlock && selectedBlock.name === goal ? selectedBlock.id : (selectedBlock ? selectedBlock.id : ""),
+      block_url: selectedBlock ? (selectedBlock.url || "") : "",
+      project: selectedBlock ? (selectedBlock.project || "") : "",
+    };
+    if (connected) {
+      try {
+        state = await api("/start", payload);
+      } catch (_) {
+        connected = false;
+      }
+    }
+    if (!connected) {
+      const now = Date.now() / 1000;
+      state.active = { ...payload, started_at: now, ends_at: now + durationMin * 60, paused_remaining: null };
+      saveStandalone();
+    }
+    selectedBlock = null;
+    el.input.value = "";
+    localChimed = false;
+    render();
+  }
+
+  async function finishSprint(outcome, markBlockDone) {
+    const act = state.active;
+    if (connected) {
+      try {
+        state = await api("/finish", { outcome, mark_block_done: markBlockDone });
+      } catch (_) {
+        connected = false;
+      }
+    }
+    if (!connected && act) {
+      if (outcome === "done" || outcome === "partial") {
+        const mins = Math.max(1, Math.round((Date.now() / 1000 - act.started_at) / 60));
+        state.sprints_today += 1;
+        state.minutes_today += Math.min(act.duration_min || mins, mins);
+      }
+      state.active = null;
+      saveStandalone();
+    }
+    showToast(outcome === "done" ? (markBlockDone ? "Marked Done in Notion ✓" : "Sprint logged ✓") : outcome === "partial" ? "Logged partial" : "Cancelled");
+    render();
+  }
+
+  async function extendSprint(mins) {
+    if (connected) {
+      try {
+        state = await api("/extend", { minutes: mins });
+      } catch (_) {
+        connected = false;
+      }
+    }
+    if (!connected && state.active) {
+      const base = Math.max(Date.now() / 1000, state.active.ends_at || 0);
+      state.active.ends_at = base + mins * 60;
+      state.active.duration_min = (state.active.duration_min || 0) + mins;
+      state.active.paused_remaining = null;
+      saveStandalone();
+    }
+    localChimed = false;
+    showToast(`+${mins}m`);
+    render();
+  }
+
+  async function togglePause() {
+    const act = state.active;
+    if (!act) return;
+    const resuming = act.paused_remaining != null;
+    if (connected) {
+      try {
+        state = await api(resuming ? "/resume" : "/pause", {});
+      } catch (_) {
+        connected = false;
+      }
+    }
+    if (!connected) {
+      if (resuming) {
+        act.ends_at = Date.now() / 1000 + act.paused_remaining;
+        act.paused_remaining = null;
+      } else {
+        act.paused_remaining = Math.max(0, act.ends_at - Date.now() / 1000);
+      }
+      saveStandalone();
+    }
+    render();
+  }
+
+  // Duration selector
+  document.querySelectorAll(".seg button").forEach((b) => {
+    b.onclick = () => {
+      document.querySelectorAll(".seg button").forEach((x) => x.classList.remove("active"));
+      b.classList.add("active");
+      durationMin = Number(b.dataset.min) || 25;
+    };
+  });
+
+  el.start.onclick = startSprint;
+  el.input.addEventListener("keydown", (e) => { if (e.key === "Enter") startSprint(); });
+  el.refresh.onclick = () => syncState(true);
+  el.pauseBtn.onclick = togglePause;
+  el.extendSmallBtn.onclick = () => extendSprint(10);
+  el.extendBtn.onclick = () => extendSprint(25);
+  el.doneEarlyBtn.onclick = () => finishSprint("done", true);
+  el.doneBtn.onclick = () => finishSprint("done", true);
+  el.partialBtn.onclick = () => finishSprint("partial", false);
+  el.cancelBtn.onclick = () => finishSprint("cancel", false);
+  el.copyBtn.onclick = async () => {
+    const act = state.active;
+    if (!act) return;
+    const line = `✅ ${act.goal} (${act.duration_min || 25}m sprint)`;
+    try {
+      await navigator.clipboard.writeText(line);
+      showToast("Copied to clipboard");
+    } catch (_) {
+      showToast("Clipboard blocked");
+    }
+  };
+
+  // Boot + live 1s tick + 15s background sync
+  syncState(false);
+  setInterval(() => { if (state.active) render(); }, 1000);
+  setInterval(() => syncState(false), 15000);
+})();
+</script>
+</body>
+</html>
