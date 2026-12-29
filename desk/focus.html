@@ -544,8 +544,10 @@
       el.fmLink.title = "Focusmate session active — Chrome drift gate open";
     } else if (g.armed && q) {
       el.fmLink.classList.add("fm-locked");
-      el.fmLink.textContent = `🎥 ${q.id} 0/1 · ${done}/${tgt} 🔒`;
-      el.fmLink.title = `${q.id} (${q.start}–${q.end}): YouTube/Reddit/X redirect to Focusmate until 1 session completes`;
+      const req = q.cum_target || tgt;
+      const need = q.needed || Math.max(1, req - done);
+      el.fmLink.textContent = `🎥 ${q.id} ${done}/${req} 🔒`;
+      el.fmLink.title = `${q.id} (${q.start}–${q.end}): need ${need} more session${need === 1 ? "" : "s"} to unlock YouTube`;
     } else if (done >= tgt || (q && q.unlocked)) {
       el.fmLink.classList.add("fm-open");
       el.fmLink.textContent = q ? `🎥 ${q.id} ✓ · ${done}/${tgt}` : `🎥 ${done}/${tgt} ✓`;
