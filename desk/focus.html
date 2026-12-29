@@ -90,6 +90,9 @@
     transition: background .12s, color .12s;
   }
   .link-btn:hover { background: var(--surface-hover); color: var(--text); }
+  .link-btn.fm-locked { border-color: var(--amber); background: var(--amber-soft); color: var(--amber); font-weight: 500; }
+  .link-btn.fm-open { border-color: var(--green); background: var(--green-soft); color: var(--green); font-weight: 500; }
+  .link-btn.fm-live { border-color: var(--accent); background: var(--accent-soft); color: var(--accent); font-weight: 500; }
 
   /* Task pills */
   .pills {
@@ -291,7 +294,7 @@
     </div>
     <div class="bar-right">
       <button id="refreshBtn" class="link-btn" title="Refresh active tasks from Notion">↻ Sync</button>
-      <a class="link-btn" href="https://app.focusmate.com/dashboard" target="_blank" rel="noopener">🎥 Focusmate</a>
+      <a id="fmLink" class="link-btn" href="https://app.focusmate.com/dashboard" target="_blank" rel="noopener">🎥 Focusmate</a>
     </div>
   </div>
 
@@ -351,7 +354,7 @@
 
   const $ = (id) => document.getElementById(id);
   const el = {
-    dot: $("statusDot"), status: $("statusText"), stat: $("todayStat"), toast: $("toast"),
+    dot: $("statusDot"), status: $("statusText"), stat: $("todayStat"), toast: $("toast"), fmLink: $("fmLink"),
     idle: $("idleView"), active: $("activeView"), pills: $("pills"),
     input: $("goalInput"), start: $("startBtn"), refresh: $("refreshBtn"),
     clock: $("clock"), goalLabel: $("goalLabel"), goalText: $("goalText"), fill: $("progressFill"),
@@ -518,6 +521,39 @@
     el.stat.textContent = state.sprints_today > 0
       ? `· ${state.sprints_today} sprint${state.sprints_today === 1 ? "" : "s"} (${state.minutes_today}m)`
       : "";
+    renderFocusmatePill();
+  }
+
+  function renderFocusmatePill() {
+    const fm = state.focusmate;
+    if (!el.fmLink) return;
+    el.fmLink.className = "link-btn";
+    if (!fm) {
+      el.fmLink.textContent = "🎥 Focusmate";
+      el.fmLink.title = "Open Focusmate dashboard";
+      return;
+    }
+    const done = fm.completed_today || 0;
+    const tgt = fm.daily_target || 4;
+    const q = fm.quarter;
+    const g = fm.gate || {};
+    if (fm.in_session) {
+      el.fmLink.classList.add("fm-live");
+      const end = fm.active_session ? `→${fm.active_session.end}` : "";
+      el.fmLink.textContent = `🎥 In session ${end} · ${done}/${tgt}`;
+      el.fmLink.title = "Focusmate session active — Chrome drift gate open";
+    } else if (g.armed && q) {
+      el.fmLink.classList.add("fm-locked");
+      el.fmLink.textContent = `🎥 ${q.id} 0/1 · ${done}/${tgt} 🔒`;
+      el.fmLink.title = `${q.id} (${q.start}–${q.end}): YouTube/Reddit/X redirect to Focusmate until 1 session completes`;
+    } else if (done >= tgt || (q && q.unlocked)) {
+      el.fmLink.classList.add("fm-open");
+      el.fmLink.textContent = q ? `🎥 ${q.id} ✓ · ${done}/${tgt}` : `🎥 ${done}/${tgt} ✓`;
+      el.fmLink.title = q ? `${q.id} unlocked until ${q.end} (${done}/${tgt} today)` : `Daily target met (${done}/${tgt})`;
+    } else {
+      el.fmLink.textContent = `🎥 Focusmate · ${done}/${tgt}`;
+      el.fmLink.title = `Gate open (${g.reason || "off-hours"}) · ${done}/${tgt} completed today`;
+    }
   }
 
   function render() {
