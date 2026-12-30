@@ -3,7 +3,7 @@
 <title>Papers from people I like</title>
 <link>https://AntonioLopardo.github.io/assets/feeds/people-met-papers.xml</link>
 <description>Recent papers by researchers I like — people I've interacted with or follow. Via Semantic Scholar.</description>
-<lastBuildDate>Tue, 29 Dec 2026 04:08:41 +0000</lastBuildDate>
+<lastBuildDate>Wed, 30 Dec 2026 04:06:54 +0000</lastBuildDate>
 <pw:person name="Aditya Yadavalli" relationship="met" affiliation="UCSD PhD (lemn-lab), prev. Karya / IIIT Hyderabad"/>
 <pw:person name="Akshat Gupta" relationship="met" affiliation="UC Berkeley (BAIR)"/>
 <pw:person name="Aldo Lipani" relationship="following" affiliation="University College London"/>
@@ -5024,8 +5024,8 @@
 <title>Complex KDA: Understanding and Enhancing the Expressivity of Kimi Delta Attention</title>
 <link>https://www.semanticscholar.org/paper/b25b1591260401a525e12cd56f54deea952d9e24</link>
 <guid isPermaLink="false">b25b1591260401a525e12cd56f54deea952d9e24</guid>
-<description>By J. Siems, Riccardo Grazzi, Korbinian Pöppel, Jaisidh Singh, A. Zela, Timur Carstensen, J. Jitsev, F. Hutter, V. Cevher, Antonio Orvieto et al.. arXiv.org. (Met: Antonio Orvieto) arXiv:2609.24797</description>
-<pw:authors>J. Siems, Riccardo Grazzi, Korbinian Pöppel, Jaisidh Singh, A. Zela, Timur Carstensen, J. Jitsev, F. Hutter, V. Cevher, Antonio Orvieto et al.</pw:authors>
+<description>By J. Siems, Riccardo Grazzi, Korbinian Pöppel, Jaisidh Singh, Arber Zela, Timur Carstensen, J. Jitsev, F. Hutter, V. Cevher, Antonio Orvieto et al.. arXiv.org. (Met: Antonio Orvieto) arXiv:2609.24797</description>
+<pw:authors>J. Siems, Riccardo Grazzi, Korbinian Pöppel, Jaisidh Singh, Arber Zela, Timur Carstensen, J. Jitsev, F. Hutter, V. Cevher, Antonio Orvieto et al.</pw:authors>
 <pw:met>Antonio Orvieto</pw:met>
 <pw:relationships>Antonio Orvieto=following</pw:relationships>
 <pw:venue>arXiv.org</pw:venue>
@@ -13715,14 +13715,14 @@
 <pubDate>Sun, 28 Sep 2025 00:00:00 +0000</pubDate>
 </item>
 <item>
-<title>Chimera: Diagnosing Shortcut Learning in Visual-Language Understanding</title>
-<link>https://www.semanticscholar.org/paper/c0071a3a0c913a025804c6f32c094f7fb509c054</link>
-<guid isPermaLink="false">c0071a3a0c913a025804c6f32c094f7fb509c054</guid>
-<description>By Ziheng Chi, Yifan Hou, Chen-Xi Pang, Shao-Bo Cui, Mubashara Akhtar, Mrinmaya Sachan. arXiv.org. (Met: Mrinmaya Sachan) arXiv:2509.22437</description>
-<pw:authors>Ziheng Chi, Yifan Hou, Chen-Xi Pang, Shao-Bo Cui, Mubashara Akhtar, Mrinmaya Sachan</pw:authors>
+<title>Chimera: Diagnosing Visual Language Understanding Shortcuts in Vision-Language Models</title>
+<link>https://www.semanticscholar.org/paper/d9060bf856f54185e9e829eb4075684eb9241bd2</link>
+<guid isPermaLink="false">d9060bf856f54185e9e829eb4075684eb9241bd2</guid>
+<description>By Zi-Heng Chi, Yifan Hou, Chen-Xi Pang, Shao-Bo Cui, Mubashara Akhtar, Mrinmaya Sachan. . (Met: Mrinmaya Sachan) arXiv:2509.22437</description>
+<pw:authors>Zi-Heng Chi, Yifan Hou, Chen-Xi Pang, Shao-Bo Cui, Mubashara Akhtar, Mrinmaya Sachan</pw:authors>
 <pw:met>Mrinmaya Sachan</pw:met>
 <pw:relationships>Mrinmaya Sachan=met</pw:relationships>
-<pw:venue>arXiv.org</pw:venue>
+<pw:venue></pw:venue>
 <pw:arxiv>2509.22437</pw:arxiv>
 <pw:date>2025-09-26</pw:date>
 <pw:year>2025</pw:year>
