@@ -3,7 +3,7 @@
 <title>Papers from people I like</title>
 <link>https://AntonioLopardo.github.io/assets/feeds/people-met-papers.xml</link>
 <description>Recent papers by researchers I like — people I've interacted with or follow. Via Semantic Scholar.</description>
-<lastBuildDate>Wed, 30 Dec 2026 04:06:54 +0000</lastBuildDate>
+<lastBuildDate>Thu, 31 Dec 2026 04:06:00 +0000</lastBuildDate>
 <pw:person name="Aditya Yadavalli" relationship="met" affiliation="UCSD PhD (lemn-lab), prev. Karya / IIIT Hyderabad"/>
 <pw:person name="Akshat Gupta" relationship="met" affiliation="UC Berkeley (BAIR)"/>
 <pw:person name="Aldo Lipani" relationship="following" affiliation="University College London"/>
@@ -430,6 +430,19 @@
 <pw:authors>Tom B. Brown, B. Mann, N. Ryder, Jared D Subbiah, Prafulla Kaplan, A. Dhariwal, P. Neelakantan, Girish Shyam, A. Sastry, Sandhini Askell et al.</pw:authors>
 <pw:met>Antoine Bosselut, Tim Rocktäschel</pw:met>
 <pw:relationships>Antoine Bosselut=following|Tim Rocktäschel=following</pw:relationships>
+<pw:venue></pw:venue>
+<pw:arxiv></pw:arxiv>
+<pw:date></pw:date>
+<pw:year></pw:year>
+</item>
+<item>
+<title>Introductory Tutorial: Commonsense Reasoning for Natural Language Processing</title>
+<link>https://www.semanticscholar.org/paper/c24a3ba1f161df77bdf9374d787851d6ce7e366b</link>
+<guid isPermaLink="false">c24a3ba1f161df77bdf9374d787851d6ce7e366b</guid>
+<description>By Maarten Sap, Vered Shwartz, Antoine Bosselut, Ye-Jin Choi, Dan Roth. . (Met: Antoine Bosselut)</description>
+<pw:authors>Maarten Sap, Vered Shwartz, Antoine Bosselut, Ye-Jin Choi, Dan Roth</pw:authors>
+<pw:met>Antoine Bosselut</pw:met>
+<pw:relationships>Antoine Bosselut=following</pw:relationships>
 <pw:venue></pw:venue>
 <pw:arxiv></pw:arxiv>
 <pw:date></pw:date>
@@ -2723,6 +2736,20 @@
 <pw:date>2027-02-01</pw:date>
 <pw:year>2027</pw:year>
 <pubDate>Mon, 01 Feb 2027 00:00:00 +0000</pubDate>
+</item>
+<item>
+<title>BAAI REAL: A Unified Evaluation Framework for Physical AI in Real-World Applications</title>
+<link>https://www.semanticscholar.org/paper/261587b220d22292a06dc7f549f36c7017ce6c33</link>
+<guid isPermaLink="false">261587b220d22292a06dc7f549f36c7017ce6c33</guid>
+<description>By Da-Hui Gao, Ke-Wei Shi, Mei-Shan Guo, Lu Liu, Ruo-Nan Wu, Xiang-Rui Hou, Jia-Yi Zhou, Chao-Zhuo Li, Chen-Hao Yu, Yao-Dong Yang et al.. . (Met: Yu Su) arXiv:2612.46224</description>
+<pw:authors>Da-Hui Gao, Ke-Wei Shi, Mei-Shan Guo, Lu Liu, Ruo-Nan Wu, Xiang-Rui Hou, Jia-Yi Zhou, Chao-Zhuo Li, Chen-Hao Yu, Yao-Dong Yang et al.</pw:authors>
+<pw:met>Yu Su</pw:met>
+<pw:relationships>Yu Su=following</pw:relationships>
+<pw:venue></pw:venue>
+<pw:arxiv>2612.46224</pw:arxiv>
+<pw:date>2026-12-29</pw:date>
+<pw:year>2026</pw:year>
+<pubDate>Tue, 29 Dec 2026 00:00:00 +0000</pubDate>
 </item>
 <item>
 <title>eCREAM-medCorpus-v1.1, a freely accessible dataset of 9.3 million clinical notes from emergency departments of five Italian hospitals</title>
@@ -19875,20 +19902,6 @@
 <pubDate>Wed, 01 Jan 2025 00:00:00 +0000</pubDate>
 </item>
 <item>
-<title>Training Software Engineering Agents and Verifiers with SWE-Gym</title>
-<link>https://www.semanticscholar.org/paper/d3f0dc8ec576c9a1dcc31375bbbbfe65135609a1</link>
-<guid isPermaLink="false">d3f0dc8ec576c9a1dcc31375bbbbfe65135609a1</guid>
-<description>By Jiayi Pan, Xingyao Wang, Graham Neubig, N. Jaitly, H. Ji, Alane Suhr, Yi-Zhe Zhang. International Conference on Machine Learning. (Met: Graham Neubig) arXiv:2412.21139</description>
-<pw:authors>Jiayi Pan, Xingyao Wang, Graham Neubig, N. Jaitly, H. Ji, Alane Suhr, Yi-Zhe Zhang</pw:authors>
-<pw:met>Graham Neubig</pw:met>
-<pw:relationships>Graham Neubig=following</pw:relationships>
-<pw:venue>International Conference on Machine Learning</pw:venue>
-<pw:arxiv>2412.21139</pw:arxiv>
-<pw:date>2024-12-30</pw:date>
-<pw:year>2024</pw:year>
-<pubDate>Mon, 30 Dec 2024 00:00:00 +0000</pubDate>
-</item>
-<item>
 <title>Searching for Structure: Investigating Emergent Communication with Large Language Models</title>
 <link>https://www.semanticscholar.org/paper/bcd59c64730f630d27c88e4698ba9df0a30a25c9</link>
 <guid isPermaLink="false">bcd59c64730f630d27c88e4698ba9df0a30a25c9</guid>
@@ -22006,8 +22019,8 @@
 <title>The Effect of Scheduling and Preemption on the Efficiency of LLM Inference Serving</title>
 <link>https://www.semanticscholar.org/paper/3e0433ce1738b1e4fe909f02e3d7e777ed2db426</link>
 <guid isPermaLink="false">3e0433ce1738b1e4fe909f02e3d7e777ed2db426</guid>
-<description>By Kyoungmin Kim, Kijae Hong, Caglar Gulcehre, A. Ailamaki. arXiv.org. (Met: Caglar Gulcehre)</description>
-<pw:authors>Kyoungmin Kim, Kijae Hong, Caglar Gulcehre, A. Ailamaki</pw:authors>
+<description>By Kyoung-Min Kim, Kijae Hong, Caglar Gulcehre, A. Ailamaki. arXiv.org. (Met: Caglar Gulcehre)</description>
+<pw:authors>Kyoung-Min Kim, Kijae Hong, Caglar Gulcehre, A. Ailamaki</pw:authors>
 <pw:met>Caglar Gulcehre</pw:met>
 <pw:relationships>Caglar Gulcehre=following</pw:relationships>
 <pw:venue>arXiv.org</pw:venue>
