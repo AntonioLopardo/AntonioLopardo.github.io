@@ -3,7 +3,7 @@
 <title>Papers from people I like</title>
 <link>https://AntonioLopardo.github.io/assets/feeds/people-met-papers.xml</link>
 <description>Recent papers by researchers I like — people I've interacted with or follow. Via Semantic Scholar.</description>
-<lastBuildDate>Fri, 01 Jan 2027 04:05:16 +0000</lastBuildDate>
+<lastBuildDate>Sat, 02 Jan 2027 04:05:03 +0000</lastBuildDate>
 <pw:person name="Aditya Yadavalli" relationship="met" affiliation="UCSD PhD (lemn-lab), prev. Karya / IIIT Hyderabad"/>
 <pw:person name="Akshat Gupta" relationship="met" affiliation="UC Berkeley (BAIR)"/>
 <pw:person name="Aldo Lipani" relationship="following" affiliation="University College London"/>
@@ -2736,6 +2736,20 @@
 <pw:date>2027-02-01</pw:date>
 <pw:year>2027</pw:year>
 <pubDate>Mon, 01 Feb 2027 00:00:00 +0000</pubDate>
+</item>
+<item>
+<title>SAGEflex: A Platform for Scalable Agent-based Grid-Edge Flexibility</title>
+<link>https://www.semanticscholar.org/paper/d8b23a814c28ea8a8f13e09d3c8839b402b7d683</link>
+<guid isPermaLink="false">d8b23a814c28ea8a8f13e09d3c8839b402b7d683</guid>
+<description>By Yi-Hong Zhou, Dylan Cope, Hong-Tai Zeng, A. Dasgupta, James Briant, J. Foerster, T. Morstyn. . (Met: Jakob Foerster) arXiv:2612.49421</description>
+<pw:authors>Yi-Hong Zhou, Dylan Cope, Hong-Tai Zeng, A. Dasgupta, James Briant, J. Foerster, T. Morstyn</pw:authors>
+<pw:met>Jakob Foerster</pw:met>
+<pw:relationships>Jakob Foerster=following</pw:relationships>
+<pw:venue></pw:venue>
+<pw:arxiv>2612.49421</pw:arxiv>
+<pw:date>2026-12-30</pw:date>
+<pw:year>2026</pw:year>
+<pubDate>Wed, 30 Dec 2026 00:00:00 +0000</pubDate>
 </item>
 <item>
 <title>AfriCC: A Community-Seeded, Quality-Filtered Common Crawl Corpus for 254 African Languages</title>
@@ -18421,8 +18435,8 @@
 <title>What can large language models do for sustainable food?</title>
 <link>https://www.semanticscholar.org/paper/21057527ad9394688ecb60d2e69753b9761a8d52</link>
 <guid isPermaLink="false">21057527ad9394688ecb60d2e69753b9761a8d52</guid>
-<description>By Anna T Thomas, Adam Yee, A. Mayne, M. Mathur, Dan Jurafsky, Kristina Gligoric. International Conference on Machine Learning. (Met: Dan Jurafsky) arXiv:2503.04734</description>
-<pw:authors>Anna T Thomas, Adam Yee, A. Mayne, M. Mathur, Dan Jurafsky, Kristina Gligoric</pw:authors>
+<description>By Anna T. Thomas, Adam Yee, A. Mayne, M. Mathur, Dan Jurafsky, Kristina Gligoric. International Conference on Machine Learning. (Met: Dan Jurafsky) arXiv:2503.04734</description>
+<pw:authors>Anna T. Thomas, Adam Yee, A. Mayne, M. Mathur, Dan Jurafsky, Kristina Gligoric</pw:authors>
 <pw:met>Dan Jurafsky</pw:met>
 <pw:relationships>Dan Jurafsky=following</pw:relationships>
 <pw:venue>International Conference on Machine Learning</pw:venue>
@@ -19174,20 +19188,6 @@
 <pubDate>Wed, 01 Jan 2025 00:00:00 +0000</pubDate>
 </item>
 <item>
-<title>AutoPresent: Designing Structured Visuals from Scratch</title>
-<link>https://www.semanticscholar.org/paper/83051713105542ec54edf59a7ad660c16f5180ce</link>
-<guid isPermaLink="false">83051713105542ec54edf59a7ad660c16f5180ce</guid>
-<description>By Jia-Xin Ge, Z. Wang, Xuhui Zhou, Yi-Hao Peng, Sanjay Subramanian, Qinyue Tan, Maarten Sap, Alane Suhr, Daniel Fried, Graham Neubig et al.. Computer Vision and Pattern Recognition. (Met: Graham Neubig) arXiv:2501.00912</description>
-<pw:authors>Jia-Xin Ge, Z. Wang, Xuhui Zhou, Yi-Hao Peng, Sanjay Subramanian, Qinyue Tan, Maarten Sap, Alane Suhr, Daniel Fried, Graham Neubig et al.</pw:authors>
-<pw:met>Graham Neubig</pw:met>
-<pw:relationships>Graham Neubig=following</pw:relationships>
-<pw:venue>Computer Vision and Pattern Recognition</pw:venue>
-<pw:arxiv>2501.00912</pw:arxiv>
-<pw:date>2025-01-01</pw:date>
-<pw:year>2025</pw:year>
-<pubDate>Wed, 01 Jan 2025 00:00:00 +0000</pubDate>
-</item>
-<item>
 <title>AgentDiagnose: An Open Toolkit for Diagnosing LLM Agent Trajectories</title>
 <link>https://www.semanticscholar.org/paper/3c352db2316f5989d5fbd723df18a94ea6ad8568</link>
 <guid isPermaLink="false">3c352db2316f5989d5fbd723df18a94ea6ad8568</guid>
@@ -19534,20 +19534,6 @@
 <pw:venue>Conference on Empirical Methods in Natural Language Processing</pw:venue>
 <pw:arxiv></pw:arxiv>
 <pw:date></pw:date>
-<pw:year>2025</pw:year>
-<pubDate>Wed, 01 Jan 2025 00:00:00 +0000</pubDate>
-</item>
-<item>
-<title>Artificial Intelligence in Scientific Research: Transforming Data Analysis and Discovery</title>
-<link>https://www.semanticscholar.org/paper/3155eec98c4a72a774998966403caddddcbfe5e2</link>
-<guid isPermaLink="false">3155eec98c4a72a774998966403caddddcbfe5e2</guid>
-<description>By Yann LeCun. International Journal of Innovative Computer Science and IT Research. (Met: Yann LeCun)</description>
-<pw:authors>Yann LeCun</pw:authors>
-<pw:met>Yann LeCun</pw:met>
-<pw:relationships>Yann LeCun=following</pw:relationships>
-<pw:venue>International Journal of Innovative Computer Science and IT Research</pw:venue>
-<pw:arxiv></pw:arxiv>
-<pw:date>2025-01-01</pw:date>
 <pw:year>2025</pw:year>
 <pubDate>Wed, 01 Jan 2025 00:00:00 +0000</pubDate>
 </item>
@@ -21492,6 +21478,20 @@
 <pw:met>Antoine Bosselut</pw:met>
 <pw:relationships>Antoine Bosselut=following</pw:relationships>
 <pw:venue>Workshop on Biomedical Natural Language Processing</pw:venue>
+<pw:arxiv></pw:arxiv>
+<pw:date></pw:date>
+<pw:year>2024</pw:year>
+<pubDate>Mon, 01 Jan 2024 00:00:00 +0000</pubDate>
+</item>
+<item>
+<title>MEDITRON: Open Medical Foundation Models Adapted for Clinical Practice</title>
+<link>https://www.semanticscholar.org/paper/8d2dd2dbeb156841a397ce3565b2132ba1a01df6</link>
+<guid isPermaLink="false">8d2dd2dbeb156841a397ce3565b2132ba1a01df6</guid>
+<description>By Ze-Ming Chen, Angelika Romanou, Antoine Bonnet, Alejandro Hernández-Cano, Badr AlKhamissi, Kyle Matoba, Francesco Salvi, Matteo Pagliardini, Si-Min Fan, Andreas Kopf et al.. Research Square. (Met: Antoine Bosselut)</description>
+<pw:authors>Ze-Ming Chen, Angelika Romanou, Antoine Bonnet, Alejandro Hernández-Cano, Badr AlKhamissi, Kyle Matoba, Francesco Salvi, Matteo Pagliardini, Si-Min Fan, Andreas Kopf et al.</pw:authors>
+<pw:met>Antoine Bosselut</pw:met>
+<pw:relationships>Antoine Bosselut=following</pw:relationships>
+<pw:venue>Research Square</pw:venue>
 <pw:arxiv></pw:arxiv>
 <pw:date></pw:date>
 <pw:year>2024</pw:year>
